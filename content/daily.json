@@ -1,5 +1,217 @@
 [
   {
+    "slug": "2026-12-04-with-a-counterexample-mathematicians-show-that-i",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "数学家找到反例，一种理想公平分配并非总能实现",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-04",
+    "intro": "一项新研究构造出反例，说明被称为EFX的公平分配标准在一些情况下无法满足。",
+    "paragraphs": [
+      "分东西是生活里常见的事：离婚或亲人去世后分家用物品，陶艺工作室的时间段，或运动队挑选运动员。很多物品不可分割，如何分配才能避免嫉妒，成了数学中长期研究的问题。",
+      "2016年，研究者提出一个公平标准，叫‘移除任意一件物品后无嫉妒’（envy-freeness up to any one item），简称EFX。意思是：我可能羡慕你分到的东西，但如果从你的那一份中移除任何一件物品——哪怕是我最不看重的那件——我的羡慕就会消失。研究者Ioannis Caragiannis称，EFX是‘我们目前已有的最接近公平的性质’。",
+      "比EFX弱一点的是EF1（移除一件物品后无嫉妒）：只要能从你的那一份中移除某一件物品，就足以消除我的羡慕，而这件物品可以是我最看重的。例如，在分配祖母遗产时，表亲分到房子、书柜和发刷；EF1只要求我更喜欢自己那份，胜过书柜与发刷之和；EFX则要求我更喜欢自己那份，胜过房子与书柜之和——即移除我最不看重的那件（发刷）后，我的羡慕消失。",
+      "十年来，数学家、计算机科学家、经济学家等写了数百篇论文。研究逐步证明：EFX分配在两人分配、所有人偏好完全相同、三人且估值为加性（additive）等特殊情形下一定存在。随着这些结果积累，学界普遍相信EFX应始终可实现，只差一个通用证明。",
+      "但德国一支团队构造出明确反例：在某些设定下，无论怎样分配物品，都不可能存在EFX分配。研究者Tim Roughgarden指出，这说明‘EFX有时可能太强，不适合作为公平的试金石’。目前研究者正试图厘清这类反例的范围及其现实意义；一些人推测多数真实场景仍可能实现EFX，但尚无法证明。"
+    ],
+    "topics": [
+      "物质与数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Quanta Magazine",
+      "region": "international",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "originalTitle": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "publishedAt": "Wed, 02 Dec 2026 14:55:39 +0000",
+      "retrievedAt": "2026-12-03T21:06:21.347Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-03T21:06:18.974Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "When a Strong Fairness Rule Fails",
+      "intro": "Quanta Magazine reports that mathematicians have found cases where a widely studied fairness rule cannot always be met.",
+      "paragraphs": [
+        "Imagine splitting a house, a bookcase, and a hairbrush among cousins. Everyone wants to feel treated fairly. But fairness is hard when goods cannot be cut into pieces. Mathematicians study this problem.",
+        "A division is envy-free if you do not want anyone else's share. With indivisible goods, perfect envy-freeness is often impossible. In 2016, researchers proposed a strong standard called EFX. That stands for envy-freeness up to any one item.",
+        "In an EFX division, you might envy me, but only a little. If any single item is removed from my bundle, even the item you value least, your envy will disappear.",
+        "A weaker rule is EF1 — envy-freeness up to one item. It only requires envy to disappear when the most valuable item is removed. EF1 is easier to achieve.",
+        "But EF1 can allow a cousin to keep a house and bookcase while you get much less. EFX asks for more.",
+        "For about a decade, many researchers tried to prove that EFX always exists. They wrote hundreds of papers on the question.",
+        "They proved EFX allocations always exist when only two people are dividing items. They also proved it when all participants have identical preferences.",
+        "Now a team in Germany has built counterexamples. In some settings, no EFX allocation is possible.",
+        "This shows EFX cannot always serve as a universal fairness test. The result was 'kind of a shock', said Mashbat Suzuki of the University of New South Wales.",
+        "Some researchers hope most real-world situations still allow EFX. But they cannot prove it yet.",
+        "The finding does not mean fairness is hopeless. It means one very strong rule has limits.",
+        "So when people divide goods, they may need to ask which fairness they can promise."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-03T21:12:51.152Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 12,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-04/2026-12-04-with-a-counterexample-mathematicians-show-that-i.webp",
+      "alt": "冷灰纸面上被分割的几何图形，其中一块错位无法吻合",
+      "caption": "理想分配之外，仍有一块无法安放。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-04-63c4ff",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "基础教育重磅意见提出探索延长义务教育年限、提高体育等课程比重",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-04",
+    "intro": "中新网教育报道，一份基础教育重磅意见发布，提出探索延长义务教育年限、提高体育等课程比重。",
+    "paragraphs": [
+      "你有没有想过，自己要在学校待多少年，其实是可以被一份文件改变的。中新网教育报道，一份关于基础教育的重磅意见已经发布，其中有两条被写进了标题：探索延长义务教育年限，提高体育等课程的比重。",
+      "先说“义务教育”这四个字。义务教育是国家用法律定下来的、所有适龄孩子都必须接受的教育，在我国目前覆盖小学和初中，一共九年。",
+      "那“延长”是什么意思？报道用的是一个很谨慎的词——探索。也就是说，这是被提出来研究的方向，不是明天就开始执行的新规定。",
+      "再看体育。意见把体育等课程单独提出来，要提高它们的比重。",
+      "一份意见里的“探索”，常常要走上很多年，才会落到一张课表上。可它最后会变成非常具体的东西：你早上几点起床，书包里装什么，下午最后一节课在操场还是在教室。这些变化值得慢慢看，也值得继续追问一句——如果在校的时间变长了，那些多出来的时间，会被用来做什么？"
+    ],
+    "topics": [
+      "教育与公共",
+      "政策与制度"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-03/10742329.shtml",
+      "originalTitle": "探索延长义务教育年限、提高体育等课程比重 基础教育重磅意见发布",
+      "publishedAt": "Thu, 3 Dec 2026 21:58:52 +0800",
+      "retrievedAt": "2026-12-03T21:06:59.061Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-03T21:06:57.774Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-04-87d936",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-04",
+    "intro": "12月1日下午，在福建厦门，一位讲述者从街头小吃谈到八大菜系，说他真正被吸引的，是中餐背后的中国文化与哲学。",
+    "paragraphs": [
+      "认识一个地方的文化，有时候不是从书本开始，而是从街边一份热乎的吃食开始。12月1日下午，在福建厦门，一段关于中餐的讲述就是这样展开的。据中新网文化频道报道，讲述者从街头小吃一路走进八大菜系，而真正吸引他的，并不只是味道，而是中餐背后的中国文化与哲学。",
+      "这个顺序值得留意：先街头，后菜系。街头小吃是普通人几乎每天都会遇见的东西，几块钱、几分钟，就能拿到手。它不讲排场，只讲日常，也最能看出一方水土的口味和习惯。",
+      "从街头小吃走到八大菜系，路就长了。一道菜端上来，背后往往连着一串问题：这里的物产是什么，气候适合种什么，人们习惯怎样保存食物，一家人吃饭时谁先动筷子。菜系之所以成“系”，正是因为这些日常选择被一代代人重复、调整，最后稳定下来，成了地方的样子。",
+      "报道把落点放在“文化与哲学”上，其实是在提醒我们换个看法：吃这件事，不只是舌头的事。同样的食材，什么季节吃、怎么搭配、和谁一起吃、先上哪一道，背后都有一套被默认的规矩和分寸。",
+      "所以，一个地方的味道里，往往藏着这个地方看待世界的方式。下次在街边买到一份从没吃过的小吃，可以多问一句：它为什么是这个味道，为什么这个时候吃，为什么这样端上来。顺着这几个问题往下走，一顿饭能通向的东西，会比一顿饭本身大得多。"
+    ],
+    "topics": [
+      "文化与遗产",
+      "食物与日常"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742088.shtml",
+      "originalTitle": "从街头小吃到八大菜系 吸引他的是中餐背后的中国文化与哲学",
+      "publishedAt": "Thu, 3 Dec 2026 16:51:35 +0800",
+      "retrievedAt": "2026-12-03T21:07:39.729Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-03T21:07:38.947Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-04/2026-12-04-87d936.webp",
+      "alt": "冷灰纸面上俯视的素色碗碟与筷子，碗中升起一缕曲线",
+      "caption": "一餐之中，藏着文化的层次。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-04-garment-workers-in-cambodia-are-feeling-the-heat",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "柬埔寨制衣工人受气候变化高温冲击，时装品牌也将受影响",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-04",
+    "intro": "一项在金边访谈制衣工人和劳工组织者的研究显示，工厂高温、失效的审计机制和沉重的债务压力正在叠加，而气候变化正加剧这一危机。",
+    "paragraphs": [
+      "如果你衣柜里有大品牌的衣服，其中一些很可能是在柬埔寨缝制的。柬埔寨约有90万制衣工人。2025年，研究团队两名成员在首都金边用十天时间访谈了制衣工人和劳工组织者。研究想弄清楚：品牌每年开展审计、发布行为准则、设置申诉机制，为何仍无法识别车间的真实处境？与此同时，气候变暖正让问题更严峻。",
+      "柬埔寨本就炎热潮湿，制衣工厂内部更热。2026年，工人在车间实测温度达34至38°C，其中一家工厂湿度超过80%。为应对高温，工人被提供湿布裹头降温。一位工会负责人回忆，十年前曾发生大规模晕厥事件，并担忧未来可能重演。下雨时部分工厂会进水，造成不安全条件；饮用水受污染，病媒传播疾病风险上升。国际劳工组织估计，在33°C至34°C环境下从事中等强度工作，人的劳动能力将下降一半；若按件计酬，工人收入随之减半。许多工人因担心收入中断而不敢停工休息。",
+      "品牌派来的访客，常代表澳大利亚或国际时尚品牌。但他们未必能看见真实状况。一位工会负责人指出：‘他们只在冷季来检查，不在热季。’另一位表示，工厂管理者仅在访客到厂时才测量温度、噪音和光照。工人在接受现场问询时普遍担忧失业，不愿投诉；代表工人的独立工会也 routinely 被排除在审计过程之外。贴在墙上的行为准则，被一位工会负责人直言：‘他们写是一回事，做是另一回事。’",
+      "柬埔寨工厂主要的申诉系统是线上运行的：工人需扫描二维码并填写表格。劳工权利组织CENTRAL表示：‘没人知道怎么操作，这几乎不可能。’即便投诉最终送达品牌方，后续整改（即修复违规行为）也极为困难——品牌要求提供不合规证据，举证责任常落在工人身上。CENTRAL描述相关案例需‘大量努力和资源，才能让公司承认、认可并解决问题’。与此同时，柬埔寨人均小额信贷债务居全球最高。有工人向雇主借款支付房租与食物开销。CENTRAL代表称：‘我认识的几乎所有工人都背负着相当沉重的债务。’部分厂主以约20%年利率放贷，并直接从工资中扣还，进一步扭曲本已失衡的劳资关系。研究者指出，这种债务结构可能导向现代奴隶制及债务束缚型性工作。",
+      "品牌自身的采购实践深刻影响着工人处境：订单报价多少、交货时限多紧，直接决定工资水平与加班强度。低价零售、微薄利润与严苛交期，共同压低工资、推高加班。国际劳工组织对87个国家1454家供应商的调查显示，39%曾接受低于生产成本的订单。研究者呼吁，品牌须超越‘创可贴式’补救，转而审视自身行为，投资长期方案：如工人培训、资助工厂通风与降温设施、在供应商合同中写入具法律约束力的高温作业上限。澳大利亚政府已提议设立新刑事罪名，惩处未能预防现代奴隶制的公司。面对气候加剧的热应激风险，改善工作条件比以往任何时候都更紧迫——车间里的温度，不该只在有人来访时才被测量。"
+    ],
+    "topics": [
+      "经济与商业",
+      "气候与能源"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "The Conversation",
+      "region": "international",
+      "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
+      "originalTitle": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+      "publishedAt": "2026-12-03T02:47:59Z",
+      "retrievedAt": "2026-12-03T21:09:47.892Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-03T21:09:43.381Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 31,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-11-30-bbd82f",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "火星上的五星红旗，为什么用卷轴的方式展开",
@@ -3212,199 +3424,6 @@
         "evidenceCount": 6,
         "correctionCount": 8,
         "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-13-the-evolving-story-of-how-chemistry-became-biolo",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "化学怎样一步步变成了生命",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "科学家花了七十多年，用实验和推理一点点拼出地球上的生命最初是怎么从普通分子中诞生的。",
-    "paragraphs": [
-      "大约46亿年前，太阳系诞生了。地球刚形成时像一个滚烫的火球，被陨石不停撞击。后来它慢慢冷却，出现了酸性的海洋，天空是粉红色的二氧化碳气体——但那时还没有生命。直到约3亿年后，地球条件变得合适，一些分子开始自发地组合、复制、传递信息，形成了能自我维持的系统。这，就是生命最原始的起点。",
-      "过去几十年，科学家一直在争论：最早出现的是哪一类分子？是能储存遗传信息的RNA，还是包裹细胞的脂质泡泡？是构成蛋白质的氨基酸，还是参与能量转化的代谢小分子？争论了很久，却始终没有统一答案。有人甚至觉得，这个领域正处在‘危机’之中——但正是这种困惑，推动新一代研究者换了一种思路：不执着于‘谁第一个’，而是去理解‘化学反应怎样一步步演变成有生命的系统’。",
-      "1952年，23岁的研究生斯坦利·米勒做了一个著名实验：他用玻璃装置模拟早期地球环境——烧瓶里装水代表原始海洋，混合甲烷、氨气、水蒸气和氢气等气体代表原始大气，再用电火花模拟闪电。一天后，瓶底出现了深褐色的黏稠物，里面含有五种氨基酸——而氨基酸正是组成蛋白质的基本单元。这是人类第一次用实验证明：生命的基础材料，可以在远古地球的自然条件下自己产生。",
-      "不久之后，DNA双螺旋结构被发现，大家意识到：遗传信息的传递可能才是关键。于是研究焦点转向‘基因分子怎么起源’。但后来科学家越来越清楚：生命不是靠某一种分子单打独斗建成的，而是需要三样东西一起工作——能存信息的基因、能供能量的新陈代谢、还有能把它们包起来的细胞膜。这三者如何在没有生命的世界里协同出现，才是真正的难题。",
-      "今天的科学家不再只从化学或生物单方面出发。有的从现存生命倒推，用基因技术探索古老分子；有的从无机世界出发，混合各种化学物质，看哪些组合能表现出类似生命的特征；还有的在实验室里设计全新的、地球上从未存在过的生化系统。他们问的问题也变了：不只‘生命是什么’，更关心‘生命做了什么’——在远古地球上，在培养皿里，甚至在别的星球上。"
-    ],
-    "topics": [
-      "生命起源",
-      "化学与生物学",
-      "科学争论"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
-      "originalTitle": "The Evolving Story of How Chemistry Became Biology",
-      "publishedAt": "Thu, 12 Nov 2026 15:45:27 +0000",
-      "retrievedAt": "2026-11-13T02:00:01.680Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T01:59:58.759Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-13/2026-11-13-the-evolving-story-of-how-chemistry-became-biolo.webp",
-      "alt": "分子结构线条渐变为细胞轮廓的抽象图示",
-      "caption": "从分子到生命的漫长拼图",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-13-2026-a5157a",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "2026泉州南少林功夫精英赛开幕 逾千名海内外选手参赛",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "2026年11月12日，2026泉州南少林功夫精英赛在福建泉州开幕，逾千名海内外选手参赛。",
-    "paragraphs": [
-      "2026年11月12日，福建泉州，2026泉州南少林功夫精英赛开幕。中国新闻网报道指出，逾千名海内外选手参赛。",
-      "这是一场以‘南少林功夫’为项目的比赛，举办地在泉州，赛事名称明确标注年份‘2026’，已正式开幕。",
-      "逾千名选手——即超过一千人，规模相当于一所普通小学的全体学生。他们从中国各地及境外赶来参赛。",
-      "‘海内外’表明参赛者不仅来自中国大陆，还包括境外选手，体现南少林功夫的跨地域影响力。",
-      "目前报道仅披露赛事开幕及参赛规模，尚未公布比赛结果。但可推知：台上数分钟的展示，背后是选手经年累月的坚持与训练。"
-    ],
-    "topics": [
-      "体育",
-      "文化"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网体育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-12/10731137.shtml",
-      "originalTitle": "2026泉州南少林功夫精英赛开幕 逾千名海内外选手参赛",
-      "publishedAt": "Thu, 12 Nov 2026 20:45:31 +0800",
-      "retrievedAt": "2026-11-13T02:00:45.377Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T02:00:43.797Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-12-how-a-metabolic-spark-could-have-jump-started-li",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "生命的起点，也许是一团会自己转起来的化学反应",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-12",
-    "intro": "有研究者认为，在基因和细胞出现之前，能量驱动的化学反应循环可能已经点亮了生命的第一缕光。",
-    "paragraphs": [
-      "今天每一个活着的细胞都在做同一件事：从周围收集化学能，把它们转化、储存、再利用。这套本领叫代谢。它已经在地球上不间断地烧了四十多亿年，驱动着维系生命的那张无比复杂的化学反应网。但有些研究者提出了一个更大胆的想法：代谢不只是生命的功能，它也许就是生命开始的地方。",
-      "它的核心论点很朴素：如果没有一个能自我维持、持续提供能量的反应，那么细胞生命所需的那种又大又复杂的分子，根本没法被造出来。德国杜塞尔多夫海因里希·海涅大学的进化生物学家威廉·马丁说：“It synthesizes genes that contain the information to produce the catalysts that keep this reaction going, and those catalysts have changed over time.” 早在1968年，美国生物物理学家哈罗德·莫罗维茨提出：能量流过系统，会把系统组织起来；他将这一思想应用于“proto-metabolism”概念，认为来自太阳或地质过程的能量，可推动化学网络进入热力学上更有利的自我维持反应，久而久之，这些反应就可能变成生物反应。",
-      "那么，最初的那种反应可能长什么样？一个很简单的版本，是今天某些微生物仍在使用的乙酰辅酶A途径。它们用氢和二氧化碳作为原料，一边制造复杂的有机分子，一边获得化学能。问题是，什么样的环境能点燃这类像生命一样的反应？1970年代末，深海潜水器第一次发现了海底热液喷口——那是海底的裂口，被地热加热、富含溶解金属的水从那里涌进海水。1980年代末到1990年代初，拥有化学博士学位的专利律师金特·韦希特斯豪泽提出了“iron-sulfur world”的设想：在那种早期地球环境里，喷口周围聚集的铁硫矿物，可以像催化剂一样推动乙酰辅酶A这样的反应自我维持下去。二氧化碳和氢先被转化成乙酸、丙酮酸这类含碳化合物，同时把能量释放回环境。氢提供能量，金属催化剂让这个循环不断转下去。",
-      "为了检验这条路是否真的走得通，马丁和同事在实验室里模拟了热液喷口附近的温度和压力。2020年，他们报告说，喷口里常见的二氧化碳和氢，加上那里同样常见的镍和铁矿物，可以结合起来生成甲酸、乙酸和丙酮酸。这项研究的第一作者、德国马克斯·普朗克陆地微生物研究所的生物化学家玛蒂娜·普赖纳说，这些化合物本质上是乙酰辅酶A途径的“spine”。她指出：“show that it’s possible to start these reactions before you have anything else,” including RNA or proteins.",
-      "不过，也有科学家认为热液喷口那种高温高压未必是必需的。同样在2020年，美国加州斯克里普斯研究所有机化学家拉马纳拉亚南·克里希纳穆尔蒂和同事展示：早期地球环境中可能存在的两种小分子，丙酮酸和乙醛酸，能够互相反应，生成逆向柠檬酸循环的几乎所有组分。这个循环与乙酰辅酶A循环类似。关键在于，这一过程不需要任何金属催化剂，温度和水环境也远远没有那么极端。换句话说，代谢的第一把火，也许是在一汪温热的水洼里点起来的，而不一定是在深海的高压锅里。",
-      "剩下的是最难的部分。无论是哪种环境点的火，人们都还不清楚，最初的代谢反应是怎么变得足够稳定，又是怎么一步步长出复杂性的。能够存储和复制信息的遗传物质，可能是必要的，因为只有它才能把原始代谢反应中出现的一点改进，一代代传下去。研究者还需要弄清代谢和遗传信息之间是怎么接上线的，以及这些原始代谢反应被包进细胞膜以后，怎样才能共存而不彼此破坏。克里希纳穆尔蒂说：“How best can we mix them together so that we don’t get a complete mess that we can’t analyze?” “That is the challenge.”",
-      "整篇听下来，代谢先行说最迷人的地方不是它给出了结论，而是它把问题倒过来问：也许不是生命学会了利用能量，而是能量的流动先组织出了某种东西，然后那种东西慢慢活了起来。"
-    ],
-    "topics": [
-      "生命与演化",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-      "originalTitle": "How a Metabolic Spark Could Have Jump-Started Life",
-      "publishedAt": "Wed, 11 Nov 2026 15:10:30 +0000",
-      "retrievedAt": "2026-11-12T02:22:00.576Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-12T02:21:54.807Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 7,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-12/2026-11-12-how-a-metabolic-spark-could-have-jump-started-li.webp",
-      "alt": "冷灰纸面上，细线环形箭头首尾相接，环内点缀微光粒子。",
-      "caption": "能量循环，或许先于生命。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-12-some-video-games-offer-mental-health-benefits",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "青少年玩心理健康游戏六周，一年后抑郁症状少于玩普通游戏的同学",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-12",
-    "intro": "一项随机对照试验发现，青少年玩专门设计的心理健康游戏六周后，一年后的抑郁症状比玩普通游戏的同学更少。",
-    "paragraphs": [
-      "想象一下，你最好的朋友渐渐疏远你，你觉得是你的错。在一款叫 PlaySmart 的游戏里，你可以扮演这位朋友的朋友，回到过去，看看是什么把她推远，再试试不一样的选择。选对了，故事会变，你们仍然是朋友。",
-      "这不是普通的娱乐游戏。它想教青少年一件具体的事：当朋友或自己遇到心理健康困扰，甚至卷入阿片类药物滥用时，什么时候该求助、该怎么求助。游戏由达特茅斯大学 Geisel 医学院的医生和行为科学家 Lynn Fiellin 参与开发。Fiellin 说，玩家能‘看到会发生什么——好的和坏的’。",
-      "游戏到底有没有用？Fiellin 的团队没有只凭感觉判断。他们把游戏带进康涅狄格州 15 所高中，让学生随机分成两组：一组玩 PlaySmart，另一组玩其他未专为健康教育设计的游戏，比如《模拟人生》。两组都每周玩一两次，持续六周。结果发表在 8 月 17 日的《JAMA Network Open》。一年后，玩 PlaySmart 的青少年报告的抑郁症状更少。",
-      "为什么会有这种差别？研究里有一条线索。刚玩完时，PlaySmart 组对阿片类药物了解更多，也更觉得它危险。三个月后，他们还记得不少知识，但那种危险感在减弱。变化更持久的是另一件事：他们更愿意把找治疗师或辅导员帮忙看成一件好事。这种态度在研究期间一直比较稳定。研究者认为，这可能有助于解释抑郁症状为什么减少。Fiellin 说，光是知道‘有帮助的机会和选择存在’，也许就起了作用。",
-      "没有参与这项研究的韦尔斯利学院研究者 Linda Charmaraman 说，这类‘严肃游戏’不少，但效果能持续一年以上的很少见。她也强调，知道如何和何时求助对抑郁的干预和预防非常重要。很多青少年觉得，必须等到非常严重的事情发生才值得求助，其实不是这样，越早开口越好。",
-      "PlaySmart 出自 2009 年成立的 play2PREVENT 实验室。Fiellin 说自己看到孩子沉浸在游戏里，想到可以用屏幕来传递健康知识和技能。团队和游戏设计师合作，还让青少年给早期版本挑毛病，比如衣服不真实、俚语太过时。游戏不放在应用商店，而是由学校或教师联系项目方引入。另一个防烟游戏 Smokescreen 目前有近一万名活跃玩家。团队还在做两款新游戏，一款面向自闭症孩子和家庭，聚焦识别神经多样性人群的优势；另一款关注社交媒体与心理健康，目标是帮助孩子和家长更好地使用社交媒体并做出更好选择。"
-    ],
-    "topics": [
-      "心理与情绪",
-      "影视与游戏"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/video-games-help-mental-health",
-      "originalTitle": "Some video games offer mental-health benefits",
-      "publishedAt": "Wed, 11 Nov 2026 11:30:00 +0000",
-      "retrievedAt": "2026-11-12T02:23:03.543Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-12T02:22:59.807Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
       }
     }
   }
