@@ -1,5 +1,212 @@
 [
   {
+    "slug": "2026-12-05-b08538",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "郭永怀没能给女儿买成棉鞋，后来天上有了以他命名的星",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-05",
+    "intro": "1968年11月，在青海核试验基地工作的郭永怀给女儿写信，说棉鞋暂时买不到；一个月后，他乘坐的飞机失事。",
+    "paragraphs": [
+      "1968年11月3日，正在青海核试验基地攻坚的郭永怀，在写给女儿的家书中写道：‘布鞋暂没有，你是否画个脚样寄来，待有了货一定买。这里有一种翻皮棉鞋，本想代你买一双，因为尺寸没有，没敢买。’那一年，他将17岁的女儿郭芹送到了呼伦贝尔插队。当地最低温度可达零下40℃，女儿没有过冬棉鞋，便写信求助。郭永怀特意到科研基地的小卖部寻找鞋子，却因不知道女儿鞋码，最终没能买成。",
+      "这件事他一直记挂在心上。11月15日，他又给妻子李佩写了一张纸条：‘我准备把工作安排妥当之后回京一趟，估计在20号之后。鞋过西宁时买，鞋号码似乎不统一，临时判断一下，大点也不要紧。’他还想着，等回京途中经过西宁，再为女儿把鞋买好。然而，这个再寻常不过的父亲承诺，最终却再也没有机会兑现。",
+      "1968年10月，59岁的郭永怀赴青海核试验基地，为我国第一颗热核导弹发射试验做准备。在海拔3000多米的高原上，他和同事们一起在极端困难的条件下坚持工作。他原本计划在11月20日之后返回北京，却因基地工作迟迟未能安排妥当，一再推迟行程。12月4日，他在试验中取得了关键突破，捕捉到了一个重要的线索。为了尽快将数据带回北京汇报，他顾不上休息，匆匆收拾行囊，将文件层层包裹装入公文包，连夜从青海赶往兰州，准备换乘飞机回京。",
+      "尽管中央为了保护科学家，特意叮嘱尽量不要乘坐夜航飞机，但郭永怀为了节省时间，经常选择乘飞机，他说夜航打个盹就到了，第二天可以照常工作。12月5日19时15分，郭永怀乘坐的飞机飞抵北京空域，降落过程中突发故障坠毁，不幸罹难。在郭永怀遇难22天后，我国第一颗热核导弹试验成功，氢弹的武器化得以实现。同年12月25日，郭永怀被中央授予‘烈士’称号。",
+      "早在1956年，当时已经是美国康奈尔大学终身教授的郭永怀，在美国放开中国留学生离境禁令后，便着手执行几年前就已做出的决定：放弃国外优越的科研条件和生活待遇，回到朝思暮想的祖国。此前，为了回国，他拒绝签署美国方面的保密协议，也没有申请加入美国国籍。临行前，担心美国方面以他掌握涉密资料为由阻挠，他在欢送宴上，将自己多年积累的研究手稿付之一炬。面对妻子的惋惜，郭永怀却说：‘没关系，知识都在科学家的脑袋中，他们拿不走。’1956年9月，郭永怀携妻女踏上归国之路。回国后，他把研究方向从熟悉的航空工程拓展到国家急需的科研领域，参与了我国近代力学事业的规划和建设，带领科研人员开展相关研究，培养了一批年轻人才。1960年，他受命担任第二机械工业部第九研究院副院长，负责组织核武器研制中的力学研究。此后，他又投身导弹和人造卫星的研制。1999年，郭永怀被追授‘两弹一星’功勋奖章，他也是获此殊荣的科学家中，唯一一位以烈士身份被追授的人。",
+      "由于长期从事绝密工作，和家人聚少离多，郭永怀女儿年幼过生日时向他要礼物，他只好满怀歉意地指着天上的星星说，以后天上会多一颗星星，那就是爸爸送你的礼物。1970年4月24日，‘东方红一号’卫星成功发射。他的女儿终于收到了这份迟来的生日礼物。2018年7月，国际小行星中心将编号为212796号的小行星正式命名为‘郭永怀星’。当年父亲指给女儿看的那片星空，如今又多了一颗以他名字命名的星星。"
+    ],
+    "topics": [
+      "历史",
+      "航天与宇宙"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575857.shtm",
+      "originalTitle": "郭永怀：他欠女儿一双棉鞋，却送给她一颗星星",
+      "publishedAt": "2026-12-05 09:26",
+      "retrievedAt": "2026-12-05T03:00:07.544Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-05T03:00:05.875Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-05-how-the-world-wiped-out-smallpox-for-under-two-b",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "全世界为消灭天花花了不到20亿美元",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-05",
+    "intro": "一场被普遍认为不可能成功的全球行动，如何靠环状接种和一次次绕路，把天花从世界上抹掉。",
+    "paragraphs": [
+      "今天世界上已经没有天花，疟疾却还在。这个结果让很多人意外，因为当年看起来更有希望被彻底消灭的，恰恰是疟疾。而消灭天花，按今天的钱算，总共花了不到二十亿美元，大约相当于在美国修十几英里州际高速公路。技术上它并不难，钱也不算多，难的是政治和操作，几乎每一步都差点走不下去。",
+      "二战后的十年，医学界觉得几乎没有做不到的事。青霉素让细菌感染大幅减少，还成了梅毒和雅司病的一剂治愈药；链霉素成为第一种能有效治疗结核的药物；最早的小儿麻痹疫苗和一些早期化疗药物也在此时出现。杀虫剂帮助在美国、欧洲、东亚和许多岛国清除了疟疾。弗雷德·索珀领导了1950年代消灭城市黄热病的大规模行动，并将天花从西半球几乎所有国家驱除。",
+      "但喷气客机让长途旅行猛增，隔离越来越难执行：花几年清干净的病，可能几个小时就被带回来。于是新成立的世界卫生组织开始协调全球根除行动。1952年，它和联合国儿童基金会一起启动雅司病根除项目，1955年又启动疟疾根除项目。两个项目都没达成最终目标，但进展迅速：雅司病全球病例减少了约95%，疟疾在几十个国家被清除。天花却几乎排不上议程。1953年，世卫组织一位即将离任的总干事提议用五年时间消灭天花，多数国家代表反对，理由是这只是一个地区性问题，行动失败还会损害世卫组织的信誉。",
+      "今天的对比显得奇怪：疟疾还在，天花没了。原因之一是，富裕国家靠疫苗已经让天花很罕见，可在穷国让足够多的人接种，要越过更难的文化和政治障碍，还要投入大笔钱建公共卫生系统。而消灭疟疾主要靠喷洒杀虫剂，不必碰那些让一些人担心的深层社会干预。所以疟疾项目更受欢迎，尤其受美国欢迎。1949年苏联阵营退出世卫组织之后，美国在其中的影响力很大。",
+      "苏联阵营回来后的第一批动作之一，就是重新提出消灭天花。1958年，苏联卫生部副部长维克托·日丹诺夫提出方案：苏联在本国早已消灭天花，却仍在给全民接种，为的是防止从邻国传进来；美国也一样，每年在常规接种和入境防控上花掉大约1.5亿美元，相当于今天的大约十亿美元。与其各自防守，不如由世卫组织协调，给非洲和亚洲剩下的流行国家接种，用十年时间彻底根除。冻干疫苗也刚刚问世，在炎热气候里能保存数年，苏联还能以工业规模供货，最终提供了超过十亿剂。决议一致通过，却没有配套的资金。当时的世卫总干事马科利诺·坎道不相信天花能被消灭，美国也仍然盯着疟疾。",
+      "此后八年，天花项目几乎什么都没做成：疟疾每年拿到大约1300万美元，天花只有几十万美元；疟疾有五百多名专职人员，天花只有一名全职医生和几位兼职顾问。两个项目都要熬过预算争吵、外交优先级变化、战争和领导层更替，最后活下来的只有天花，疟疾项目在1963年基本垮掉，因为美国发现它超支，干脆撤掉了全部资金。天花的转机来得绕。1964年，西非启动了一个麻疹消除项目，由上沃尔特（今布基纳法索）的卫生部长推动，由美国新成立的国际开发署出资。可这个项目没有长期打算：团队给一片地区接种完就撤，这期间新出生的孩子已经足够多，疫情又会重来。麻疹传得太快，不持续维持高接种率就压不住。天花的活路，恰恰是从这条弯路里长出来的。结局很多人都知道，但它差一点就没发生。"
+    ],
+    "topics": [
+      "健康与医学",
+      "历史"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Works in Progress",
+      "region": "international",
+      "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
+      "originalTitle": "How the world wiped out smallpox for under two billion dollars",
+      "publishedAt": "Fri, 04 Dec 2026 14:02:35 GMT",
+      "retrievedAt": "2026-12-05T03:03:22.741Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-05T03:03:17.086Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-05/2026-12-05-how-the-world-wiped-out-smallpox-for-under-two-b.webp",
+      "alt": "纸感背景上由小圆点围成的开口环，环外散落几个孤立圆点。",
+      "caption": "一圈点，围住一条传播链。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-05-f18b48",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "浙江宁波发现中国目前年代最早、埋藏最深海岸贝丘遗址",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-05",
+    "intro": "宁波发现云湖遗址，这是中国目前年代最早、埋藏最深的海岸贝丘遗址。",
+    "paragraphs": [
+      "12月4日，浙江宁波举行万年云湖遗址重大考古发现新闻发布会。会上宣布，宁波发现中国目前年代最早、埋藏最深的海岸贝丘遗址——云湖遗址。",
+      "中国社会科学院学部委员、一级研究员，宁波地域文明探源工程首席专家王巍表示，宁波发现中国目前年代最早、埋藏最深的海岸贝丘遗址——云湖遗址。",
+      "云湖遗址是中国目前年代最早、埋藏最深的海岸贝丘遗址。这两个‘最’同时出现，说明该遗址出现年代早，且被后期地层覆盖深厚。",
+      "王巍指出，云湖遗址为深入研究中华海洋文化的早期起源与发展演进提供了不可替代的万年序列实证。",
+      "贝壳堆积是海岸贝丘遗址的核心特征，它记录了古代人类在海岸地带长期生活、采集贝类等生计活动。",
+      "发布会所称‘目前’指截至此次发布时的最新认识；宁波地域文明探源工程仍在持续开展，后续工作可能更新相关认识。"
+    ],
+    "topics": [
+      "历史"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742985.shtml",
+      "originalTitle": "浙江宁波发现中国目前年代最早、埋藏最深海岸贝丘遗址",
+      "publishedAt": "Fri, 4 Dec 2026 20:14:45 +0800",
+      "retrievedAt": "2026-12-05T03:04:22.292Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-05T03:04:21.238Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
+    "slug": "2026-12-05-alien-menace-or-victim-of-xenophobia-the-battle",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "英国街头的绿色鹦鹉，为什么被叫成了“入侵者”",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-05",
+    "intro": "一群在英国城市里住了几十年的鹦鹉，忽然被重新描述成生态威胁；卫报的长读文章由此追问：‘入侵物种’这个概念本身有没有问题。",
+    "paragraphs": [
+      "在英国的城市里，鹦鹉已定居几十年，因翠绿羽毛广受喜爱。原文明确指出：‘Established in UK cities for decades and much loved for their green plumage, the Himalayan birds…’",
+      "这些来自喜马拉雅地区的鸟，如今被重新描述为‘an ecological threat’（生态威胁）。原文直接陈述：‘…have been recast as an ecological threat.’",
+      "文章进一步质疑概念本身：‘But is the idea of invasive species itself a problem？’——这正是全文核心追问，原文以问句形式原样呈现。",
+      "标题直指张力：‘Alien menace or victim of xenophobia？’（外来威胁，还是排外情绪的受害者？），原文标题完整包含这对并置概念，构成对‘本地/外来’标签政治性的根本质询。"
+    ],
+    "topics": [
+      "生命与演化"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Guardian Long Read",
+      "region": "international",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/04/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets-podcast",
+      "originalTitle": "Alien menace or victim of xenophobia? The battle over Britain’s parakeets – podcast",
+      "publishedAt": "Fri, 04 Dec 2026 05:00:36 GMT",
+      "retrievedAt": "2026-12-05T03:06:24.122Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-05T03:06:22.818Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 0,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "Alien Menace or Victim of Xenophobia? The Battle Over Britain’s Parakeets",
+      "intro": "A bright green bird has lived in UK cities for decades. Many people love it for its green plumage. But it has been recast as an ecological threat.",
+      "paragraphs": [
+        "In UK cities, a bright green bird has been established for decades. The Guardian calls them Himalayan birds. Many people love them for their green plumage.",
+        "They have been recast as an ecological threat. This shift is the focus of a Guardian Long Read by David Wingrave.",
+        "The article’s title poses a question: 'Alien menace or victim of xenophobia?' It asks whether the parakeet is truly a danger — or whether fear of outsiders is shaping how we see it.",
+        "The piece asks another question: 'But is the idea of invasive species itself a problem?' That question goes beyond one bird species.",
+        "The podcast is read by John Robins. One photograph shows parakeets flying to roost in Hither Green cemetery. The image is credited to Sam Hobson/Nature Picture Library/Alamy.",
+        "So the next time you spot a green bird in a city park, remember this debate. People disagree about what the bird represents."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-05T03:14:24.721Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-05/2026-12-05-alien-menace-or-victim-of-xenophobia-the-battle.webp",
+      "alt": "冷灰纸感背景上一只鹦鹉剪影停在栏杆上，远处是抽象楼宇色块。",
+      "caption": "被重新命名的城市邻居。",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-04-kaboom-how-to-study-the-science-of-explosions",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "工厂、糖厂、货船爆炸背后：科学家仍在研究爆炸的物理",
@@ -3229,218 +3436,6 @@
         "reviewedAt": "2026-11-13T02:02:45.403Z",
         "reviewer": "qwen-plus",
         "evidenceCount": 11,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-13-ce8bd5",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "“外婆家的美术馆”影像展在浙江桐乡开展 留存江南小镇变迁史",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "一场名为“外婆家的美术馆”的影像展，近日在浙江桐乡开展，旨在留存江南小镇的变迁史。",
-    "paragraphs": [
-      "据中国新闻网2026年11月12日报道，‘外婆家的美术馆’影像展在浙江桐乡开展，它要留存的是江南小镇的变迁史。这里展出的不是油画和雕塑，而是照片等影像记录。",
-      "所谓‘变迁史’，指的是小镇这些年发生的渐进式变化：房屋翻新、老街改造、生活方式更迭。这类变化往往缓慢而细微，身处其中的人未必察觉，回望时才发觉原貌已难寻。影像的价值正在于定格某一时刻，使后来者仍可看见。",
-      "展览名称中‘外婆家’三字尤为关键——它将‘美术馆’这一看似疏离的概念，拉回到每个家庭那本泛黄的旧相册里。一个小镇的历史，未必载于典籍，而常藏于外婆家的相册、抽屉、灶台边。当这些零散的日常被系统收集、并置呈现，普通人的生活便成为可被看见的历史。",
-      "地方发展加速时，人容易遗忘它原本的模样。这样的展览，是帮人在变化中辨认来路，也让孩子知道：脚下这条街，曾经是什么样子。",
-      "该报道未提及展览具体展品、展期、策展人或开幕时间等细节。"
-    ],
-    "topics": [
-      "艺术与设计",
-      "历史"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-12/10731152.shtml",
-      "originalTitle": "“外婆家的美术馆”影像展在浙江桐乡开展 留存江南小镇变迁史",
-      "publishedAt": "Thu, 12 Nov 2026 21:08:46 +0800",
-      "retrievedAt": "2026-11-13T01:57:42.450Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T01:57:40.631Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-13/2026-11-13-ce8bd5.webp",
-      "alt": "江南老屋一角，木窗旁放着旧相框与泛黄照片",
-      "caption": "影像留存小镇旧时光",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-13-from-the-archive-weizenbaum-s-nightmares-how-the",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "造出第一个聊天机器人的人，后来为什么反对人工智能",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "他让机器学会了对话，也最早提醒人们：机器不是人。",
-    "paragraphs": [
-      "今天，和一台机器说话已经不算新鲜事。你在手机里敲一行字，它就像一个很有耐心的人，一句一句回你。可是在人工智能刚刚起步的时候，第一个能这样陪人对话的程序被造出来，造它的人却没有为此高兴。后来，他成了人工智能最尖锐的批评者之一。",
-      "这个人叫约瑟夫·魏岑鲍姆，是一位计算机科学家。《卫报》长读栏目重播的这篇人物回顾说，他亲身站在人工智能的起点上。他写出的那个程序叫ELIZA，被称作世界上第一个聊天机器人。",
-      "但魏岑鲍姆后来调转了方向，站到了人工智能的对面，态度非常坚决。他反复强调一条界线：我们永远不能把计算机和人混为一谈。",
-      "这条界线说起来像常识，守住却很难。一个程序能接住你的话，能顺着你的语气往下说，你的心里就会自动补上一些东西。比如你说一句今天很难过，它回你一句安慰的话，你会忍不住想：它听懂了吗？它在意吗？它是不是有点像我？机器模仿得越像，这个自动补上的动作就越难刹住。魏岑鲍姆要挡住的，正是人把机器当成人的那一步。",
-      "这件事放到今天更有分量。聊天机器人已经走进课堂和家庭，孩子也会对着它说话、向它提问。这时候真正该问的，也许不是机器还能聪明到什么程度，而是哪些事可以交给它，哪些必须留给人。一个答案是从哪里来的，谁来判断它对不对，出了错由谁负责——这些问题，机器自己回答不了。",
-      "魏岑鲍姆留下的故事有一点耐人寻味。他造出了一个让人以为在跟人说话的东西，然后又花了很长时间提醒别人：它不是人。技术在往前走，这条线画在哪里，仍然要由人来定。"
-    ],
-    "topics": [
-      "人工智能伦理",
-      "聊天机器人历史",
-      "技术家的责任"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Guardian Long Read",
-      "region": "international",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/11/from-the-archive-weizenbaums-nightmares-how-the-inventor-of-the-first-chatbot-turned-against-ai-podcast",
-      "originalTitle": "From the archive: Weizenbaum’s nightmares: how the inventor of the first chatbot turned against AI – podcast",
-      "publishedAt": "Wed, 11 Nov 2026 05:00:31 GMT",
-      "retrievedAt": "2026-11-13T01:58:31.107Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T01:58:28.369Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Man Who Built the First Chatbot, Then Turned Against AI",
-      "intro": "One computer scientist stood at the very beginning of artificial intelligence. He built the first chatbot. Then he spent years warning people about it.",
-      "paragraphs": [
-        "Imagine you are in a room with a machine that answers you in words. You type something. Words come back. It feels like a conversation. Now imagine the person who built that machine telling you to be careful. That is the story here. It is from a Guardian Long Read piece. It was written by Ben Tarnoff. It comes from the archive.",
-        "Joseph Weizenbaum was a computer scientist. He was there at the dawn of artificial intelligence. He was also the inventor of the first chatbot. By Ben Tarnoff. Read by Sam Peter Jackson.",
-        "Weizenbaum was adamant that we must never confuse computers with humans. He was firm and clear about that point. He kept drawing that line again and again.",
-        "A machine that answers in ordinary words invites you to treat it like a person. It is easy to forget what is actually happening. Something is producing text that fits your question.",
-        "This matters more now than ever. Chatbots are part of daily life. We talk to them casually. So Weizenbaum's warning is not a museum piece.",
-        "Next time you use a chatbot, pause for a second. Ask yourself what the machine can actually do. Ask yourself what it cannot. The man who made the first one wanted you to keep asking that."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T02:03:32.998Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-13-the-evolving-story-of-how-chemistry-became-biolo",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "化学怎样一步步变成了生命",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "科学家花了七十多年，用实验和推理一点点拼出地球上的生命最初是怎么从普通分子中诞生的。",
-    "paragraphs": [
-      "大约46亿年前，太阳系诞生了。地球刚形成时像一个滚烫的火球，被陨石不停撞击。后来它慢慢冷却，出现了酸性的海洋，天空是粉红色的二氧化碳气体——但那时还没有生命。直到约3亿年后，地球条件变得合适，一些分子开始自发地组合、复制、传递信息，形成了能自我维持的系统。这，就是生命最原始的起点。",
-      "过去几十年，科学家一直在争论：最早出现的是哪一类分子？是能储存遗传信息的RNA，还是包裹细胞的脂质泡泡？是构成蛋白质的氨基酸，还是参与能量转化的代谢小分子？争论了很久，却始终没有统一答案。有人甚至觉得，这个领域正处在‘危机’之中——但正是这种困惑，推动新一代研究者换了一种思路：不执着于‘谁第一个’，而是去理解‘化学反应怎样一步步演变成有生命的系统’。",
-      "1952年，23岁的研究生斯坦利·米勒做了一个著名实验：他用玻璃装置模拟早期地球环境——烧瓶里装水代表原始海洋，混合甲烷、氨气、水蒸气和氢气等气体代表原始大气，再用电火花模拟闪电。一天后，瓶底出现了深褐色的黏稠物，里面含有五种氨基酸——而氨基酸正是组成蛋白质的基本单元。这是人类第一次用实验证明：生命的基础材料，可以在远古地球的自然条件下自己产生。",
-      "不久之后，DNA双螺旋结构被发现，大家意识到：遗传信息的传递可能才是关键。于是研究焦点转向‘基因分子怎么起源’。但后来科学家越来越清楚：生命不是靠某一种分子单打独斗建成的，而是需要三样东西一起工作——能存信息的基因、能供能量的新陈代谢、还有能把它们包起来的细胞膜。这三者如何在没有生命的世界里协同出现，才是真正的难题。",
-      "今天的科学家不再只从化学或生物单方面出发。有的从现存生命倒推，用基因技术探索古老分子；有的从无机世界出发，混合各种化学物质，看哪些组合能表现出类似生命的特征；还有的在实验室里设计全新的、地球上从未存在过的生化系统。他们问的问题也变了：不只‘生命是什么’，更关心‘生命做了什么’——在远古地球上，在培养皿里，甚至在别的星球上。"
-    ],
-    "topics": [
-      "生命起源",
-      "化学与生物学",
-      "科学争论"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
-      "originalTitle": "The Evolving Story of How Chemistry Became Biology",
-      "publishedAt": "Thu, 12 Nov 2026 15:45:27 +0000",
-      "retrievedAt": "2026-11-13T02:00:01.680Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T01:59:58.759Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-13/2026-11-13-the-evolving-story-of-how-chemistry-became-biolo.webp",
-      "alt": "分子结构线条渐变为细胞轮廓的抽象图示",
-      "caption": "从分子到生命的漫长拼图",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-13-2026-a5157a",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "2026泉州南少林功夫精英赛开幕 逾千名海内外选手参赛",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "2026年11月12日，2026泉州南少林功夫精英赛在福建泉州开幕，逾千名海内外选手参赛。",
-    "paragraphs": [
-      "2026年11月12日，福建泉州，2026泉州南少林功夫精英赛开幕。中国新闻网报道指出，逾千名海内外选手参赛。",
-      "这是一场以‘南少林功夫’为项目的比赛，举办地在泉州，赛事名称明确标注年份‘2026’，已正式开幕。",
-      "逾千名选手——即超过一千人，规模相当于一所普通小学的全体学生。他们从中国各地及境外赶来参赛。",
-      "‘海内外’表明参赛者不仅来自中国大陆，还包括境外选手，体现南少林功夫的跨地域影响力。",
-      "目前报道仅披露赛事开幕及参赛规模，尚未公布比赛结果。但可推知：台上数分钟的展示，背后是选手经年累月的坚持与训练。"
-    ],
-    "topics": [
-      "体育",
-      "文化"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网体育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-12/10731137.shtml",
-      "originalTitle": "2026泉州南少林功夫精英赛开幕 逾千名海内外选手参赛",
-      "publishedAt": "Thu, 12 Nov 2026 20:45:31 +0800",
-      "retrievedAt": "2026-11-13T02:00:45.377Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T02:00:43.797Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
         "correctionCount": 8,
         "attempts": 1
       }
