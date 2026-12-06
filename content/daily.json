@@ -1,5 +1,190 @@
 [
   {
+    "slug": "2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "照着蝎子身上的毛，工程师做出能感知呼吸的传感器",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-06",
+    "intro": "蝎子靠身上细小的刚毛感知微弱气流，在黑暗中“摸”到猎物；工程师受此启发，研制出一种超灵敏气流传感器，装入口罩可分辨不同呼吸模式。",
+    "paragraphs": [
+      "想象你在一片漆黑里打猎。没有手电，也没有夜视仪，看不见、闻不到，还听不见猎物的脚步。蝎子的办法是：用触肢上那些极细的毛——叫‘刚毛感受器’（trichobothria），去感觉空气被谁轻轻推了一下。最近，一群工程师照着这套本领，做出了一种非常灵敏的气流传感器。他们希望有朝一日，它能帮人发现肺部疾病。",
+      "蝎子身体前面有一对像钳子的大附肢，叫触肢（pedipalps），上面长着几十根细毛。每根毛都坐在一个杯状凹窝里，只能朝一个方向弯。附近的虫子一动，就推出一小团气流，毛被吹弯，蝎子便‘感觉’到了。美国俄克拉荷马大学的生物学家道格拉斯·加芬（Douglas Gaffin）解释：‘如果你从一个方向吹气，一组毛弯得最厉害，别的方向上的毛弯得少些……你可以得到一个很好的[想法]，知道蛾子在哪里。’他没参与这项新研究，但长期研究蝎子如何感知世界。",
+      "中国吉林大学的传感器设计工程师李波（Bo Li）和同事，把这套结构做成了人造版本，取名BNAS，全称是‘仿生神经形态气流传感器’（biomimetic neuromorphic airflow sensor）——‘仿生’指模仿生物，‘神经形态’指像神经元那样工作。传统传感器，比如心率监测仪或恒温器，几乎一刻不停地检测，每秒检查上千次，很费电；新的传感器更像真正的神经细胞，平时安静，只有当气流强到越过某个阈值，才发出一次短促的电信号。杜克大学的工程师尹然·陈（Yiran Chen）打了个比方：神经细胞就像电灯开关，不按到足够用力，它不会有反应。这个传感器只有橡皮擦那么大。一根毛发似的细杆连在充满导电凝胶的软基底上；气流使杆弯曲，基底挤压凝胶，让其中带电离子靠近，从而触发一次电脉冲，信号传到柔性电路板，再送入连接电脑的人工智能算法。团队把12个这样的元件排成阵列，装进一只口罩，紧贴人的鼻子和嘴。",
+      "他们请六个人对着口罩呼吸。其中三人已确诊慢性阻塞性肺疾病（COPD），这种病会让肺里的气道变窄；另外三人身体健康，分别测了安静时和跑步机上慢跑时的呼吸。三种情况在气流里留下的痕迹各不相同：COPD患者的呼吸更费力、更紊乱，健康人跑步时则产生另一种模式。六个人一共提供了105份呼吸样本。研究者用这些信号训练人工智能算法，区分三类呼吸的准确率达到95.56%。论文于8月20日发表在《美国国家科学院院刊》（Proceedings of the National Academy of Sciences）上。",
+      "目前这只是一次小规模原型测试：仅六人参与，任务只是区分三类呼吸模式，并非临床诊断。研究者尚未测试传感器在离口鼻更远距离（如不靠口罩固定）时是否同样灵敏。当前医院常用间接方式监测呼吸，例如胸带测量肋骨起伏，但常漏掉每次呼吸内部隐藏的气流紊乱——而这可能是早期疾病的线索。李波指出，新传感器能捕捉呼吸中缓慢、细微的气流变化，将来或许能成为一种无创的早期筛查方式；但从实验室原型发展为可用的医疗器械，通常还需多年测试。",
+      "团队下一步打算把传感器做得更小，并将人工智能直接集成进传感器本身——这样它就能自主判断呼吸是否异常，不必再把数据传到手机或电脑。李波说：‘大自然是地球上最了不起的工程师。几百万年的进化解决了许多我们在物理与传感领域才刚开始读懂的复杂问题。如果你保持好奇、仔细观察生物学——无论是黑暗中狩猎的蝎子，还是荷叶排斥水滴——你将找到无穷无尽的灵感。’"
+    ],
+    "topics": [
+      "生命与演化",
+      "健康与医学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "originalTitle": "Scorpion hairs inspired a device that detects breathing problems",
+      "publishedAt": "Fri, 04 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-06T02:27:21.968Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T02:27:19.860Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Scorpion Hairs Inspired a Device That Detects Breathing Problems",
+      "intro": "A scorpion hunts in complete darkness by feeling tiny puffs of air with special hairs. Engineers have now designed a super-sensitive device inspired by those hairs that might someday catch signs of lung disease.",
+      "paragraphs": [
+        "Imagine trying to hunt in complete darkness. You have no flashlight or night-vision goggles. You also can’t smell your prey or hear its footsteps. How do you find it? If you’re a scorpion, you use special hairs to pick up tiny changes in airflow that signal movement. Inspired by those hairs, engineers have now designed a super-sensitive device that might someday catch signs of lung disease.",
+        "Scorpions have two large, pincer-like front appendages. Called pedipalps, they’re covered in dozens of tiny hairs. Those hairs have their own special name: trichobothria. Each hair sits in a cup-shaped socket and can bend in only one direction. When a nearby creature — such as a moth — moves, it sends a small puff of air wafting by. The scorpion’s hairs bend in response, letting it sense the motion. Douglas Gaffin at the University of Oklahoma in Oklahoma City explains: 'If you blow something from one direction, one set of hairs gets [bent most], while others are less so.' He adds: 'If you were looking under the microscope, you could just breathe and see [those hairs] move.'",
+        "The new device is an artificial version of those hairs. 'Our sensor acts like a bionic hair that can “feel” the faintest air currents and movements,' says Bo Li. He’s a sensor design engineer at Jilin University in China. 'We were fascinated by how nature optimized these hair structures to “see” the world through wind.' Another benefit: They use almost no energy. Li’s team calls its device a BNAS — short for biomimetic neuromorphic airflow sensor. Biomimetic means it mimics a living thing. Neuromorphic means it works like a neuron — the type of cell carrying signals through the nervous system. Traditional sensors — such as a heart rate monitor or a thermostat — are always watching or listening. They check for signals over and over again, thousands of times per second. That approach wastes energy. The new sensor works differently. Like a real nerve cell, it stays idle until it detects something. Only then does it send a quick electrical pulse — again, much like a nerve cell firing a signal to the brain.",
+        "The sensor is about the size of a pencil eraser. A hairlike shaft connects to a flexible base that’s filled with a gel. That goo conducts electricity. Li’s team arranged 12 of these eraser-sized sensors in a grid. When a puff of air bends a hair from any direction, its base squeezes the gel. This compresses ions — charged particles — close together inside the gel. That triggers a short electrical burst, which then travels to the flexible circuit board on which the sensor sits. From there, the signal feeds into an AI algorithm that runs on a connected computer.",
+        "To test the sensor’s potential to detect breathing issues, Li’s group built it into a face mask. The sensor sits really close to the wearer’s nose and mouth. Six people breathed into it. Three had been diagnosed with COPD, short for chronic obstructive pulmonary disease. This illness narrows the lung’s airways. The other three volunteers were healthy. That group of three breathed into the sensor both at rest and while jogging on a treadmill. Each condition left a slightly different signature in the air. COPD breathing is more labored and turbulent than a healthy resting breath. A healthy person running produces a different pattern. Between the six participants, the sensor collected a total of 105 breathing samples. The researchers used those signals to train an AI algorithm. It learned to classify all three types of breathing with 95.56 percent accuracy. The findings appeared August 20 in Proceedings of the National Academy of Sciences.",
+        "The researchers haven’t tested whether their sensor would work as well at a greater distance (such as without a mask holding it close to the nose and mouth). But they hope that someday this tech might let people monitor their breathing at home. Imagine wearing a face mask that wirelessly sends data about your breathing to your phone. It would alert you or your doctor when something looks amiss. Current monitors rely on indirect signals to track breath. For instance, chest straps can pick up the rise and fall of your ribs. But they often miss the turbulence hidden inside each breath that can warn of early disease. Unlike other monitors, the new one captures subtle, slow-moving patterns of airflow in breath, Li says. That could offer an early, non-invasive way to detect conditions such as COPD and asthma. To transform a medical device from a lab prototype to real-world tool typically requires years of testing. The researchers already plan to shrink their sensor and build the AI directly into it. Instead of sending data to a phone or computer, it could make sense of your breathing on its own — and issue a warning when needed. 'Nature is the greatest engineer on Earth,' Li says. 'Millions of years of evolution have solved complex problems in physics and sensing that we are only beginning to decode. If you stay curious and look closely at biology — whether it’s a scorpion hunting in the dark or a lotus leaf repelling water — you will find endless inspiration.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T02:37:07.980Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-06/2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br.webp",
+      "alt": "抽象蝎子轮廓与细密刚毛，上方有柔和气流弧线",
+      "caption": "从刚毛到气流：一种安静的感知",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-06-b7eafb",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "吴新智：和主流观点唱反调，寻找人类起源真相",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-06",
+    "intro": "一位中国古人类学家，从化石里读出了和主流不一样的答案，然后用近四十年去检验它。",
+    "paragraphs": [
+      "人类究竟起源于哪里？是从非洲走出的早期现代人逐渐扩散到世界各地，还是世界不同地区的古人类都曾为现代人的形成作出贡献？20世纪80年代以来，现代人起源的问题成为古人类学界研究与争论的焦点。当时国际学术界的主流观点是“非洲起源说”，这种观点主张所有现代人都是由从非洲走出的智人进化而来，他们在不同地区均替代了本土的古老型人类而成为霸主。但基于对中国古人类化石的研究，一位中国学者提出了不同的线索。他，就是吴新智。",
+      "吴新智最初选择的并不是古人类学。因为母亲体弱多病，他从小便希望将来能够学医。1951年，在大连医学院进修期间，他选择了解剖学，并由此结识了著名人类学家吴汝康。在吴汝康的指导下，吴新智逐渐接触到人体形态与人类演化研究，并对这个领域产生了浓厚兴趣。1957年，吴新智考入中国科学院古脊椎动物与古人类研究所，师从吴汝康，正式走上古人类学研究之路。此后的很长一段时间里，他把精力放在中国古人类化石上。面对一件件出土的头骨、牙齿和其他骨骼材料，他反复进行测量、比较，试图从不同年代、不同地区的化石中，找到中国古人类体质形态演变的线索。他参与发现和研究郧西、淅川直立人化石及丁村智人化石，深入研究大荔人等中国古人类化石。",
+      "这些看似细微的形态差异，逐渐指向一个更大的问题：中国古人类与今天生活在这片土地上的人群之间，是否存在演化上的联系？1976年，吴新智与张银运在一次学术讨论会上提交《中国古人类研究报告》，提出中国不同地区、不同时期的古人类化石具有一些共同的形态特征，显示出一定的连续性。1978年，两人正式发表相关研究成果。这项研究，为吴新智后来参与现代人起源问题的国际讨论奠定了基础。",
+      "1984年，吴新智与美国学者M. H. Wolpoff、澳大利亚学者A. G. Thorne共同提出现代人起源的“多地区进化说”，认为现代人由世界不同地区的古人类在长期演化和基因交流中逐渐形成，而非单纯由走出非洲的人群取代其他地区的古人类而来。1998年，吴新智正式提出中国人类进化的“连续进化附带杂交”假说，认为中国古人类的演化以本土连续性为主，同时伴有与其他地区古人类的基因交流。这一假说成为“多地区进化说”的重要组成部分。这一观点提出后，在国际古人类学界引发了持续争论。",
+      "但吴新智并不满足于已有的化石证据。随着分子生物学的发展，DNA研究逐渐成为探索人类起源的重要手段。为了更全面地了解不同学派的研究成果，已经年过七旬的吴新智开始从头学习生物学知识，尝试从新的证据中寻找支持和检验自己观点的依据。他说：“我是为搞清我们中国人是从哪来而学的。”",
+      "2013年，吴新智获得人类学终身成就奖“金琮奖”。颁奖者金力教授，正是他在学术观点上的“对手”之一。这或许是对一位科学家最好的致敬：我不同意你的观点，但我尊重你追求真相的严谨与勇气。所有的科学研究都是在争论中推进的，不同观点者相互支持、相互促进，有利于探索科学奥秘和真相。吴新智（1928年6月2日—2021年12月4日），中国科学院院士，古人类学家。正如他所说：“我们只是在接近真相，什么时候抵达，谁也不知道。”对于一位研究人类起源的科学家而言，也许重要的从来不只是找到一个答案，而是始终愿意用新的证据，重新认识我们自己。"
+    ],
+    "topics": [
+      "历史",
+      "人类起源"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575790.shtm",
+      "originalTitle": "吴新智：和主流观点唱反调，寻找人类起源真相",
+      "publishedAt": "2026-12-04 08:09",
+      "retrievedAt": "2026-12-06T02:30:28.330Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T02:30:25.158Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-06-how-the-world-wiped-out-smallpox-for-under-two-b",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "消灭天花花了不到二十亿美元，却差点没能发生",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-06",
+    "intro": "一场几乎所有人都认为不可能成功的全球行动，最后只花掉相当于修十几英里高速公路的钱，而它离失败只差一点点。",
+    "paragraphs": [
+      "大多数人直到天花真的要消失的前几年，还不相信这件事能够做到。可它做到了：按今天的钱算，全球消灭天花总共花了不到两亿美元，大约相当于修十几英里美国州际公路的造价。方法也朴素得出奇。消灭天花的队伍管自己叫“根除者”，他们不追求给所有人接种，而是围着病人画一个圈，把病人接触过的人和病人身边的人一起接种，用一圈免疫力把病毒围死。他们还让孩子报告身边有症状的人，用现金奖励去寻找最后剩下的病例，并不断发明更便宜、更容易铺开的办法。故事的结局人人都知道，但它当年差一点就没能发生。",
+      "二战结束后的十年，医学界几乎相信没有什么做不到。战时研究带来了抗生素的黄金年代：青霉素让细菌感染大幅减少，链霉素成为第一种有效的结核病药物，最早的脊髓灰质炎疫苗也问世了。杀虫剂则让疟疾在美国、欧洲、东亚和许多岛国被清除。弗雷德·索珀被称为‘Arch Eradicationist’（字面意为‘首席根除者’），他在1950年代主导消灭城市黄热病，也把天花赶出了西半球几乎每一个国家。但这些成果得来不易，守住更难。1950年代喷气式客机让长途旅行猛增，旅行隔离越来越难执行，花很多年才清掉的病，可以在几个小时之内被重新带回来。于是人们开始想做更大的事：在全球范围根除疾病，由刚成立不久的世界卫生组织来协调。1952年，世卫组织和联合国儿童基金会发起消灭雅司病的行动；1955年又发起消灭疟疾的行动。雅司病的全球病例减少了大约95%，疟疾在几十个国家被清除。相比之下，天花几乎排不上议程。1953年，世卫组织即将离任的总干事提议用五年时间消灭天花，多数国家的代表表示反对，理由是那只是一个区域性问题，而且一旦行动失败，会损害世卫组织的公信力。",
+      "今天回头看，这个反差有点奇怪：疟疾还在，天花却没了。原因不完全是科学。疟疾根除靠的是喷洒杀虫剂，简单直接；而要够到穷国里足够多的人接种天花疫苗，就得面对更复杂的文化和政治障碍，还得大举投入当地的公共卫生基础设施。有人担心这会滑向社会主义式的再分配。所以疟疾计划更讨人喜欢，尤其讨美国喜欢——1949年苏联阵营退出世卫组织之后，美国在其中的影响力相当大。十年后苏联回归世卫组织，最先做的事之一，就是把消灭天花重新提上桌面。1958年，苏联卫生部副部长维克托·日丹诺夫提出方案。他指出，苏联在天花已经消灭之后仍然继续给人群接种，就是为了防止从邻国输入；美国也一样，每年花大约一亿五千万美元用于常规接种和输入防控，相当于今天的十亿美元左右。与其各自防守，不如由世卫组织牵头，把剩下还有天花流行的国家，主要在非洲和亚洲，接种完，十年之内一劳永逸地根除它。更何况，一种冻干天花疫苗刚刚被开发出来，能在炎热气候下保存好几年，而苏联可以按工业规模供应。他们最终为这场行动提供了超过十亿剂疫苗。",
+      "决议一致通过，却没有附带经费。时任世卫组织总干事马尔科利诺·坎道仍然怀疑天花根本不可能被根除，美国的注意力也还在疟疾上。此后八年，天花计划几乎是空转：世卫组织每年在疟疾根除上花约一千三百万美元，在天花上只有几十万美元；疟疾有五百多名专职人员，天花只有一名全职医学官员和几位兼职顾问。每一个计划都要熬过预算之争、外交优先顺序的变化、战争和领导层更替，不只是世卫组织的，还有每一个参与国的。最后活下来的只有天花计划。1963年，美国发现疟疾根除计划超支，干脆完全撤掉了资金，那个计划实际上就此瓦解。",
+      "天花的生机，来自一条绕远的路。1964年，西非开始了一场消除麻疹的行动，推手是当时的上沃尔特（今布基纳法索）卫生部长，钱来自美国新成立的援外机构。问题是这场行动没有长期方案：一支队伍在一个地区接种完就离开，等他们走后，新出生的孩子已经足够多，疫情又可以重新暴发。麻疹传播极快，不持续维持高接种率就很难压住。就在这支队伍陷入困境的时候，流行病学家唐纳德·亨德森登场了，天花的命运也从这里开始转弯。天花最终确实被消灭了，代价不到两亿美元。可回头看，真正难住的从来不是疫苗，也不是钱，而是在预算、政治和怀疑里把一件事做到底。它离失败，只差那么一点点。"
+    ],
+    "topics": [
+      "历史",
+      "全球时事"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Works in Progress",
+      "region": "international",
+      "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
+      "originalTitle": "How the world wiped out smallpox for under two billion dollars",
+      "publishedAt": "Fri, 04 Dec 2026 14:02:35 GMT",
+      "retrievedAt": "2026-12-06T02:32:06.229Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T02:32:04.356Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "Smallpox: An Improbable Victory for Under Two Billion Dollars",
+      "intro": "A Works in Progress article explains how the world erased smallpox despite long odds.",
+      "paragraphs": [
+        "For years, most people did not believe smallpox could be eradicated until a few years before it happened. Attempts to eradicate other diseases were costly and less effective than hoped. Budgets were tight. The United States wasn’t interested. The infrastructure needed to reach people in the poorest and most remote places seemed unimaginable. The final campaign cost under two billion dollars in today’s money. That is roughly the cost of building a dozen miles of American interstate highway.",
+        "Eradicators used a strategy called ring vaccination. They did not try to vaccinate everyone. They vaccinated those who had been in contact with an infected person. They also vaccinated others surrounding them. This built a ring of immunity to stop the infection spreading. They asked children to report people with symptoms. They offered cash rewards to find the last remaining cases. They continually invented cheaper and more scalable techniques.",
+        "In the decade after World War II, medicine seemed full of possibility. Wartime research had ushered in a golden age of antibiotics. Penicillin slashed bacterial infections. It became a one-shot cure for diseases like syphilis and yaws. Streptomycin became the first effective treatment for tuberculosis. The first polio vaccine was introduced. Some of the first chemotherapies were introduced. Insecticides helped eliminate malaria across the United States, Europe, East Asia, and many island nations. The newly formed World Health Organization launched global campaigns against yaws in 1952 and malaria in 1955. The yaws campaign reduced global cases by around 95 percent. Malaria was eliminated across dozens of countries. Smallpox was barely on the agenda.",
+        "In 1953, the WHO’s outgoing director general proposed a five-year smallpox eradication program. Most countries’ delegates pushed back. They argued it was a regional problem. They feared a failed campaign would damage the WHO’s credibility. Later, the Soviet Union returned to the WHO. They revived the idea of smallpox eradication. Viktor Zhdanov, the Soviet deputy health minister, laid out his proposal in 1958. The Soviet Union continued to vaccinate its population against smallpox. It had already eliminated smallpox. It did this to prevent reintroduction from neighboring countries. A freeze-dried version of the smallpox vaccine had recently been developed. It could last years in hot climates. The Soviet Union could offer it in industrial quantities.",
+        "The resolution passed unanimously. But it came without the necessary funding. Marcolino Candau, then the WHO’s director general, remained skeptical. He doubted smallpox eradication was possible at all. The United States was still focused on malaria. For the next eight years, the smallpox program ran on almost nothing. The WHO spent roughly $13 million annually on malaria eradication. It spent only a few hundred thousand dollars on smallpox. Malaria had over five hundred dedicated staff. Smallpox had just one full-time medical officer and a few part-time consultants. The malaria eradication program effectively collapsed in 1963. The United States saw it running over budget. It withdrew its funding entirely.",
+        "Smallpox found a lifeline in a roundabout way. It came from a measles elimination campaign in West Africa. That campaign began in 1964. It was lobbied for by the health minister of Upper Volta. Upper Volta is now Burkina Faso. It was funded by USAID. The measles program had no long-term plan. By the time teams finished vaccinating one area and moved on, enough new children had been born. A new outbreak could occur. Measles spread very quickly. Without continuously maintaining high levels of vaccination, it was hard to contain."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T02:36:22.390Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-06/2026-12-06-how-the-world-wiped-out-smallpox-for-under-two-b.webp",
+      "alt": "细线勾勒的环形与交错弧线组成的抽象图案",
+      "caption": "围合与协作的抽象轮廓",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-05-b08538",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "郭永怀答应给女儿买的棉鞋没买成，天上多了一颗以他命名的星",
@@ -3307,163 +3492,6 @@
       "alt": "冷灰水波线条间一只海龟的极简剪影",
       "caption": "海水骤冷时，海龟如何失去行动力",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-14-1000-45adec",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "速度滑冰世界杯北京站开赛 宁忠岩男子1000米破场地纪录夺冠",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-14",
-    "intro": "2026年11月13日，速度滑冰世界杯北京站开赛，中国选手宁忠岩在男子1000米比赛中夺冠，并打破该场地纪录。",
-    "paragraphs": [
-      "2026年11月13日，速度滑冰世界杯北京站开赛。男子1000米比赛中，中国选手宁忠岩夺得冠军，并打破该场地纪录。消息来自中国新闻网，发布时间为当日23时17分。",
-      "速度滑冰与短道速滑不同：速度滑冰在400米标准冰道上进行，选手两人一组出发，各自计时，按成绩排名，不直接对抗。1000米需滑行两圈半。该项目兼具起跑爆发力、中段维持速度能力及最后冲刺能力。比赛中设有换道区，内道与外道选手在指定区域交换滑行位置，确保滑行距离相等。",
-      "本次打破的是‘场地纪录’——即在北京该比赛场馆冰面上产生的历史最好成绩。冰面状态、馆内温度等客观条件会影响滑行表现，因此场地纪录反映的是特定物理环境下人类在此地达到的极限速度。",
-      "速度滑冰世界杯是国际滑联主办的赛季性系列赛事，由多站组成，选手通过各站积分争夺年度总排名。北京站为其中一站，比赛在北京举行。",
-      "观看速度滑冰的一大魅力在于人与时间的较量：赛道上没有对手干扰，唯一对手是自己此前的成绩与历史纪录。纪录的刷新是一次次微小突破的累积；此次，宁忠岩将北京站场地纪录向前推进了一步。"
-    ],
-    "topics": [
-      "体育"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网体育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-13/10731865.shtml",
-      "originalTitle": "速度滑冰世界杯北京站开赛 宁忠岩男子1000米破场地纪录夺冠",
-      "publishedAt": "Fri, 13 Nov 2026 23:17:47 +0800",
-      "retrievedAt": "2026-11-14T01:36:31.448Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:36:30.135Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-14-cop31-02fb36",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "COP31：气候资金难满足需求，各方呼吁污染者“买单”",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-14",
-    "intro": "在土耳其安塔利亚举行的联合国气候变化大会上，一整天的讨论都指向同一个问题：应对气候变化的钱从哪里来，又该由谁出。",
-    "paragraphs": [
-      "在土耳其安塔利亚，第31届联合国气候变化大会（COP31）周五聚焦气候资金问题。联合国秘书长古特雷斯警告，即使将提供给脆弱国家的气候适应资金增至三倍，也只能满足其需求的不到三成。大会现场，来自世界各地的活动人士举起标语，要求污染者为应对气候变化承担费用。",
-      "古特雷斯表示，气候灾害正在抹去数十年的发展成果，使脆弱国家陷入更深的债务困境。他强调：‘在一个炙热的星球上，我们无法建设和平。气候灾害不断使人们重返贫困，我们也就无法消除贫困。’一名尼日利亚活动人士讲述了乍得湖周边居民的遭遇：干旱和水位波动摧毁了他们的生计，迫使许多家庭离开家园。他质问，像尼日利亚这样对全球排放贡献很小的国家，为何在应对气候灾害时，反而要承担比富裕国家高得多的借贷成本？",
-      "根据已有协议，到2035年，发达国家应牵头每年为发展中国家筹集至少3000亿美元气候资金，作为每年1.3万亿美元总体融资目标的一部分。然而，大会期间介绍的一项评估显示，按照当前趋势，年度气候融资规模仍可能比这一目标少8400亿美元。英国、挪威和加拿大的发展融资机构周五宣布，计划到2030年筹集100亿美元，支持新兴市场的气候项目。古特雷斯会见了多个国际气候基金的负责人，敦促简化申请程序，帮助资源有限的国家更便利地获得支持。",
-      "资金能否落实，不仅关系到谈判目标，也直接影响农民能否适应气候变化、在灾后恢复生计。联合国粮食及农业组织专家扎赫迪指出，目前只有约5%的气候相关发展资金流向农业，而且这一比例还在下降。随着天气越来越难以预测，厄尔尼诺现象也进一步威胁粮食生产。增加适应性投资，可以帮助农民修复退化土地、提高用水效率，并种植更能抵御干旱和洪水的作物。忽视农业投资，则会增加粮食不安全和饥饿风险。联合国大学环境与人类安全研究所介绍，一项采用‘参数化保险’的计划，可在风速、降雨量等指标达到预设条件时触发赔付，无须等待漫长的损失评估。该计划覆盖八个太平洋国家，已惠及数万人。",
-      "除了为灾后恢复提供支持，气候投资也能帮助社区降低日常开支、增强抵御灾害的能力。非政府组织‘自然资本主义解决方案’创始人罗文斯表示，气候行动是一项能够带来回报的投资。她以自己的生活为例：利用家中太阳能板为电动汽车充电，可以减少开支，也降低了油价波动带来的影响。在她居住的科罗拉多州社区，洪水曾切断当地与外界的联系，邻居家停电超过一周，她家却仍能依靠太阳能供电。邻居甚至将冷冻食品送到她家的冰柜保存。如今，罗文斯与57个国家的1000多名社区行动组织者合作，鼓励居民主动采取气候措施，不必等待政府采取行动。",
-      "古特雷斯将于年底卸任，本届大会是他以联合国秘书长身份出席的最后一届气候大会。周五，民间社会代表举行告别活动，感谢古特雷斯近十年来为气候行动发声，并向他颁发‘让污染者偿付’奖。古特雷斯感动之余再次强调，应对化石燃料企业的超额利润征税，用于帮助那些对气候危机责任很小、却深受其害的人。他指出，强大的游说集团正在向各国政府施压，活动人士必须继续施加压力、推动气候行动。即使卸任，他也将持续为气候正义而努力。"
-    ],
-    "topics": [
-      "气候与能源",
-      "全球时事"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "联合国新闻中文",
-      "region": "international",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143200",
-      "originalTitle": "COP31：气候资金难满足需求，各方呼吁污染者“买单”",
-      "publishedAt": "Fri, 13 Nov 2026 12:00:00 +0000",
-      "retrievedAt": "2026-11-14T01:37:45.023Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:37:42.451Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-13-d8dfce",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "达喀尔青奥会上多位少年夺金",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-13",
-    "intro": "2026年11月，非洲首次举办青奥会，来自全球的青少年运动员在达喀尔同场竞技，多位少年用坚持、逆转与突破，拿下属于自己的国际大赛金牌。",
-    "paragraphs": [
-      "本届青奥会是奥林匹克系列赛事第一次走进非洲，也是武术、滑板、沙滩摔跤等项目首次成为正式比赛项目。14天里，来自世界各地的15至18岁运动员，在高温、时差和人生首次国际大赛的压力下比拼。他们不是职业选手，但每一块奖牌背后，都有反复练习、带病上场、从垫底到夺冠的真实故事。",
-      "中国15岁游泳选手常墨涵，在最后一天顶着高温和感冒，‘一日游三枪’，在200米自由泳和200米蝶泳中双双夺金，以2金2银成为本届赛事奖牌最多的中国选手之一；16岁的谢以忱出现高烧、腹泻，被迫退出男子200米个人混合泳，但仍坚持带病上场，摘得100米蛙泳和50米蛙泳金牌；15岁的滑板选手朱沅铃在女子街式滑板决赛中前两轮走线分别获得25.72分和17.84分，排名垫底，最后一轮走线获67.44分，大绝招第三轮拿下全场最高82.38分，最终以总分149.82分夺冠。",
-      "17岁的田径选手张可依在女子100米栏决赛中以13秒17夺冠，刷新个人最好成绩，也改写了该项目的亚洲少年纪录；她说：‘很荣幸与妮姐相提并论，但我不想成为任何人，我只想做自己。’15岁的林益磊参加男子长拳全能比赛，长拳、棍术两项均列第一，总分18.796分夺得冠军，这是奥运赛事的首枚武术金牌；他说：‘我经过激烈的选拔赛来到这里，我要把好消息分享给家人和队友。’",
-      "日本17岁游泳选手石川真菜在达喀尔参加女子200米蛙泳、100米蛙泳、200米个人混合泳、50米蛙泳四项比赛，全部夺冠，是截至目前本届青奥会夺金最多的选手；17岁的川上流星搭档13岁的松岛美空拿下混双金牌，又在男单比赛中夺冠；他说：‘希望今年世界排名能提升到前30名，未来争取参加世锦赛和奥运会。’塞内加尔选手迪亚塔在女子沙滩摔跤55公斤级决赛中以5:1战胜日本选手小岛怜纱，为东道主赢得奥林匹克系列赛事首金；她说：‘我感觉太棒了，我想告诉塞内加尔人民要相信自己的梦想，也要告诉女孩们，摔跤并不只是男孩的运动。’",
-      "常墨涵表示：‘自己的经验、技术、有氧能力还有差距，将努力训练、弥补不足，向世界展示更好的自己。’羽毛球女单决赛中，章艺馨对阵印度选手帕特里，前两局战成1:1，决胜局一度以19:10领先，被对手连追5分；以20:15拿到赛点时，对手又连得6分实现反超；她最终以26:24获胜；中国队教练郭振东说：‘年轻人的比赛就是起伏大，但她最后还能顶得住，这非常难得。’体操选手杨兰斌在本届青奥会资格赛、男团、全能、混团决赛中共完成21套动作，获得男团和混团两枚金牌；他说：‘才刚刚开始。’"
-    ],
-    "topics": [
-      "体育"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "新华体育",
-      "region": "mainland",
-      "url": "https://www.news.cn/sports/20261112/76a24aafe7114f3faa9b1ce8a1724b86/c.html",
-      "originalTitle": "追光丨青奥会上，那些冉冉升起的未来之星",
-      "publishedAt": "2026-11-12T19:27:59+08:00",
-      "retrievedAt": "2026-11-13T01:57:02.464Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T01:56:58.839Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Rising Stars at the Dakar Youth Olympics",
-      "intro": "At the Dakar Youth Olympics, young athletes gave the world a look at the next generation of sports stars.",
-      "paragraphs": [
-        "The Youth Olympic flame in Dakar is about to be extinguished. A group of future stars has risen. They shone on the Youth Olympic stage and declared their ambition to become the future protagonists of world sport. This was the first Youth Olympics held in Africa.",
-        "Fifteen-year-old swimmer Chang Mohan was one of China's opening ceremony flag bearers. After missing gold in the women's 200-meter breaststroke and individual medley, she felt upset and cried. On the final day, she competed in three races under high temperature and while suffering from a cold. She won gold in the 200-meter freestyle and the 200-meter butterfly. She earned two golds and two silvers — one of the most decorated Chinese athletes at these Games. She said her experience, technique, and aerobic capacity still need improvement.",
-        "Sixteen-year-old Xie Yichen had a high fever and diarrhea in Dakar. He withdrew from the men's 200-meter individual medley. But he refused to miss the Youth Olympics — a once-in-a-lifetime event. He competed while ill and won gold in the 100-meter and 50-meter breaststroke.",
-        "Fifteen-year-old Zhu Yuanling won the women's street skateboard final. Skateboarding was included as an official Youth Olympic sport for the first time. In her first two runs, she made mistakes and scored 25.72 and 17.84 points — last among all competitors. She told herself, 'The competition isn't over yet, so there's still a chance.' In her final run, she scored 67.44 points. In the best-trick round, she fell in her second attempt and scored zero. In her third attempt, she scored 82.38 points — the highest score of that round. Her total was 149.82 points — enough for gold. Her next goal is the Los Angeles Olympics, where she hopes to win a medal and compete for gold.",
-        "Seventeen-year-old Zhang Keyi won the women's 100-meter hurdles final. Her time of 13.17 seconds was a personal best and set a new Asian youth record. She said she was not fully satisfied because she did not give her absolute best. When compared to Wu Yanni, she said: 'It's an honor to be mentioned alongside Sister Ni, but I don't want to be anyone else — I just want to be myself.'",
-        "In the badminton women's singles final, Zhang Yixin faced Indian player Patil. The match was tied 1–1 after two games. In the deciding game, Zhang led 19–10 and later held a match point at 20–15. Her opponent then won six straight points to take the lead. Zhang held her nerve and won 26–24. Coach Guo Zhendong said: 'Young players' matches are full of ups and downs, but she held on — that's very rare.'",
-        "Wushu made its debut on the Olympic series stage at the Dakar Youth Olympics. Fifteen-year-old Lin Yilei competed in the men's changquan all-around. He ranked first in both changquan and cudgel, with a total score of 18.796 points — winning the gold. This was the first wushu gold medal in Olympic-series history. Lin said: 'I came here through fierce selection trials. I want to share this good news with my family and teammates.'",
-        "Yang Lanbin was the most active Chinese gymnast at these Games. Across qualification, men's team, all-around, and mixed team finals, he performed 21 routines. He won gold with the men's team and the mixed team. His dream is to become an Olympic champion. With two Youth Olympic golds, he said: 'It's only the beginning.'",
-        "Seventeen-year-old Mana Ishikawa of Japan won four swimming golds in Dakar: women's 200-meter breaststroke, 100-meter breaststroke, 200-meter individual medley, and 50-meter breaststroke. She is the top gold medalist at these Youth Olympics so far. She said: 'Winning four golds surprised even me.'",
-        "Seventeen-year-old Ryusei Kawakami of Japan won the mixed doubles title with 13-year-old Miku Matsushima. He also won the men's singles table tennis title. He said he hopes to reach the world top 30 this year and later compete at world championships and the Olympics.",
-        "Diata of host nation Senegal won the women's 55-kilogram beach wrestling final 5–1 against Japanese athlete Risa Koijima. Beach wrestling was a new event at these Youth Olympics. It was Senegal's first-ever gold medal in an Olympic-series event. After winning, Diata said: 'I feel amazing. I want to tell the people of Senegal to believe in their dreams — and tell girls that wrestling is not only for boys.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-13T02:02:45.403Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 11,
-        "correctionCount": 8,
-        "attempts": 1
-      }
     }
   }
 ]
