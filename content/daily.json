@@ -1,5 +1,188 @@
 [
   {
+    "slug": "2026-12-07-ca969d",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "中国科学家发现迄今轨道偏心率最大的双中子星系统",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-07",
+    "intro": "中国科学家用“中国天眼”FAST在银河系深处发现一对中子星，它们绕转的轨道偏心率达到0.9924——这是人类迄今测到偏心率最大的双中子星系统。",
+    "paragraphs": [
+      "你见过最扁的椭圆是什么样子？J0653+0443双中子星系统的轨道偏心率为0.9924，接近双星系统崩溃的极限（1.0）。它由两颗中子星组成，质量分别为太阳的1.41倍和1.40倍；它们彼此绕转一圈要79天，但几乎全程相隔遥远，只在每圈的‘近星点’附近高速交会46分钟。",
+      "这个‘近星点’有多近？两个中子星之间最近时，只有0.83个太阳半径。它们的相对速度高达每秒1140公里。这么近、这么快的交会，会引起引力场的急剧变化，产生引力波辐射在二三十分钟内的集中爆发，引起时空剧烈扰动。所引起的引力波爆发信号峰值频率约0.357毫赫兹，是LISA等未来亚毫赫兹频段空间引力波探测器的理想目标。",
+      "更特别的是，这对中子星的轨道不是慢慢变扁的，而是由超新星爆炸产生的反冲力‘踢’出来的。科学家推测：第二颗中子星诞生于超新星爆炸，爆炸过程中新形成的中子星受到猛烈反冲，使得早先形成的中子星与第二颗形成的中子星从相互绕转的圆形轨道变成了椭圆轨道。若新生中子星被爆炸向轨道外边踢出，可以把双星推进一条长偏的轨道；也可能被几乎对着早先形成的中子星踢去，并被它的引力捕获，从而形成大偏心率轨道。两种情形都对超新星爆炸中踢出的速度和方向要求较高，因此形成类似系统的概率很低。",
+      "2025年2月19日，科研团队利用FAST进行了2小时跟踪观测，完整记录了一次脉冲星经过近星点的交会过程。他们发现，脉冲星的伴星在交会期间正好还经过地球与脉冲星中间，有85秒钟时间段挡住脉冲星向地球发送的无线电信号，发生了‘掩食’现象。这说明两个中子星相互绕转的轨道面与地球观察的视线方向基本上是平行的。这是继著名双脉冲星J0737-3039A/B之后第二例双中子星系统探测到射电掩食现象。",
+      "在这次近距离交会中，研究团队成功探测到多项清晰的相对论效应：首次精准探测沿着近星点进动轨道的短时变化，引起的脉冲到达时间偏差范围高达-2.91毫秒至+2.49毫秒；伴星引力场造成的Shapiro延迟，即引力场使得脉冲信号到达地球的时间稍微变长，为测定伴星质量提供了关键约束；观测得到的近星点进动沿轨道的短时变化，也与广义相对论作出的预测一致。由于引力波辐射，这个双中子星系统的轨道正在收缩，预计25亿年后会并合。"
+    ],
+    "topics": [
+      "航天与宇宙",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575898.shtm",
+      "originalTitle": "科学家发现轨道偏心率最大的极端双中子星系统",
+      "publishedAt": "2026-12-06 09:56",
+      "retrievedAt": "2026-12-06T21:25:12.095Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T21:25:09.273Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "A Record-Breaking Double Neutron Star",
+      "intro": "Astronomers in China have found two neutron stars locked in the most eccentric orbit ever seen for such a pair.",
+      "paragraphs": [
+        "A team led by Han Jinlin at China's National Astronomical Observatories made the discovery with the FAST radio telescope. The system lies deep in the Milky Way and is called J0653+0443. The team published the result in Nature Physics on December 4, 2026. Double neutron star systems are rare and important for studying stellar evolution, compact object mergers, and gravitational wave detection.",
+        "J0653+0443 is a millisecond pulsar that spins about once every 47.5 milliseconds. Its mass is 1.41 times the Sun's mass, and its companion is 1.40 times the Sun's mass. The two stars orbit each other every 79 days. Among more than 4,000 known pulsars, only about 30 double neutron star systems have been found. This new pair has the longest known orbital period for such a system. Its eccentricity is 0.9924, far beyond the earlier record of 0.828. That is close to 1.0, the limit for a stable bound orbit.",
+        "The system likely formed from two massive stars that ended their lives. The star that became the pulsar evolved first and formed a neutron star. It pulled material from its companion, spun faster, and later slowed to 47.5 milliseconds. The second star later exploded as a supernova and formed another neutron star. The explosion gave the new neutron star a strong kick, like a football being kicked hard. That kick changed the pair's orbit from near-circular to highly elliptical. One possible path kicked the new star outward along the orbit; another kicked it nearly toward the first star, which captured it. Both paths required precise speed and direction, so such systems are rare.",
+        "For most of each orbit, the two neutron stars are far apart. Every 79 days they meet near the closest point — the periastron — at a relative speed of 1,140 kilometers per second. The close pass lasts only 46 minutes, and their closest distance is 0.83 solar radii. Their strong gravity creates a burst of gravitational waves lasting about 20 to 30 minutes. The signal has many harmonics and peaks near 0.357 millihertz. That makes it an ideal target for future space-based detectors such as LISAmax. On February 19, 2025, the team used FAST for a two-hour observation of one close pass. For 85 seconds, the companion star blocked the pulsar's radio signal from Earth. This eclipse showed that the orbital plane is nearly parallel to our line of sight. It is only the second double neutron star system with a radio eclipse, after the famous double pulsar J0737-3039A/B.",
+        "During the close pass, the team detected several clear relativistic effects. They made the first precise measurement of short-term changes in the orbit's periastron advance. Pulse arrival times shifted between minus 2.91 milliseconds and plus 2.49 milliseconds — more than ten times larger than in other double neutron star systems. Shapiro delay, caused by the companion's gravity, helped constrain the companion's mass. The observed periastron advance agreed with predictions from general relativity. Gravitational wave radiation is slowly shrinking the orbit. The two stars are expected to merge in about 2.5 billion years. Future high-precision FAST observations could directly measure this orbital decay and further test gravitational theory. Tauris, a double-star evolution expert at Aalborg University in Denmark, wrote a companion theory paper published in Nature Astronomy. He said the record system is a unique laboratory for studying gravitational waves and orbital evolution, and challenges existing formation models."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T21:30:54.357Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-07/2026-12-07-ca969d.webp",
+      "alt": "两颗灰色球体沿扁长椭圆轨道相互绕转的抽象示意图",
+      "caption": "极端偏心轨道中的双星想象",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-07-20-years-ago-nasa-announced-strong-evidence-of-w",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "20年前，NASA宣布火星表面可能仍有水流动",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-07",
+    "intro": "2006年12月，NASA公布火星全球勘测者号拍摄的图像，称其提供了‘迄今最强有力的证据’，表明水仍偶尔在火星表面流动。",
+    "paragraphs": [
+      "2006年12月20日，NASA宣布了一项具有重要意义的发现：火星全球勘测者号传回的图像显示，水可能在七年前仍短暂流过火星表面——而非此前普遍认为的数百万或数十亿年前。这一发现改变了火星研究的方向。",
+      "这些图像来自火星全球勘测者号探测器，它自1997年起持续拍摄火星。科学家在火星南半球两个陨石坑（Centauri Montes和Terra Sirenum）的沟壑中，识别出明亮的新沉积物。例如，Centauri Montes坑壁在1999年与2005年的图像对比中，清晰显示出新增沉积。NASA的迈克尔·Meyer当时在声明中说：‘这些观测给予迄今最强有力的证据，表明水仍偶尔在火星表面流动。’",
+      "这一发现之所以关键，在于液态水是寻找现存微生物生命的重要线索。但科学家也指出，当前火星地表环境极端：气压极低、温度极低，液态水很可能迅速沸腾或冻结。因此，他们推测这些沟壑可能是由短时的闪洪形成。",
+      "不过，后续分析提出了不同解释。有研究指出，液态水可能并非形成沟壑所必需，而冻结的二氧化碳反而在塑造这些特征。",
+      "尽管解释存疑，2006年12月仍被视作火星科学研究的转折点——它促使科学家重新思考火星当前时代是否仍在发生水文活动。火星全球勘测者号共开展九年任务，拍摄超24万张图像；那组关键图像，正是它在与地球失联前最后阶段获取的。",
+      "原文指出：‘2006年12月继续标志着火星研究的转折点，以及科学家如何考虑这颗星球当前时代的方式。’"
+    ],
+    "topics": [
+      "航天与宇宙"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Nautilus",
+      "region": "international",
+      "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
+      "originalTitle": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
+      "publishedAt": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "retrievedAt": "2026-12-06T21:26:36.952Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T21:26:34.723Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "When NASA Found Fresh Evidence of Water on Mars",
+      "intro": "A look back at the December 2006 photos that made scientists rethink water on Mars.",
+      "paragraphs": [
+        "On December 20, 2006, NASA announced strong evidence that water had flowed across the surface of Mars as recently as seven years prior. Before that, scientists thought water on Mars dated back millions or billions of years.",
+        "The images came from the Mars Global Surveyor spacecraft. It first started photographing Mars in 1997. Experts spotted bright new deposits of material running down gullies in two craters in the southern hemisphere of Mars.",
+        "These observations gave the strongest evidence to date that water still flows occasionally on the surface of Mars. NASA’s Michael Meyer said this in a statement at the time.",
+        "Liquid water would likely boil or freeze quickly on today’s Mars. So scientists thought short-lived flash floods had carved the gullies. Later analysis raised the possibility that frozen carbon dioxide—not liquid water—created the features.",
+        "Even so, December 2006 remains a turning point for Mars research and how scientists consider the current era of the planet. The Mars Global Surveyor spent nine years studying Mars. It snapped more than 240,000 images. It captured the crucial images just before losing touch with Earth."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T21:32:00.214Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-07-afa3f8",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "百味归于和 读懂中餐里的分寸哲思",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-07",
+    "intro": "中餐的好吃，常常不在于味道有多重，而在于几种味道之间那个刚好的位置。",
+    "paragraphs": [
+      "同一口锅、同样的调料，有人炒出来的菜让人想再添一碗饭，有人炒出来却只觉得咸。差别常常不在放了多少，而在放得是不是时候、是不是刚好。中新网文化刊发、来自中国之声的一篇文章，谈的就是中餐里这个“刚好”：百味归于和，说的是味道之间的分寸。",
+      "“和”这个字，在中餐里不是简单叠加的意思。酸能提鲜，甜能缓一缓辣，辣能把胃口打开，咸是打底的那一层。任何一样单独拿出来都不算好吃，配在一起、彼此牵制，才成了一道菜。所以真正难的不是多加一味，而是知道什么时候该停手。",
+      "这套想法也影响了对食材的态度。新鲜的食材，做的人往往舍不得用重调料，怕盖住它本来的味道；需要重手去遮的，通常是别的东西。所以在中餐里，“克制”有时候比“堆叠”更难，也更见功夫。分寸感，就是从这种克制里长出来的。",
+      "比“和”更难说清的是“分寸”。同样一块肉，多炒十秒就老，少炒十秒还生；同一锅汤，盐早放和晚放，出来的味道也不一样。这些差别，菜谱上往往只写“适量”“酌情”，因为写不出精确的数字，只能靠一遍一遍试出来。中餐的很多标准因此不在纸上，在手上，在舌头上。",
+      "分寸也不只在单独一道菜里，还在一桌菜里。一桌吃得住的好菜，通常有浓有淡，有热有凉，有荤有素。全是重口味，吃两口就腻；全是清汤寡水，又觉得没劲。让人觉得舒服的，不是每道菜都做到极致，而是它们合在一起刚刚好。请客时菜点得合不合适，看的也是这个。",
+      "这样看，“百味归于和”说的就不只是做菜了。浓一点还是淡一点，多一点还是少一点，生活里到处都有这样的选择，也到处都需要一点分寸。急一点还是慢一点，说出来还是咽下去，道理其实是相通的。中餐留给我们最日常的一课，也许就是在两个极端之间，找到那个刚好的位置。"
+    ],
+    "topics": [
+      "饮食与日常",
+      "哲学与思想"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743899.shtml",
+      "originalTitle": "百味归于和 读懂中餐里的分寸哲思",
+      "publishedAt": "Sun, 6 Dec 2026 21:02:30 +0800",
+      "retrievedAt": "2026-12-06T21:27:40.384Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-06T21:27:39.092Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-07/2026-12-07-afa3f8.webp",
+      "alt": "灰色调俯视餐盘与几何餐具剪影，弧线暗示味道平衡",
+      "caption": "味道之间的分寸",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "照着蝎子身上的毛，工程师做出能感知呼吸的传感器",
@@ -3299,199 +3482,6 @@
         "correctionCount": 0,
         "attempts": 1
       }
-    }
-  },
-  {
-    "slug": "2026-11-15-us-has-lost-measles-elimination-status-global-he",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "美国失去麻疹消除国地位",
-    "category": "living",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-15",
-    "intro": "全球卫生组织确认，美国已不再符合‘麻疹消除’标准——这意味着麻疹病毒正在国内持续传播，不再是偶发输入病例。",
-    "paragraphs": [
-      "麻疹是一种传染性极强的病毒性疾病，高烧、皮疹、咳嗽是常见症状，严重时可能引发脑炎、失明甚至死亡。2000年，美国曾被正式认定为‘麻疹消除国’，意思是：病毒在国内没有长期、连续的传播链，偶尔出现的病例都来自境外输入，并且能在一年内被迅速扑灭。但2026年11月，泛美卫生组织（PAHO）经评估确认：这一状态已经结束。",
-      "过去两年，美国共报告超过8,000例麻疹感染，其中830多人住院治疗；13人因此死亡，包括纽约一名7个月大的婴儿，以及宾夕法尼亚州和威斯康星州的多名未满周岁的婴儿。这些婴儿太小，还不能接种疫苗，只能依靠周围人群打疫苗形成的‘群体免疫’来保护。而当社区中95%以上的人完成两剂麻疹-腮腺炎-风疹（MMR）疫苗接种时，病毒才难以找到新宿主、无法持续传播。",
-      "数据显示，2025年1月以来确诊的7,600多例中，97%的患者未接种或接种情况不明，仅3%已全程接种。这说明麻疹几乎只影响未受保护的人群。问题不在于疫苗无效——两剂MMR疫苗对预防感染的有效率约为97%；而在于越来越多孩子没能按时接种。CDC数据显示，儿童常规疫苗接种率自新冠疫情后持续下降。",
-      "这次转变并非突然发生。2025年6月，犹他州一场疫情持续超一年，成为关键转折点。此前，联邦政府在历次疫情中都会快速响应：发布临床指南、召开新闻发布会、通过《发病率与死亡率周报》（MMWR）向医生和公共卫生人员发出预警，甚至设立‘儿童疫苗计划’为经济困难家庭免费提供疫苗。但2025年特朗普政府上台后，大幅削减州级免疫项目资金，终止疫苗犹豫研究经费；时任卫生部长罗伯特·F·肯尼迪 Jr. 在2025年8月解雇CDC主任苏珊·莫纳雷兹，后者在国会作证时表示，自己被解职是因为拒绝在未审查证据前提前批准疫苗建议修改。",
-      "值得留意的是，这不是第一次警钟。1989至1991年美国最后一波大规模麻疹疫情中，明尼苏达州一家儿童医院曾整层病房收治麻疹患儿，两名孩子因并发症去世——这段经历促使当时政府推动两剂疫苗策略和全民免疫支持政策。而今天，一位公共卫生护士在犹他州学校注册现场为孩子接种疫苗时，旁边一位医生妈妈正忧心地看着自己4个月大、尚不能打针的宝宝熟睡——窗外，麻疹仍在社区中悄然蔓延。"
-    ],
-    "topics": [
-      "健康与医学",
-      "全球时事"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "NPR Health",
-      "region": "international",
-      "url": "https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho",
-      "originalTitle": "US has lost measles elimination status, global health authorities say",
-      "publishedAt": "Sat, 14 Nov 2026 17:15:02 -0500",
-      "retrievedAt": "2026-11-15T01:13:36.709Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-15T01:13:34.779Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-14-pi-822d71",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "小鼠研究提示调动肿瘤外周免疫细胞可能改善结直肠癌免疫治疗",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-14",
-    "intro": "深圳湾实验室张雷团队在《科学》发表研究，发现结直肠癌免疫治疗响应与特定免疫细胞的空间结构有关，并在临床前小鼠模型中验证：通过药物联合干预调动肿瘤外周CD4+ T细胞，可增强肿瘤内抗肿瘤免疫反应。",
-    "paragraphs": [
-      "对结直肠癌患者来说，以PD-1抗体为代表的免疫治疗并不是对每个人都有效。原文明确指出：‘PD-1抑制剂是肿瘤免疫治疗领域的“明星药物”，但在结直肠癌患者中，只有大约10%的人对它反应较好，而绝大多数患者获益比较有限。’张雷一直追问：‘为什么有的病人治疗效果好，有的却不理想？’2021年，她加入深圳湾实验室，从‘一个空房间，四五个刚刚招进来的学生’开始组建课题组，这项研究几乎与团队一起成长。",
-      "要理解这项研究，需认识两类关键免疫细胞。CD8+ T细胞是人体免疫系统中负责直接杀伤肿瘤的‘主力部队’；PD-1/PD-L1通路则像免疫细胞的一道‘刹车’，PD-1抑制剂通过解除这道‘刹车’，恢复CD8+ T细胞对肿瘤的攻击能力。CD4+ T细胞通常被认为是人体免疫系统的‘指挥官’，能调动其他免疫细胞。过去研究多聚焦CD8+ T细胞，而张雷团队提出新问题：‘真正有效的抗肿瘤免疫，到底由哪些细胞共同组织？它们会不会形成特定的结构？’",
-      "为看清免疫细胞在肿瘤组织中的真实空间关系，团队利用质谱流式成像（IMC）技术，结合机器学习分析方法，逐步建立了适用于该研究的空间免疫分析框架。原文强调：‘免疫细胞在肿瘤组织中的空间分析技术没有现成的标准流程……就像“摸着石头过河”。’结果发现，在PD-1抑制剂治疗响应较好的结直肠癌患者样本中，一类Th1-like CD4+ T细胞会与CD8+ T细胞、巨噬细胞等共同形成特定空间免疫结构；而在通常响应较差的另一类患者肿瘤组织中，这类结构不明显。研究还发现，一部分具有抗肿瘤潜力的Th1-like CD4+ T细胞，其前体——干细胞样CD4+ T细胞存在于肿瘤外周的免疫组织中，并在治疗干预后进一步分化、迁移进入肿瘤组织。",
-      "张雷将肿瘤外周的免疫组织比作‘蓄兵池’：‘其中的干细胞样CD4+ T细胞经过激活和分化，进入肿瘤后，在特定结构中与CD8+ T细胞和髓系细胞等“汇合”相互配合，共同参与抗肿瘤，就像给肿瘤内部的免疫反应进一步“充电”。’在临床前小鼠模型中，单独使用PD-1抗体虽能促进CD4+ T细胞向Th1-like细胞分化，但仍不足以产生有效的抗肿瘤反应；而OX40激动剂联合PD-1抗体，则能更有效地调动外周CD4+ T细胞，促进其向早期效应细胞分化，随后迁移进入肿瘤，进一步带动肿瘤内的髓系细胞、CD8+ T细胞等共同参与抗肿瘤反应，增强整体治疗效果。",
-      "这项研究的意义在于：改善免疫治疗效果不一定只能从肿瘤内部入手。原文明确指出：‘肿瘤外周的免疫组织中，比如淋巴结，也存在可以被调动的免疫细胞。如果能够通过药物促进这些CD4+ T细胞的激活、扩增和分化，再推动它们进入肿瘤，就有可能进一步增强肿瘤内部的抗肿瘤免疫反应。’相关论文于2026年11月13日发表在《科学》，DOI: 10.1126/science.ady7788。目前关键干预结果来自临床前小鼠模型；团队下一步将探索该调控过程在不同肿瘤类型和治疗条件下的作用，并寻找更有效的干预靶点和药物组合，推动向临床应用转化。课题组成立五年，目前约十一二人，张雷强调：‘小团队选题的时候，瞄准大的科学问题很重要。只要研究工作本身有真正的创新性，也有足够扎实的证据支撑，团队来自哪里、之前是不是很有名，反而没有预想的那么重要。’"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "工程与制造"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/574712.shtm",
-      "originalTitle": "独立PI首发重磅成果，她的小团队瞄准大问题",
-      "publishedAt": "2026-11-13 20:23",
-      "retrievedAt": "2026-11-14T01:32:49.382Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:32:46.028Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "A Small Lab, a Big Cancer Question",
-      "intro": "A young scientist built a tiny lab from scratch and asked why some colorectal cancer patients respond to immunotherapy while most do not.",
-      "paragraphs": [
-        "In 2021, Zhang Lei arrived at Shenzhen Bay Laboratory with an empty room and four or five newly recruited students. She had just completed her postdoctoral training at Peking University and was starting her own research group. After five years, her team published a study in Science on November 13, 2026. This was her first major result as an independent principal investigator. The study used spatial imaging and machine learning to analyze immune cell organization in colorectal cancer.",
-        "Immunotherapy activates the body’s immune system to recognize and eliminate tumor cells. PD-1 inhibitors are milestone drugs that release a 'brake' on immune cells. CD8+ T cells act as direct tumor killers. CD4+ T cells serve as 'commanders' that coordinate other immune cells. In colorectal cancer, only about 10% of patients respond well to PD-1 inhibitors. Zhang Lei sought to understand why—and whether this response could be improved.",
-        "Her team used imaging mass cytometry (IMC) and machine learning to build a spatial immune analysis framework. In PD-1 inhibitor responders, Th1-like CD4+ T cells formed specific spatial structures with CD8+ T cells and macrophages. These structures were much less evident in non-responders. Surprisingly, some precursor CD4+ T cells—stem-cell-like CD4+ T cells—resided outside the tumor, in peripheral immune tissue. Zhang described this tissue as a 'reservoir' where these cells activate, differentiate, and then migrate into the tumor.",
-        "While preparing the paper, another team published part of a similar finding in a high-impact journal. Zhang Lei guided her team to refocus: mapping the structures was only step one. Key unsolved questions remained—how CD4+ T cells migrate from periphery to tumor, how they differentiate into effector states, and whether drug intervention could actively drive this process.",
-        "In preclinical mouse models, PD-1 antibody alone promoted some differentiation of CD4+ T cells into Th1-like cells but failed to generate effective antitumor immunity. In contrast, combining PD-1 antibody with an OX40 agonist more effectively activated peripheral CD4+ T cells, drove their early effector differentiation, and enhanced their migration into tumors. There, they helped recruit myeloid cells and CD8+ T cells, strengthening the overall antitumor response.",
-        "Zhang Lei’s team now has about eleven or twelve members. She says small teams must still aim at big scientific questions. In highly competitive fields, what matters most is not being first—but persisting with rigorous questions and solid evidence. Next, the team will explore how peripheral immune cells influence tumor immunity across different cancer types and treatments. They also aim to identify better drug targets and combinations for clinical translation."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:40:21.541Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-14/2026-11-14-pi-822d71.webp",
-      "alt": "冷灰纸面上抽象细胞轮廓与聚拢的小圆点",
-      "caption": "细胞的空间排布，或影响免疫响应",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-14-ocean-cold-snaps-can-imperil-sea-turtles-rescuer",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "海水骤冷可能让海龟“冷晕”搁浅，救援者送它们到海龟医院救治",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-14",
-    "intro": "海龟不会自己产生体温，海水降温过快就可能因体温过低而失去行动能力，被冲上岸。在美国科德角，志愿者和专业团队协作，将冷晕海龟送往新英格兰水族馆的海龟医院救治。",
-    "paragraphs": [
-      "十二月的傍晚，天已经黑了。安玛丽·奥康奈尔穿上厚外套，开车到马萨诸塞州特鲁罗的海边。科德角像一根细长的手指伸进大西洋，这里就在指尖附近。她打开手电筒，沿着沙滩一寸一寸照过去。她找的是被冻得游不动、冲上岸来的海龟。",
-      "海龟和多数爬行动物一样，不会自己产生体温，只能依靠环境调节体温。最适宜的水温大约在17°至29°C（62°至85°F）之间。夏天海水变暖，许多海龟向北游动，有的甚至接近北极海域；秋季和冬季海水降温后，它们通常会南返热带海域。但如果水温在它们离开前骤降至10°C（50°F）以下，海龟就会变得虚弱、迟缓，缺乏能量下潜和觅食，也更难抵抗感染。有些会停止游泳，漂浮在海面暴露于冷风中。这种状态称为‘冷晕’。",
-      "每年冬天，数百只冷晕海龟被冲上马萨诸塞州海滩。许多原本正向南迁徙，却因科德角地形受阻未能及时通过。类似情况也出现在墨西哥湾和太平洋沿岸，例如佛罗里达和得克萨斯沿海的浅水区在寒潮中降温极快，导致数千只越冬海龟可能冷晕。政府工作人员和保护组织在深秋和冬季巡逻海滩寻找冷晕个体。若不及时救助，这些海龟可能死亡；但若迅速转运至专门医院，许多可以存活。奥康奈尔在涨潮前后发现一只约一米长的蠵龟。它眼睛肿得闭合，但当她靠近时，它移动了头部——仍存活。她与同行记者将海龟滑上平板雪橇，运至马萨诸塞州奥杜邦协会运营的野生动物保护区，再由工作人员装车转运至医院。",
-      "这家医院由新英格兰水族馆运营，位于马萨诸塞州昆西，设在一座旧船厂建筑内。海龟被安置在多排敞口式水池中，水泵持续循环水流。新收治的冷晕海龟首先接受缓慢复温：依次转移至温度递增的水池，目标是每天升温约2.8°C（5°F），升温过快可能冲击其生理系统。随后进行健康评估。许多冷晕海龟病情严重：可能因吸入海水引发肺炎，肺部感染细菌或真菌；可能出现骨折、消化道疾病或眼部问题；寒冷还会损伤甲壳与四肢，类似人类的冻伤，严重者可致终身伤害。海龟善于隐藏病症，且坚硬外壳使内部器官难以触及，手术仅能通过后肢前方区域操作。技术人员采集血液样本，检测是否脱水、贫血（红细胞偏低影响供氧）、感染及肝肾功能；兽医使用X光检查骨折或肺部积液，并用带光源与微型摄像头的软管内窥镜经麻醉后探查消化道。",
-      "奥康奈尔发现的那只蠵龟是雌性，编号671。它抵达医院时，技术人员几乎无法测出心跳，体温仅8.2°C（46.8°F），远低于适宜范围；右眼结痂闭合，左眼严重肿胀，难以判断是否完好。它接受了急救药物和数小时呼吸支持。待生命体征稳定后，医护重点治疗眼部，以恢复其视力——这是它摄食、恢复体重与体力的前提。",
-      "冷晕并非海龟面临的首个威胁。二十世纪，因捕猎取肉及产卵海滩被城市开发破坏，海龟种群几近崩溃。如今多数种类开始恢复，但玳瑁与肯氏丽龟仍属极度濒危；蠵龟、橄榄 ridley（太平洋丽龟）和棱皮龟被列为受灭绝威胁；绿海龟目前未被认定为受威胁物种；第七种平背龟因研究数据不足，尚无法评估其生存状况。值得注意的是，冷晕事件正变得更频繁：1999至2003年，科德角每年平均有139只冷晕海龟搁浅；2019至2023年升至739只。科学家认为气候变暖是潜在原因——海洋升温促使海龟夏季向北扩散更远，但季节转换时，部分个体无法及时南返。生物学家帕特尔指出，十一月和十二月科德角湾与缅因湾环境变化极为迅速，海龟难以及时识别并逃离，最终冷晕搁浅。近年马萨诸塞州获救的冷晕海龟中，约四分之三康复并被放归野外。医院负责人肯尼迪表示：‘所有这些海龟在极端低温海水中长时间滞留且未进食，本应死亡。它们能存活并重返海洋，实属非凡。我们从不放弃任何一只海龟。’"
-    ],
-    "topics": [
-      "气候与能源",
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/cold-sea-turtles-rescue",
-      "originalTitle": "Ocean cold snaps can imperil sea turtles. Rescuers can help",
-      "publishedAt": "Thu, 12 Nov 2026 11:30:00 +0000",
-      "retrievedAt": "2026-11-14T01:35:49.637Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:35:43.555Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "When Ocean Cold Snaps Stun Sea Turtles",
-      "intro": "A cold ocean can leave sea turtles too weak to swim. But rescuers are working hard to help them survive.",
-      "paragraphs": [
-        "Late on a December afternoon in 2025, Annemarie O’Connell bundled up and drove to the shore in Truro, Mass. It’s near the tip of Cape Cod, a peninsula that sticks out into the Atlantic Ocean.",
-        "She was looking for stranded sea turtles — ones too cold to swim. Like other reptiles, most sea turtles don’t generate their own body heat. Instead, they seek out water with the right temp to stay comfortable. Ideally, that’s between about 17° to 29° Celsius (62° to 85° Fahrenheit).",
-        "As the ocean warms in summer, many turtles swim north, toward the Arctic, to stay in that just-right temp zone. Later, as the water cools in fall and winter, they’ll head back south, toward the tropics. But if the water drops below 10 °C (50 °F) before they move on, these turtles will get too cold. They’ll weaken and slow down. They’ll have less energy to dive and feed.",
-        "They may stop swimming and just drift at the surface, exposed to cold winds. This condition, called cold stunning, leaves the turtles dazed and numb. Every winter, hundreds of cold-stunned turtles wash up on Massachusetts beaches. Many had been swimming south but couldn’t get beyond Cape Cod.",
-        "Government workers and conservation groups patrol beaches in late fall and winter looking for cold-stunned turtles. Volunteers like O’Connell visit around high tide, when turtles are most likely to wash ashore. That day, she found a large loggerhead, about one meter (three feet) long.",
-        "“It was huge,” O’Connell remembers, like “a rock that had plopped out of the sky.” The turtle’s eyes were swollen shut. But when O’Connell approached, it moved its head. This turtle was alive, but stunned. A journalist who was with O’Connell helped slide the turtle onto a flat sled and get it to her car.",
-        "They drove to a wildlife refuge run by Mass Audubon, a conservation group. There, staffers carefully loaded the turtle into a van to take it to a special hospital. Their goal was to get it into care as fast as possible. “’Move, move, move’ is the mantra,” says O’Connell.",
-        "The New England Aquarium runs a sea-turtle hospital in Quincy, Mass. Caretakers do this slowly, moving the turtle between tanks with increasingly warmer water. They aim to raise the animal’s temperature by about 2.8 degrees C (5 degrees F) per day. Faster warming could shock the reptile’s system.",
-        "Veterinarians diagnose the turtle’s health. Many cold-stunned turtles are very sick. They may have pneumonia from inhaling seawater. Their lungs may be infected with bacteria or fungi. They can have infected or broken bones, disease in their digestive tracts or eye problems. Cold also damages turtles’ shells and limbs, similar to frostbite in people.",
-        "Sea turtles “are good at hiding illness,” says veterinarian Kathryn Tuxbury. Technicians take blood samples. They’re looking to see if the turtles are dehydrated or anemic. Vets X-ray turtles to look for broken bones or fluid in their lungs. They examine turtles’ stomachs and digestive systems with endoscopes.",
-        "The loggerhead turtle that O’Connell found was a female. She was given the number 671 and a name: Pretty Pretty Princess. When Princess arrived at the hospital, technicians had trouble detecting her heartbeat. Her body temperature was a chilly 8.2 °C (46.8 °F). Her right eye was scabbed shut, and her left eye was so swollen it was hard to tell whether it was still there.",
-        "Princess received emergency drugs and was put on a breathing tube for several hours. Once she was stable, they focused on healing her eyes so she could see food dropped into her tank. She needed to eat to regain weight and strength.",
-        "Between 1999 and 2003, cold stunning left an average of 139 turtles stranded on Cape Cod each winter. By 2019 to 2023, that number had risen to 739. Climate change is likely one reason. As the world’s oceans warm, turtles now swim farther north in summer to find comfortable temperatures. But when the seasons change, many can’t make it south fast enough to avoid the cold.",
-        "In recent years, about three-quarters of the cold-stunned turtles rescued in Massachusetts healed and were released to the wild. “All of these turtles really should be dead after being out at sea in extreme cold and not eating,” says Adam Kennedy, who directs the Quincy turtle hospital. “The fact that they can survive and be released is incredible. We never count a turtle out.”"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-14T01:41:24.942Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 14,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-14/2026-11-14-ocean-cold-snaps-can-imperil-sea-turtles-rescuer.webp",
-      "alt": "冷灰水波线条间一只海龟的极简剪影",
-      "caption": "海水骤冷时，海龟如何失去行动力",
-      "kind": "editorial"
     }
   }
 ]
