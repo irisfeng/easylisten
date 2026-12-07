@@ -1,5 +1,236 @@
 [
   {
+    "slug": "2026-12-08-ai-ff158a",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "AI写下166页“天书”，复旦数学家熬了两个月读懂",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-08",
+    "intro": "一道困扰人类近百年的千禧年大奖难题——纳维-斯托克斯方程的存在性与光滑性问题，被OpenAI的AI系统构造出有限时间爆破解；两位复旦数学家耗时近两个月，将这份166页的AI手稿‘翻译’成人类可理解、可验证、可延展的数学语言。",
+    "paragraphs": [
+      "你有没有观察过水池里扔进一颗小石子后，涟漪一圈圈散开又慢慢平息？这看似平常的现象，背后藏着一组极为重要的数学方程：纳维-斯托克斯方程。它能描述海洋中的巨浪、大气中的湍流、飞机机翼周围的气流——气象预报、洋流模拟、航空航天，背后都有它的身影。1934年，法国数学家让·勒雷证明了三维不可压缩纳维-斯托克斯方程存在全局有限能量弱解，但未能保证解始终光滑；2000年，美国克雷数学研究所将其存在性与光滑性问题列为七大千禧年大奖难题之一，每道悬赏100万美元。",
+      "这道题最难的地方，在于搞清‘流体会不会在有限时间内突然失控’。设想一团起初运动平稳、各处速度有限且变化平滑的流体，它会一直这样‘乖’下去吗？还是说，在有限时间内，某个局部的流速会冲向无穷大，导致方程的光滑解再也无法延续？数学家把这种情形称为‘有限时间爆破’，速度失控的位置就叫‘奇点’。过去一百年，包括中国学者在内的多国数学家长期探索，但亲手构造一个会产生奇点的解，对人类而言‘难度超出了脑容量’——调整一个参数可能破坏已满足条件，局部修改又易引发新问题。",
+      "9月8日，OpenAI公布了一份166页的AI手稿，宣称其内部AI系统构造出了三维不可压缩纳维-斯托克斯方程在光滑外力作用下的有限时间爆破解：在外力驱动下，静止流体形成旋涡，旋涡向转轴收缩、沿轴向拉伸并高速旋转，最终局部流速在有限时间内变得无界，而总动能仍保持有限；外力本身全程光滑，不出现奇性。AI还同步提供了形式化证明材料，可由计算机逐步检验每一步推理。但这份证明行文不符合人类习惯：看似轻描淡写的一两句话，展开后可能是数页推导；其思维模式不像人类的线性逻辑链，而像一张密布节点与连线的网，即使弄懂每一步计算，也难厘清步骤间联系及设计动因。",
+      "复旦大学数学科学学院教授雷震与应用数学中心助理教授任潇接过了这项工作。他们用近两个月时间，将AI证明拆为两大部分，分别于9月28日和11月4日公开在arXiv上：第一篇阐释‘剖面构造’，说明如何将流场划分为内核、环带与外围，并通过数学构造使各区域光滑衔接、共同推动奇点演化；第二篇系统阐明高频振荡脉冲如何抵消残差、控制矩缺陷、推进迭代修正，使论证链条层次更清晰。他们未主张‘原创数学贡献’，却让具备偏微分方程背景的博士生能按正常节奏读懂——正如雷震所言：‘不但降低了知识传递的门槛，也体现了阐释工作的实质内容。’",
+      "这件事不只关于一道数学题。它释放出一个积极信号：AI生成复杂证明，并没有降低数学理解的重要性，反而使阐释、审查和提出新问题变得更加重要。雷震指出，中国偏微分方程研究者可通过阐释工作主动参与这场变革，从AI证明中汲取数学思想，提出新问题、开展新研究。‘数学定理的真正价值，在于相关数学思想与方法能否进入人类的知识体系，成为人们认识世界、开展新研究的基础。’他说，‘成就感正是来自刻骨铭心的探索过程。’"
+    ],
+    "topics": [
+      "AI 与计算",
+      "数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575977.shtm",
+      "originalTitle": "AI写下“天书”，复旦数学家熬了两个月读懂",
+      "publishedAt": "2026-12-07 20:23",
+      "retrievedAt": "2026-12-07T21:25:34.589Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:25:31.460Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 20,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "AI's 166-Page Math Proof, Decoded by Two Fudan Mathematicians",
+      "intro": "Two Fudan mathematicians spent nearly two months decoding an AI-written proof about fluid motion.",
+      "paragraphs": [
+        "On September 8, OpenAI published a 166-page manuscript. Its internal AI system claimed to construct a finite-time blowup solution to the three-dimensional incompressible Navier-Stokes equations under smooth external force. Lei Zhen, a professor at Fudan University’s School of Mathematical Sciences, had studied these equations for nearly 20 years. He was in Italy when he learned of the result. 'It’s too hard to read,' he said. 'Mathematics is about to change.'",
+        "The Millennium Prize problem asks whether smooth initial fluid flow can develop a singularity in finite time. A singularity is a point where local velocity becomes infinite while total kinetic energy remains finite. Inside the fluid, nonlinear effects amplify motion, while viscosity acts like a brake. Balancing them at ever-smaller scales is extremely difficult for humans. Lei Zhen said: 'For humans, the difficulty exceeds brain capacity.'",
+        "OpenAI stated its AI used about 10,000 agents to build a special fluid motion. Under smooth external force, a stationary fluid forms a vortex. The vortex shrinks toward its axis, stretches along it, and spins rapidly. The high-speed region concentrates more and more. In finite time, local speed becomes unbounded. The external force stays smooth. To achieve this, terms describing motion, pressure, and viscosity must grow sharply yet cancel each other precisely. Lei Zhen called it 'a very delicate balance, using advanced mathematical techniques such as instability and dimensional lifting.'",
+        "Lei Zhen teamed up with Ren Xiao, assistant professor at Fudan University’s Institute of Applied Mathematics. Ren had won the gold award in analysis and differential equations at the Yau College Student Mathematics Competition. His PhD work focused on well-posedness theory for the incompressible Navier-Stokes equations. Even so, they found the AI manuscript extremely difficult. AI did not follow human writing habits: a seemingly simple sentence could expand into several pages of derivation. Its reasoning resembled 'a dense network of nodes and links,' not clear logical chains. They acted as translators—filling gaps, reorganizing logic, and revealing mathematical ideas.",
+        "Their first paper, posted on arXiv on September 28, clarified the 'profile construction' part. AI divided the flow field into core, outer region, and a connecting annulus. Lei and Ren introduced a simpler linear model. They explained how axial data should be chosen, how radial decay of rotation interacts with axial shear, and how those choices ensure the core exit meets connection requirements. Their second paper, posted on November 4, explained how short, localized high-frequency oscillations cancel residual stress through iterative correction. Both papers state: 'The authors do not claim any original mathematical contribution.'",
+        "This is the only publicly released human-verified result among AI’s math outputs so far. Based on ideas from the AI proof, Lei and Ren developed new methods and completed a new proof of the same statement. They shared it online. The article notes other recent AI claims—including a purported proof of the Riemann Hypothesis and counterexamples to the smooth four-dimensional Poincaré conjecture—remain unverified. Lei Zhen said AI-generated proofs make explanation, review, and new questions more important—not less. 'The real value of a theorem lies in whether its ideas enter human knowledge,' he said. 'Whether creating, reading, or teaching theorems—each has value.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:33:21.532Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-08/2026-12-08-ai-ff158a.webp",
+      "alt": "一叠纸张与铅笔、放大镜的静物，纸面有抽象几何线条",
+      "caption": "166页手稿，被翻译成可验证的语言。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-08-cb782d",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "北京文博创意设计大赛年度总决赛举办 科技催生文博产品新形态",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-08",
+    "intro": "一场关于博物馆文创的设计比赛，把科技摆在了显眼的位置。",
+    "paragraphs": [
+      "去博物馆的时候，你买过冰箱贴、明信片，或者一支文物造型的雪糕吗？这些东西有一个共同的名字，叫文创产品。它们做的事情，是把博物馆里的文物，变成能带回家的小东西。北京有一场比赛，比的就是谁把这件事做得更好。",
+      "据中国新闻网报道，2026年12月7日，北京文博创意设计大赛年度总决赛举办。报道标题指出：科技正在催生文博产品的新形态。",
+      "‘文博’是文物和博物馆的合称，‘文博创意设计’即把馆藏文物、遗址和历史故事，转化为可看、可用、可玩的设计；‘新形态’强调的不是内容更替，而是呈现方式、交互形式与用户体验的更新。",
+      "报道将‘科技’与‘新形态’并置，表明技术已不止于辅助工具，而开始深度参与产品形态的定义。",
+      "下次你走进博物馆的文创店，不妨多看一件产品一眼：它只是把文物的花纹印在了什么东西上，还是真的让你离那件文物更近了一点？"
+    ],
+    "topics": [
+      "艺术与设计",
+      "阅读与写作"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744559.shtml",
+      "originalTitle": "北京文博创意设计大赛年度总决赛举办 科技催生文博产品新形态",
+      "publishedAt": "Mon, 7 Dec 2026 22:05:56 +0800",
+      "retrievedAt": "2026-12-07T21:28:06.337Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:28:04.763Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-08/2026-12-08-cb782d.webp",
+      "alt": "抽象陶罐与展台轮廓以细线相连的静物构图",
+      "caption": "科技进入博物馆的展台。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-08-ai-s-cryptography-scare-exposed-a-communication",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "AI 的密码学恐慌暴露了一个挥之不去的沟通问题",
+    "category": "tech",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-08",
+    "intro": "一次被严重误读的研究，在一周内演变成全行业恐慌；这暴露出 AI 领域最棘手的沟通困境。",
+    "paragraphs": [
+      "密码学——把银行信息和国家机密藏在极难数学问题背后的那门技术——平时运转良好时，你几乎不会注意到它。但上周，它似乎成了整个 AI 圈唯一的话题。一系列由 AI 推动的突破，成为 AI 领导者长期警告的那种危机的一次预演：当 AI 威胁到我们所有人都依赖的东西时，产业界和美国政府能否与公众有效沟通？作为一次彩排，这次表现堪称灾难。",
+      "麻省理工学院计算机科学教授维诺德·瓦伊昆塔纳坦（Vinod Vaikuntanathan）亲历了全过程。事件始于十一月，他在麻省理工主持一场闭门会议，邀请顶尖密码学研究者讨论 Anthropic 提交的新研究。Anthropic 团队使用 Claude 模型，发现了一种攻破目前最先进密码形式（即格密码）的方法，但该方法需要一台远超当前构想、更不用说建造能力的量子计算机。结果尚未公开前，Anthropic 研究员史蒂夫·韦斯（Steve Weis）在 X 上发帖称将召开会议‘plan for cryptographic resilience’，未作解释。谣言随即扩散，称 Anthropic 已破解某些密码；即便尚未成功，也有观察者推测‘很快就会发生’。",
+      "次日，Anthropic 发布论文及其‘平淡无奇’的结果。上周四，包括美国国家安全局（NSA）在内的三家网络安全机构重申过往警告：企业应迁移到更强加密方式，以确保即使在强大量子计算机和先进 AI 出现后仍安全。声明提及近期突破，但明确指出‘不构成即时风险’；尽管如此，NSA 仍建议‘立即’向后量子密码学过渡。多家主要 AI 公司联合签署相同建议。马斯克发帖称‘没人能保证加密货币安全’，这并不属实。Cloudflare 首席执行官马修·普林斯（Matthew Prince）则发帖称‘This is no longer a drill’。",
+      "瓦伊昆塔纳坦表示：‘我当时对那些毫无证据的恐慌感到非常愤怒。’他指出，‘社交媒体上有些人真的很喜欢关注，也很喜欢兜售阴谋论。’但他同时提醒，该领域确实在飞速发展：AI 正带来突破，确实可能发现曾被认为安全的密码中的漏洞。在众多声明中，一边呼吁‘remain calm’，一边宣称‘this is not a drill’，令人极难判断公司或政府机构实际掌握哪些信息。例如，普林斯称自己被‘briefed’，所指未必是 Anthropic 那份平淡结果，而可能是此后出现的更显著进展。",
+      "周末，这一猜测似乎得到印证：OpenAI 和 Anthropic 联合发布博客称，他们发现了‘保护互联网的部分密码中的弱点’。OpenAI 补充说明，这些弱点‘存在于底层数学中，一直存在’，且‘不对公众构成即时威胁’。尽管如此，几家公司及 Cloudflare 还是将转向更强加密的目标时间，从数年后提前至最早 2027 年初。路透社周日报道，NSA 正在考虑限制 Anthropic、OpenAI 和谷歌开展密码学研究的方式。",
+      "这类问题本就难以沟通。它需要政府机构与私营科技公司之间精细协作；并非每项突破都易于简明解释，某些发现暂不公开也可能有正当理由。但网络安全很可能是我们所有人最先真切感受到 AI 冲击的领域；而正如中期选举所示，AI 行业目前仅拥有极其微薄的公众信任。密码学突破很可能持续出现，但我们区分真正危险与无害进展的能力，似乎正在减弱。"
+    ],
+    "topics": [
+      "AI 与计算",
+      "互联网产品"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "MIT Technology Review",
+      "region": "international",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "retrievedAt": "2026-12-07T21:30:46.490Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:30:43.929Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
+    "slug": "2026-12-08-8d3402",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "一个网约车司机，为什么去学开救援艇",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-08",
+    "intro": "气候变暖带来的风险，最后都会落到具体的街道和社区里。一个深圳网约车司机的选择，说明了什么叫社区韧性。",
+    "paragraphs": [
+      "台风来的时候，树被吹倒，路面积水，如果有人被困住，或者需要紧急救助，社区该怎么办？联合国新闻2026年12月7日专题报道《气候安全与社区韧性：让地方行动守护社区安全》中，讲述了深圳网约车司机陈培新的故事。",
+      "她叫陈培新，每天开车穿行在深圳的街道上。2024年加入滴滴公益救援队后，她从急救和体能训练开始，逐步接受水域、山地和城市搜救等专业训练；考取了动力充气救援艇操作资格，学习链锯操作和水下救援，并定期复训心肺复苏技能。加入救援队一年多来，她参与了四次台风和洪涝灾害救援。在广西洪灾期间，她和队友驾驶救援艇逐户开展救援，为受困居民运送物资，转移伤病人员，并安抚受到惊吓的群众。一次救援行动中，队员们冒雨清理道路障碍、处理倒伏树木，长时间高强度工作后，她双手因疲惫而颤抖，甚至难以握稳筷子。",
+      "这些经历让她逐渐认识到，面对极端天气，社区不仅需要专业救援力量，也需要更多了解当地环境、掌握基本技能并能够互相帮助的居民。回到深圳，她仍每天开车，担任司机队长，帮助队员排忧解难；主动申请参加滴滴车载AED志愿服务项目，车上配备自动体外除颤器（AED），使这台网约车成为一个流动急救站点。她说：‘心脏骤停后的黄金四分钟，能多争取一秒是一秒。’",
+      "把视线拉远一点，这也是联合国一直在强调的事。2026年11月11日，在第31届联合国气候变化大会领导人峰会上，联合国秘书长古特雷斯指出：‘随着气温上升，适应已经成为生存问题……应确保地球上的每一个人都能获得早期预警系统的保护，让每一个社区都能够应对洪水、干旱和海平面上升等风险。’他同时强调：‘预警只有在及时送达、被人们理解和信任，并最终促使人们采取行动时，才能挽救生命。’他呼吁各国将早期预警纳入国家发展和气候适应计划及预算，并确保资金覆盖从气象预报、信息传播到一线应急响应的整个预警链条。",
+      "世界气象组织秘书长塞莱丝特·绍洛在同一会议期间分享了特立尼达和多巴哥的实践：‘2018年当地发生严重洪灾后，居民仍记得邻居被困在屋顶上的情景。如今，当地在欧洲联盟支持下建立了社区洪水预警系统，被困居民等待救援的情况有所减少。’她指出：‘当预警发挥作用时，什么都不会发生。没有新闻头条，没有悲剧，也没有什么值得围观的事情。这恰恰说明了问题所在。’",
+      "不同地方面对的气候风险各不相同，但气候变化带来的影响往往会进一步加剧原有的社会脆弱性。老年人、儿童、残障人士以及经济资源有限的家庭，通常面临更大的适应挑战。因此，社区韧性建设不仅需要加强应急救援和基础设施，也需要确保预警信息、公共服务和适应资源能够覆盖最容易受到气候冲击的人群。对于陈培新而言，下一场暴雨何时到来，她无法预测。但就个人而言，她已为下一场救灾做好了准备。她说：‘今天在这里谈气候适应，我想到的还是广西那些被水围困的人家……我能做的，就是平时把救援艇练熟，把急救知识学扎实。像我这样的普通人多一个，风雨来时，社区里就多一个能搭把手的人。这就是我从方向盘到救援艇，对气候韧性最切身的体会。’"
+    ],
+    "topics": [
+      "气候与能源",
+      "城市与公共"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "联合国新闻中文",
+      "region": "international",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143299",
+      "originalTitle": "【专题报道】气候安全与社区韧性：让地方行动守护社区安全",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "retrievedAt": "2026-12-07T21:31:25.231Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:31:22.571Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "When a Warning Works, Nothing Happens",
+      "intro": "A warning that works leaves no drama behind. That quiet success is exactly what community climate resilience looks like.",
+      "paragraphs": [
+        "Here is a strange way to measure success. When a flood warning works, nothing happens. No headlines. No tragedy. Nothing worth watching. That is exactly the point. Extreme weather is growing stronger. Communities need to spot risks early. They must respond fast. They must recover afterwards. Floods, typhoons, droughts and extreme heat threaten lives. They damage infrastructure. They affect food and water supplies. They impact livelihoods.",
+        "This was the subject of a side event at COP31. The event was titled 'Climate Security, Community Resilience and Adaptation: Local Perspectives and Best Practices from China, the Sahel and Globally.' Representatives from China shared local efforts. One of them was Chen Peixin. She is a ride-hailing driver in Shenzhen. She is also a volunteer with the Didi Public Welfare Rescue Team. She joined the team in 2024. She trained in first aid. She trained in physical fitness. She trained in water rescue. She trained in mountain rescue. She trained in urban search and rescue. She learned powered inflatable rescue boat operation. She learned chainsaw operation. She learned underwater rescue. She retrained in CPR.",
+        "In a little over a year, Chen has joined four typhoon and flood rescues. During floods in Guangxi, she and her teammates drove rescue boats door to door. They delivered supplies. They transferred sick and injured people. They comforted frightened residents. Once they cleared road obstacles in the rain. They handled fallen trees. They worked for hours. When they stopped to eat, her hands were shaking. She could barely hold her chopsticks. That experience taught her something. Communities need professional rescuers. They also need more local residents. Those residents know the area. They have basic skills. They can help each other.",
+        "Back home in Shenzhen, Chen still drives every day. She serves as a driver team leader. She returns lost phones to passengers. She returns lost laptops to passengers. She listens to upset passengers. She offers comfort. She joined the Didi In-Car AED Volunteer Project. Her car now carries an automated external defibrillator. That turns her car into a mobile first-aid station. For cardiac arrest, every second counts in the first four minutes.",
+        "At the COP31 leaders' summit on November 11, 2026, UN Secretary-General Guterres said adaptation has become a survival issue. He called for early warning systems. They must protect every person on Earth. They must guard against floods, droughts and sea-level rise. He stressed that warnings save lives only when they arrive in time. They must be understood. They must be trusted. They must lead to action. Countries must include early warning in national development plans. They must include it in climate adaptation plans. They must fund it in national budgets. Funding must cover the full chain. It must cover meteorological forecasting. It must cover information delivery. It must cover frontline emergency response.",
+        "Celeste Saulo is Secretary-General of the World Meteorological Organization. She shared an example from Trinidad and Tobago. After severe flooding in 2018, residents remembered neighbours trapped on rooftops. With support from the European Union, the area now has a community flood warning system. Fewer residents now wait on rooftops for rescue. She said: 'When warning works, nothing happens. No headlines. No tragedy. No spectacle. That is precisely the problem.'",
+        "Different places face different risks. Climate change worsens existing social vulnerabilities. Older people face greater adaptation challenges. Children face greater adaptation challenges. Persons with disabilities face greater adaptation challenges. Low-income families face greater adaptation challenges. So warnings must reach those most at risk. Public services must reach them. Adaptation resources must reach them. Chen cannot predict when the next storm will come. But she keeps practising rescue boat operation. She keeps studying first aid skills. In her words: 'Every extra ordinary person like me means one more pair of hands when the storm arrives.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-07T21:34:37.427Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 7,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
     "slug": "2026-12-07-ca969d",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "中国科学家发现迄今轨道偏心率最大的双中子星系统",
@@ -3254,234 +3485,6 @@
       "alt": "冷灰色调单细胞生物轮廓与层叠弧线抽象插图。",
       "caption": "微小生命，沿着一条意外的路径前行。",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-16-2026-72940b",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "2026世界中文大会闭幕 中文水平考试如何见证全球“来华热”不断升温？",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-16",
-    "intro": "抓取到的页面只剩网站导航和标题，没有正文，无法在不编造事实的前提下改写成听稿。",
-    "paragraphs": [
-      "这条链接实际返回的内容，只有中国新闻网的栏目导航、页头信息和标题“2026世界中文大会闭幕 中文水平考试如何见证全球‘来华热’不断升温？”，正文在标题之后就被截断了。也就是说，关于这场大会谈了什么、中文水平考试有哪些变化、“来华热”具体指什么，原文里一个可核验的句子都没有。",
-      "按轻听的来源要求，听稿里的每一条事实、数字、因果和引语都必须能回到原文。正文缺失时硬写下去，只能靠推测去补大会规模、考生人数、考试级别和来华留学趋势，这些内容听起来具体，实际上都没有出处。对家长和孩子来说，这比少听一篇的代价大得多。",
-      "所以这一篇暂时不进入今日节目单，也不用摘要或常识去填满七百字。等取得完整原文后，可以围绕三个问题重新改写：中文水平考试到底考什么、分几级；外国人学中文的动机这些年发生了什么变化；一门语言的热度，又是怎样和留学、工作与日常交往连在一起的。"
-    ],
-    "topics": [
-      "阅读与写作",
-      "语言与教育"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-16/10732560.shtml",
-      "originalTitle": "2026世界中文大会闭幕 中文水平考试如何见证全球“来华热”不断升温？",
-      "publishedAt": "Mon, 16 Nov 2026 08:49:22 +0800",
-      "retrievedAt": "2026-11-16T01:10:02.455Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-16T01:10:00.417Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 3,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Chinese Language Tests and the Growing Pull of China",
-      "intro": "A major conference on the Chinese language has just wrapped up. It leaves behind a question about tests, travel, and why more people want to come to China.",
-      "paragraphs": [
-        "The 2026 World Chinese Language Conference has closed. This was reported by China News Service.",
-        "The test discussed is the Chinese Proficiency Test. It measures how well someone uses Chinese.",
-        "More people taking the test in more countries shows growing real-world use of Chinese.",
-        "People take the test before studying, working, or traveling in China.",
-        "Test numbers show a trend. They do not explain why interest is rising.",
-        "Learning even a few words connects you to many others."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-16T01:14:52.200Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-15-2bf2eb",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "张发起和团队在青藏高原采集标本、保存种子",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-15",
-    "intro": "十五年间，张发起和团队在青藏高原采集标本、保存种子，也为一种野外成熟个体不足八百株的金黄色小花——华福花，寻找活下去的办法。",
-    "paragraphs": [
-      "青藏高原是地球上海拔最高的高原，被誉为“世界屋脊”“中华水塔”。这里氧气含量不足平原地区的60%，气候多变，山路崎岖，却是全球高寒生物多样性最富集的区域之一。过去15年，中国科学院西北高原生物研究所研究员、青藏高原生物标本馆馆长张发起和团队，在这里收集了大量植物标本，为青藏高原植物多样性保护提供了珍贵的基础资料。前不久，张发起获评2026年青海省“最美科技工作者”。",
-      "回忆野外科考经历，张发起对一种名为华福花的金黄色小花记忆深刻。它被誉为“中华有福之花”，是高原特有物种，对生长环境要求极为苛刻。受全球气候变暖影响，华福花在青藏高原的生存空间持续压缩，最低分布海拔从3900米攀升至4500米以上，野外成熟个体不足800株。",
-      "华福花生长在流石坡上，那里地形陡峭、碎石遍布。张发起说：“我们攀上一个坡面就要两三个小时，一天最多只能考察两个坡面。”那里车辆无法通行，张发起和团队便携带监测设备、干粮，徒步抵达监测位点。他们在监测位点架设红外相机与气象站，采集土壤样品，分析生境变化。晚上回到驻地，整理监测数据、梳理疑点。",
-      "通过红外相机，张发起和团队发现青海省玉树藏族自治州囊谦县的华福花被岩羊踩踏、被高原鼠兔啃食的情况严重，花序折断率超过80%，影响种群自然扩繁。基于此，张发起积极推动在华福花的核心分布区设置防护围栏，以防范外界干扰。同时，张发起启动华福花基因组及群体重测序工作。经对比分析，他发现，与分布较广的近缘物种五福花相比，华福花基因多样性偏低，不同区域种群间几乎无基因交流。“这可能是华福花种群持续衰退的根本原因。”",
-      "基于这些发现，张发起团队制定了保护方案，将华福花种子存入种质资源库，并开展迁地保护实验，为这一物种的延续留存希望。除此之外，张发起团队还系统开展青藏高原植物资源调查、标本采集和种质保存，广泛收集植物DNA材料。他们计划将青藏高原60%以上物种的DNA材料保存起来，建设库容量为150万的青藏高原种质资源库。这个库可提供从零下196摄氏度到15摄氏度的差异化保存条件。张发起形象地称之为“种子共享库”。“科研人员按流程提交申请并经审批，即可调用库内种质资源，有效提升工作效率。”",
-      "在张发起看来，把种质资源保存下来只是第一步，还要让更多人认识高原植物、理解保护意义。“植物保护面临的最大挑战不是不重视，而是不认识。”张发起说，大多数人不知道青藏高原有哪些植物，更不清楚该保护哪一种。为此，他坚持“科研赋能科普、科普反哺保护”的理念，将在野外科考积累的丰富经验和科研成果转化为可传播、可落地的科普内容。2025年，张发起牵头组织“中国科学院标本馆科普工作协作科普进校园活动”，在青海省18所中小学举办了20场科普讲座，惠及5000余名牧区、乡村中小学生。此外，他还作为嘉宾录制《守护中华水塔》《生命树》等纪录片，参与出版《三江秘境——三江源国家公园自然科普大全》《走进三江源国家公园——万物竞生高寒地区的植物博物馆》等科普读物。在青藏高原生物标本馆，400多件高原特有动植物标本陈列展示。一有时间，张发起就当起讲解员。",
-      "夕阳西下，青藏高原生物标本馆的灯依然亮着。张发起仍在伏案整理标本，同时规划新一轮野外科考行程。“我们要抓紧时间，每年物种分布都在变化，有些居群今年不去，明年可能就找不到了。”他说，“把标本采好、把种质存好、把保护故事讲好，才能给后人留下一份高原植物的‘账本’。”"
-    ],
-    "topics": [
-      "生命与演化",
-      "出行与旅行"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/574735.shtm",
-      "originalTitle": "张发起：在青藏高原收种子",
-      "publishedAt": "2026-11-14 16:32",
-      "retrievedAt": "2026-11-15T01:09:17.339Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-15T01:09:06.888Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 7,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-15/2026-11-15-2bf2eb.webp",
-      "alt": "高原剖面上一枚种子与一株小花的抽象剪影",
-      "caption": "在高原保存种子，也为小花寻找未来",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-15-can-network-science-transform-health-and-nutriti",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "网络科学能否改变健康与营养？",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-15",
-    "intro": "从互联网到细胞，网络科学家相信，很多系统只有连起来看才讲得通。",
-    "paragraphs": [
-      "几乎没有什么东西是孤立存在的。神经元连在一起，才有意识；基因和蛋白质一起工作，才有生命；人彼此连接，才有社会。上世纪90年代，研究者开始给现实中的网络画图，从万维网到由电影合作连起来的好莱坞演员网。他们发现，很多看起来完全不同的系统，在结构上有相似的建筑特征，而这些特征没法只靠研究单个零件解释。",
-      "在这期对谈里，网络科学先驱巴拉巴西和主持人斯特罗加茨回顾了这门学科的形成。巴拉巴西说，90年代有两个变化很关键：一是数据变多了，互联网革命让人们能把细胞里的代谢物、好莱坞演员等关系真正拼成网络地图；二是从网络角度看，真实系统的相似之处比差异更多——细胞代谢网络、社会网络、大脑布线，目的、尺度和连接单位都不同，却共享一些组织方式。",
-      "网络里还有一些连接特别多的节点，巴拉巴西把它们叫作枢纽，比如社交圈里认识所有人的人：他一个人就能把许多小圈子连起来，也会影响整个网络的行为。理解网络不只对人类社会有用，也能帮助理解疾病如何在人群中传播、大脑怎样布线、基因调控网络怎样连接，甚至发电厂怎样为家庭和商业供电。",
-      "巴拉巴西指出，与疾病相关的基因会在网络里聚成‘网络邻里’，即彼此连接较密的一小片区域。这种聚集可能帮助识别更好的药物靶点，也可能帮助预测哪些病人会对哪些药物有反应。",
-      "后来，他发起名为 Foodome 的项目，想编目我们吃下去的食物里到底有哪些分子，并追问这些分子进入细胞后做什么。巴拉巴西统计，大约有13.5万种化合物落在传统营养学之外。传统营养学主要关注能量、构建身体的材料和维生素。他把这些化合物称为营养里的‘暗物质’。它们对身体有什么影响，科学家才刚刚开始理解。"
-    ],
-    "topics": [
-      "物质与数学",
-      "健康与医学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/",
-      "originalTitle": "Can Network Science Transform Health and Nutrition?",
-      "publishedAt": "Thu, 12 Nov 2026 19:40:54 +0000",
-      "retrievedAt": "2026-11-15T01:11:21.125Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-15T01:11:18.429Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 21,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Networks Inside Us",
-      "intro": "A network scientist explains how connections inside our bodies might change the way we study disease and nutrition.",
-      "paragraphs": [
-        "Imagine a map where the important thing is not each dot but the lines between the dots. That is what network science studies. It looks at how genes, neurons, people, and even websites connect. In the 1990s, researchers began mapping real-world networks — from the World Wide Web to Hollywood actors linked by films. They found that wildly different systems shared architectural features that their components alone could not explain.",
-        "Albert-László Barabási is a network scientist at Northeastern University. He also has appointments with Harvard Medical School and the Central European University in Budapest, Hungary. He spoke about the field on Quanta Magazine's podcast The Joy of Why. He argues that a gene, a neuron, or a human doesn’t make sense in isolation. Consciousness arises from what neurons do together, life from what genes and proteins do together, and society from what we do together.",
-        "Barabási explains that disease-related genes cluster in 'network neighborhoods', which may help identify better drug targets and predict which patients will respond to which drugs.",
-        "That work led him to his Foodome project, which catalogs the molecules found in the food we eat and asks what they do inside our cells. By his count, around 135,000 compounds lie outside conventional nutrition, which concerns itself mainly with energy, building blocks, and vitamins.",
-        "Barabási calls these compounds the 'dark matter of nutrition', and their effects on the body are only beginning to be understood."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-15T01:16:24.286Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-15/2026-11-15-can-network-science-transform-health-and-nutriti.webp",
-      "alt": "抽象网络节点与连线组成的拓扑结构",
-      "caption": "把系统连起来看，才讲得通",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-15-2-2-8e53ca",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "速度滑冰世界杯北京站第二日 中国队收获2金2铜",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-15",
-    "intro": "在北京举行的速度滑冰世界杯进入第二个比赛日，中国队当天收获2枚金牌和2枚铜牌。",
-    "paragraphs": [
-      "速度滑冰世界杯北京站的比赛进入第二日。据中新网体育报道，中国队在这一天收获2枚金牌、2枚铜牌。",
-      "速度滑冰世界杯由多个分站在不同城市轮流举办，北京站是其中一站。选手成绩累计计算。",
-      "速度滑冰比的是完成规定距离所用时间：运动员在标准400米椭圆形冰道上单独出发，用时越短名次越高。它不同于短道速滑的多人同场竞速，更强调与时间及自我的较量。",
-      "中国队在第二日收获2金2铜。下一站比赛将在另一城市举行。"
-    ],
-    "topics": [
-      "体育",
-      "出行与旅行"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网体育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-14/10732205.shtml",
-      "originalTitle": "速度滑冰世界杯北京站第二日 中国队收获2金2铜",
-      "publishedAt": "Sat, 14 Nov 2026 22:55:15 +0800",
-      "retrievedAt": "2026-11-15T01:11:42.719Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-15T01:11:41.330Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 0,
-        "attempts": 1
-      }
     }
   }
 ]
