@@ -1,5 +1,190 @@
 [
   {
+    "slug": "2026-12-10-watch-these-tiny-snakes-cartwheel-to-escape-dang",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "这种小蛇没有手脚，遇到危险却能翻着跟头逃走",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-10",
+    "intro": "科学家首次用视频完整记录三种伪腹链蛇翻滚逃生的全过程，并解析了动作机制。",
+    "paragraphs": [
+      "蛇没有腿和手臂，按理说只能爬行。但东南亚有一种很小的蛇，遇到危险时会把自己变成一个滚动的轮子，翻着跟头逃走。这个过程听起来像杂技，科学家最近用摄像机把它完整拍了下来，第一次看清它到底是怎么做到的。",
+      "其实早在2023年，研究者就公布过照片：一种被称作矮苇蛇（_Pseudorabdion longiceps_）的小蛇，用翻滚的方式逃离危险。但那只是静态的画面。这一次，日本东邦大学的生态学家小岛洋介和同事把蛇带进了实验室。事情的起点是2019年，他在马来西亚砂拉越的一位同事告诉他，自己看到了一种‘非常奇怪’的行为。于是团队前往马来西亚的库巴国家公园找蛇。这可不是件容易的事：这些蛇只有11到28厘米长，而且总躲在落叶底下。",
+      "团队一共带回13条目标蛇：11条_P. saravacense_、1条_P. collaris_和1条_P. longiceps_；另外还抓了6条_Calamaria_属的苇蛇做对比。研究者铺了一条2.2米长的‘跑道’，把蛇放在一端，轻轻一敲，催它们往前。跑道上方和侧面都架起摄像机。结果是：6条_Calamaria_蛇一条都没有翻滚，而所有_Pseudorabdion_蛇都翻滚了起来。",
+      "动作是这样的：先把身体卷成一个C形，头抬离地面，朝着要去的方向；接着尾巴猛地向后甩出去，整个身体短暂腾空；然后尾巴从头顶翻过来往下落，落在头的前方；尾巴一着地，新的一轮翻滚就开始了。全速前进时，速度能达到每秒1.7到3.7米（约每小时4到8英里）。而且翻滚过程中，蛇的头始终保持得相当稳。研究者说，这有点像飞蛇在空中滑翔时稳稳托住自己的头。",
+      "为什么偏偏是这几种蛇会翻跟头？美国布朗大学的生物学家杰西卡·廷格尔没有参与这项研究。她说自己很好奇，这种奇怪又可能很费力的动作是怎么演化出来的。它们的近亲并不会翻滚，那么是这些小蛇的大脑有什么不同，让它们能协调这样又快又反常的动作？还是说所有蛇其实都有这套‘基本装备’，只是不用？",
+      "廷格尔还提到一件事。十九世纪有些作者写过一种‘圈蛇’，说它们会滚动着前进，她一直以为那只是想象。现在她发现，真的有一种动物做出了类似老故事里的动作。这项研究于2026年10月19日发表在《当代生物学》上。"
+    ],
+    "topics": [
+      "生命与演化"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+      "originalTitle": "Watch these tiny snakes cartwheel to escape danger",
+      "publishedAt": "Wed, 09 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-09T21:28:57.825Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-09T21:28:56.112Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Tiny Snakes That Cartwheel to Escape Danger",
+      "intro": "Science News Explores reports that new videos show how some tiny Southeast Asian snakes cartwheel away from danger.",
+      "paragraphs": [
+        "A cartwheel usually takes arms and legs. But some very small snakes in Southeast Asia can do it with neither. Scientists first shared snapshots of a dwarf reed snake (Pseudorabdion longiceps) cartwheeling away from danger in 2023. Now, videos of three Pseudorabdion species moving down a lab racetrack have offered a closer look at this rare behavior.",
+        "Each snake starts with its body curled into a C shape. Its head is lifted off the ground and facing the way it’s going. Then, the snake whips its tail out behind it, briefly getting airborne. The snake flips its tail forward and down past its head. And when the snake’s tail hits the ground in front of it, another roll begins. Scientists shared the new footage of these acrobatics October 19 in Current Biology.",
+        "Jessica Tingle is a biologist at Brown University in Providence, R.I., who did not work on the study. She says, 'What a cool snake behavior.' She finds it especially amazing that an elongate animal like a snake can manage to roll. She says, 'Especially given that they do it in such an explosive way, which probably asks a lot of their muscles and bones.'",
+        "Yosuke Kojima was just as surprised when a colleague in Sarawak, Malaysia, told him about seeing this 'very weird' behavior in 2019. So the team collected snakes from Malaysia’s Kubah National Park. They scooped up 11 P. saravacense, one P. collaris and one P. longiceps. They also collected six Calamaria reed snakes for comparison. The snakes were only about 11 to 28 centimeters (four to 11 inches) long. 'They always hide under the leaves,' says Kojima. An ecologist, he works at Toho University in Chiba, Japan. When asked if any of these snakes could cartwheel away from the researchers, he laughed and said, 'We are quicker than them.'",
+        "The team set up a 2.2-meter-long (seven-foot-long) racetrack and placed each snake at one end. A gentle tap coaxed the snakes to move. Cameras above and beside the track recorded their action. No Calamaria snake cartwheeled. But all of the Pseudorabdion ones did. At full tilt, they tumbled at 1.7 to 3.7 meters per second (about four to eight miles per hour). Through it all, the snakes held their heads fairly steady. This was similar to how flying snakes hold their heads stable while launching into the air, the researchers say.",
+        "Tingle says, 'I am very curious how such a strange and possibly demanding movement evolved.' It’s strange that Pseudorabdion snakes can perform this feat, but not their close relatives. She wonders, 'Are their brains different in some way to let them coordinate a fast and unusual movement? Or do all snakes have the basic equipment, and they just don’t use it?' Those may be open mysteries. But catching snakes cartwheeling on camera does tie up one loose end for Tingle. Some writers in the 1800s talked about 'hoop snakes' and described their motion as rolling. But that seemed pretty fantastical to her, and she chalked it up to overly inventive imaginations. Those 19th-century authors may or may not have been describing the exact behavior Kojima’s team recorded. 'Either way,' she says, 'it’s neat to find out a real animal does something reminiscent of a fantastical old story.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-09T21:34:54.061Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-10/2026-12-10-watch-these-tiny-snakes-cartwheel-to-escape-dang.webp",
+      "alt": "一条抽象线条小蛇蜷曲翻滚，背景为浅灰纸纹",
+      "caption": "没有手脚，也能翻滚着离开。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-10-75859c",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "台湾东边的黑潮，科学家正试着用它发电",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-10",
+    "intro": "中央研究院团队发现，台湾东南外海的黑潮发电潜力比过去估计更高，并已研制出100千瓦浮游式发电机，在高雄港完成拖曳测试；预计2027年春天移往台东外海，首次用真实黑潮发电。",
+    "paragraphs": [
+      "在台湾东侧海域，有一股几乎全年不停、往北流动的强劲洋流，叫黑潮。它是地球上最强的洋流之一，属于西方边界流。中研院关键议题研究中心研究员、海洋能专题中心执行长吴朝荣说，黑潮的流量大约将近于1000条长江的流量；‘想想长江三峡大坝，就知道黑潮的发电潜力有多高。’黑潮夏天比冬天更强，正好对应夏季用电高峰；因为它一年四季稳定，理论上可填补基载电力空缺。台湾早在2007年政府讨论能源科技计划时，就有利用黑潮发电的构想。团队用实测流速计算，台湾东南外海黑潮流过固定面积的理论可利用海流功率，比以往模式预估高出70%。",
+      "团队研发的是浮游式黑潮发电系统，整体结构像一座座有叶片、长得像巨型电风扇的发电机。它不固定在海底，而是用锚碇系统（即重锤）固定在海床上，让发电机像风筝一样‘飞’在水下30至50公尺深度，稳定受流并转动叶片发电。电力再由海底电缆输送回岸上。这个深度可调整：台风来临时，工作人员能透过远端操控让机组‘进水’下沉避难，既避免干扰，又能利用台风带来的更强海流持续发电。",
+      "要在海底设置这样的浮游式发电场，选址极为严苛：海床须平坦，泥层够厚，才能让重锤稳固锚定；须避开海底峡谷与地震频繁区域；海床面积要尽量宽广，以便排列多个机组，且机组之间不能靠得太近，否则会受邻近机组尾流干扰。离岸越近，越能降低海底电缆铺设与维修成本；水深以100至300公尺为理想——太深则锚碇线过长、工程困难，太浅则可能影响航运安全。此外，该处黑潮流速必须足够强劲。团队集结海洋物理、地质、地震、机械、材料、控制及电力工程等跨领域专家，最终筛选出两个高潜力场址：一个是台东成功外海，离金樽渔港不到10公里，海底地形平坦，适合初期测试海底电缆与发电机组；另一个是宜兰苏澳外海，拥有大片平坦区域且海流强劲，适合未来建设大规模发电场。",
+      "2025年4月，在高雄港的台湾造船公司厂区，吊车将一组100 kW浮游式黑潮发电机组缓缓吊入海中测试。机组涂装成鲜明黄色，便于海中辨识。它由两个50 kW发电机组成双涡轮结构，叶片直径达11公尺，整体张开宽26公尺，‘就像一架小飞机一样’。因高雄港附近无强劲黑潮，团队‘在海中把发电机组拖著跑’模拟海流。该机组已完成拖曳测试；采访当时已拆解存放于兴达港附近的台湾海创基地，尚需进行几项测试。研究团队预计在2027年春天将机组移往台东外海，测试是否能用真正的黑潮发电。海上实测充满挑战：曾有一次，橘色ADCP浮球一浮上海面即被海流冲走，团队在强流中追了五、六公里才成功回收；另有一次，部署于宜兰外海的ADCP被渔民割断系绳，顺黑潮漂至日本，后由日本学者寻获寄回，吴朝荣寄了数箱爱文芒果致谢。",
+      "下一步，团队预计从2027年开始扩大规模，不再只测试单机，而是将多个机组排成阵列，建设示范发电场；同时希望将单机容量从目前的100 kW推进到百万瓦（MW）等级。吴朝荣估计，到2050年，黑潮发电的装置容量可达4 GW以上，‘每部核电机组约1 GW，一座核电厂通常有两部机组（2 GW），未来黑潮发电大约相当于两座核电厂的发电规模。’团队以30 MW规模测试场址保守估算均化能源成本：夏季约每度3至3.6元，冬季约6至9元；若规模扩至100 MW甚至200 MW，成本有望进一步下降。相较2026年度能源署公告的海洋能躉购费率每度7.32元，已具竞争力。国家2050净零前瞻能源行动计划已正式纳入海洋能。日本也曾进行约六年黑潮发电测试，但因海底电缆建设与维修成本高，以及其东南外海常出现‘黑潮大蛇行’导致海流不稳定，计划暂缓；相较之下，台湾外海黑潮更稳定，条件更优越。"
+    ],
+    "topics": [
+      "能源与气候",
+      "工程与制造"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中研院研之有物",
+      "region": "international",
+      "url": "https://research.sinica.edu.tw/kuroshio-power-taiwan-chau-ron-wu/",
+      "originalTitle": "臺灣自家門口的能源寶藏：黑潮發電",
+      "publishedAt": "Tue, 08 Dec 2026 04:30:06 +0000",
+      "retrievedAt": "2026-12-09T21:30:16.491Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-09T21:30:13.295Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "The Kuroshio: Taiwan's Ocean Power Treasure",
+      "intro": "Taiwan is testing whether a powerful ocean current near its coast can become a steady source of clean electricity.",
+      "paragraphs": [
+        "The Kuroshio current runs north along Taiwan's east coast. It is one of the strongest western boundary currents in the world. Researcher Wu Chau-Ron leads a cross-disciplinary team at Academia Sinica's Key Issues Research Center. He says the current carries about as much water as nearly 1,000 Yangtze Rivers. The current is stable all year and is stronger in summer. Taiwan's government first discussed using it for power in 2007. Recent measurements found 70 percent more usable sea current power off southeast Taiwan than earlier models estimated.",
+        "The team is building floating generators that look like giant underwater fans. Heavy anchors hold them in place like kites on a string. They sit about 30 to 50 meters below the surface. The current turns their blades and makes electricity. Cables carry the power back to shore. The generators can move deeper when a typhoon comes. They can keep working in the stronger current while they hide.",
+        "Finding a good site is a complex puzzle. The seabed must be flat and covered with thick mud for the anchors. The team must avoid canyons and places with frequent earthquakes. Generators also need enough space between them to avoid wake interference. Experts in ocean physics, geology, seismology, mechanical engineering, materials science, control engineering, and marine electrical engineering all work together. They found two promising areas. One is off Taitung's Chenggong coast, less than 10 kilometers from Jinzun Fishing Harbor. The other is off Yilan's Su'ao coast, where the seabed has a wide flat area and strong currents.",
+        "In April 2025, a 100-kilowatt floating generator was lowered into the water at Kaohsiung Harbor. It is painted bright yellow for visibility. The generator has two 50-kilowatt turbines. Its blades are 11 meters in diameter, and the full structure spans 26 meters wide. Wu Chau-Ron says it looks like a small airplane. Because there is no strong current at Kaohsiung Harbor, the team towed the generator through the water to simulate the Kuroshio. The tow test is complete. The generator is now disassembled and stored at Taiwan Marine Innovation Base near Xingda Harbor for further tests. The team plans to move it to Taitung's offshore area in spring 2027 to test it in real Kuroshio flow.",
+        "The team uses orange floating instruments called ADCPs to measure current speed. Each ADCP hangs in the water using a float and weight. It sends sound waves upward. Echoes from particles in the water help calculate flow speed at different depths. After six months, a sound signal releases the instrument, and it floats up for recovery. Once, one floated up and drifted away. The team chased it for five or six kilometers before recovering it. Another was cut loose by fishermen off Yilan and drifted to Japan. A Japanese researcher found it and mailed it back. Wu Chau-Ron sent several boxes of Aiwen mangoes as thanks.",
+        "Japan also has Kuroshio power potential and ran a six-year test project. But Wu Chau-Ron says the Japanese team told him their project is paused, waiting for undersea cable construction and repair costs to fall. Also, the Kuroshio near Japan shows 'large meanders' — a phenomenon that makes the current path unstable. Near Taiwan, the current is more stable. Taiwan's team plans to build an array of generators after 2027. It hopes to scale up from 100 kilowatts to megawatt-scale machines. Wu Chau-Ron estimates that by 2050, Kuroshio power could reach over 4 gigawatts. That equals the capacity of two nuclear power plants, each about 1 gigawatt. Early cost estimates are about 3 to 3.6 Taiwan dollars per kilowatt-hour in summer. Winter costs may be 6 to 9 Taiwan dollars. These are based on a 30-megawatt test site. Larger projects could lower the price. Ocean energy is now part of Taiwan's 2050 net-zero forward-looking energy action plan."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-09T21:34:05.250Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 36,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-10/2026-12-10-75859c.webp",
+      "alt": "海面上漂浮的抽象发电装置，背景为深色海流线条",
+      "caption": "海流之中，一台装置静静漂浮。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-10-2026-b26a39",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "2026年丝绸之路电视共同体高峰论坛在京举行",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-10",
+    "intro": "一场由多个成员共同参加的电视媒体论坛，于12月9日在北京举行——名字里的“共同体”三个字，是理解它的钥匙。",
+    "paragraphs": [
+      "2026年12月9日，2026年丝绸之路电视共同体高峰论坛在北京举行。这条消息由中新网文娱频道于当日22:00发布，标题为《2026年丝绸之路电视共同体高峰论坛在京举行》。",
+      "先拆一拆这个名字。它不是某一家电视台自己办的发布会，而是一个‘共同体’的高峰论坛——也就是说，坐到一起的是分属不同地方、不同国家的电视机构，它们因为‘丝绸之路’这条古老的通道而聚在同一张桌子旁。名字里没有写‘中国’，也没有写某一个国家，这本身就说明了它的性质：这是一个横向连接的平台，而不是某一方的独角戏。",
+      "那电视媒体为什么要定期坐下来开会？因为电视至今仍是最容易跨越语言的一种讲述方式。一部纪录片、一档节目、一个孩子的笑脸，配上字幕或配音，就能从一国传到另一国。可节目怎么合拍、素材怎么共享、故事从谁的角度讲，这些事没法靠邮件解决，得面对面谈。高峰论坛做的，就是把这些‘要谈的事’摆到桌面上。",
+      "对听的人来说，这样的会议看不到直接的产品，也谈不上热闹。它的成果往往在很久以后才显形：也许是几年后你在屏幕上看到的一部合拍纪录片，也许是某个遥远国家的日常第一次被拍成故事，传到你家的客厅。真正起作用的合作，通常不是开幕那天宣布的，而是此后一点一点长出来的。",
+      "这条报道本身只交代了论坛的名称、地点和举行时间，会场里具体谈了什么，要等后续的消息。但有一个问题可以先留在心里：当我们看一个国家的电视节目时，我们看到的究竟是谁眼中的它？这类会议要处理的，正是这个问题。"
+    ],
+    "topics": [
+      "文明交流互鉴",
+      "丝绸之路电视共同体",
+      "媒体合作与民心相通"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745833.shtml",
+      "originalTitle": "2026年丝绸之路电视共同体高峰论坛在京举行",
+      "publishedAt": "Wed, 9 Dec 2026 22:00:46 +0800",
+      "retrievedAt": "2026-12-09T21:32:40.594Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-09T21:32:39.907Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-09-meet-the-fire-amoeba-which-thrives-in-record-bre",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "在加州温泉发现的一种单细胞变形虫，把真核生物耐热纪录推高3摄氏度",
@@ -3280,202 +3465,6 @@
       "alt": "冷灰色调抽象螺壳置于水面波纹上，纸张质感",
       "caption": "湖底微小螺类的重现",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-18-jensen-huang-scandal-illustrates-why-human-natur",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "网络安全最薄弱的一环，往往是人自己",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-18",
-    "intro": "再强的加密和防火墙，也可能败给一次面对面谈话里升起的信任。",
-    "paragraphs": [
-      "我们习惯把网络安全想成一场技术对抗：防火墙、加密、双重验证。但《对话》杂志的一篇分析提醒人们，很多泄密能成功，是因为有人在对的时间对另一个人放下了戒备，并非代码被攻破。文章从一个案例讲起：英伟达首席执行官黄仁勋已辞去他在共同创立的这家公司里的职务；此前有报道提到，他有几段私人关系，其中一位女士被美国有关部门怀疑为中国从事间谍活动。英伟达公司表示，没有机密信息泄露。文章没有断定这条链路上究竟发生了什么；它真正想问的是：一个身边有整套安保体系的人，为什么会在一次普通谈话或一段亲密关系里失去警惕？",
-      "这种情形并不是第一次出现。2023年，意大利总理梅洛尼与俄罗斯恶作剧者通电话，坦率谈论外交事务，通话被录下并公开。2011年，时任美国中央情报局局长彼得雷乌斯，把装有涉密信息的笔记本交给了正在与他交往的传记作者。这些人并不缺少安全训练，问题出在人际接触的那一刻：面对另一个人，他们平时被训练出来的那套防御会自动失效。文章作者是一位研究人们如何回应请求的社会心理学家。她说，人的声音、轻轻的触碰，以及另一个人真实地站在面前，都会增强说服力。这些信号让人感到熟悉、亲近、安全，于是更愿意掏钱、答应请求、说出信息，甚至承担更大的风险。",
-      "上世纪末，凯文·米特尼克被媒体称为‘史上最臭名昭著的黑客之一’。他靠的并非破解软件，而是打电话。他冒充新来的技术人员，或者某位老板的同事，聊着聊着就让人交出了密码，接到电话的人几乎都相信了他。研究也支持这个方向：比起读文字，听到一个人的声音，会让人觉得对方更有能力、更容易亲近；电话、语音和视频，也比文字更容易建立联系。作者和同事做过一个实验，让参与者分别通过电话和邮件请人帮忙，电话里得到的同意大约是邮件的两倍。",
-      "触碰也有类似的效果。1984年的一项研究发现，服务员在找零时轻轻碰一下顾客，拿到的小费会更多。另一项经典研究里，研究者走向178位陌生人，借口换零钱去打附近的公用电话；当她轻轻碰一下对方的手臂，对方答应的可能性高出76%。研究者认为，这种轻微的触碰制造出熟悉感，而熟悉感让人更愿意打开钱包。2010年的研究还发现，肩膀被轻拍一下的人，更愿意在金钱上冒险。",
-      "最有名的还是米尔格拉姆的电击实验。实验者站在参与者身后，要求他们不断提高所谓电击的强度，将近三分之二的人一路加到了最高档。可当实验者离开房间、改用电话下指令时，只有22.5%的人做到那一步。这个实验至今仍被争论该怎么解读，但作者和同事的后续研究也发现，当面提出请求，比发邮件有效得多。屏幕隔开的不只是距离，还有那种让人难以拒绝的在场感。",
-      "网络钓鱼和黑客攻击是真实的威胁，值得认真防备。但有时候，最大的风险来自和你同处一室的人。技术可以不断升级，人对亲近感的反应却很难打补丁。真正值得练习的也许不是记住更复杂的密码，而是在信任感升起的那一刻，仍然停一秒问自己：这件事，我该说吗？"
-    ],
-    "topics": [
-      "科技与社会",
-      "网络安全"
-    ],
-    "ageBands": [
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "The Conversation",
-      "region": "international",
-      "url": "https://theconversation.com/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weakest-link-296763",
-      "originalTitle": "Jensen Huang scandal illustrates why human nature is cybersecurity’s weakest link",
-      "publishedAt": "2026-11-17T19:53:14Z",
-      "retrievedAt": "2026-11-18T03:53:58.666Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-18T03:53:54.759Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 46,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Why Human Trust Is Security's Weakest Link",
-      "intro": "A powerful chip company boss lost his job. The reason was not a clever hack. It was ordinary human trust.",
-      "paragraphs": [
-        "Jensen Huang resigned from Nvidia. He co-founded the company. Reports described multiple affairs. Most notably one with Alice Huang. She is a business executive. U.S. authorities suspect her of spying for China. Nvidia says no secrets were leaked.",
-        "The end of Jensen Huang’s tenure at Nvidia is steeped in irony. He led a company whose growth has been propelled by the rise of artificial intelligence. He was brought down by a vulnerability that no algorithm can eliminate: human nature. Kevin Mitnick observed that the 'human factor is truly security’s weakest link.' Mitnick pulled off his espionage by having conversations with his targets. He did not write sophisticated code-breaking software. He would call people. He claimed to be the new IT guy or someone’s boss’s colleague. The people he spoke to overwhelmingly believed him.",
-        "Huang is hardly the first powerful person to lower their defenses. In 2023, Italian Premier Giorgia Meloni spoke candidly about foreign affairs. She did so in a call with Russian pranksters. They recorded and released the conversation. In 2011, former CIA Director David Petraeus gave his biographer access to notebooks. He was having an affair with her. The notebooks contained classified information.",
-        "Part of the answer comes down to how we are wired to react to other human beings. Vanessa Bohns is a social psychologist. She studies how people respond to requests. She has seen how a human voice can be persuasive. A simple touch can be persuasive. The mere physical presence of another person can be persuasive. Hearing a person’s voice makes them seem more capable and relatable. That is compared to reading their written thoughts. Phone, video chat and voice chat create stronger social bonds. That is compared to text or email. In a study with Mahdi Roghanizad, participants asked for favors. They used randomly assigned communication channels. They received about twice as many 'yes' responses over the phone as by email.",
-        "Studies have found that human touch affects tipping behavior. It affects acquiescence. It affects risk-taking. In a 1984 study, a server lightly touched diners. She did this as she handed them their change. She received bigger tips. In another study, female experimenters approached 178 strangers. They asked for change to use a nearby pay phone. When they lightly touched the person’s arm, that person was 76% more likely to agree. Researchers theorized the touch created familiarity. Familiarity made people more willing to open their wallets. In a 2010 study, participants took more financial risks. This happened when a female experimenter gave them a light pat on the shoulder.",
-        "Stanley Milgram’s shock experiment shows how much it matters to be in the room. Participants were asked to administer shocks. Nearly two-thirds went to the highest setting. In a variation, the experimenter gave instructions over the phone. Only 22.5% went to the highest setting. In one study, in-person requests were 34 times more likely to succeed than email requests. In another study, in-person requests were more effective than phone or video requests. Cyberattacks and phishing emails pose real threats. But sometimes the biggest threats come from people in the same room. While we don’t know what transpired between Jensen Huang and Alice Huang, her proximity illustrates a vulnerability. Even the best cybersecurity measures struggle to guard against it."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-18T04:01:37.694Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-17-mit-ai-a2d918",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "MIT毕业生用AI做人文地图，说最难的部分AI替不了人",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-17",
-    "intro": "一位MIT毕业的年轻人用AI做人文地图，收获三十多万粉丝，却把功劳归于灵感、审美和好奇心。",
-    "paragraphs": [
-      "十月底，北京市某高校大二学生小胡（化名）决定去“追秋”。她点开社交媒体，被标题‘秋色到你那是哪一天？’吸引，点进视频，看着在中国版图上流动的秋天，从北向南，植被逐渐从绿变红。短短一分半的视频，她不自觉地看了好几遍。这则视频的制作者是曾赴美国麻省理工学院（MIT）留学的中国青年瑞贤，他目前投身自媒体创业。这位科技人文博主用Vibe Coding做出了一张张‘地图’：《山海经》里276幅神兽图、165首古诗词里的60处山河，还有秋色在中国版图上由北向南的流动……他希望用AI地图，让人们看懂人文故事。目前，他在全网已收获30多万粉丝，300余万次点赞。无数网友涌入评论区，追问Vibe Coding的创作‘秘籍’。而瑞贤的回答让人有点意外：‘比技术更重要的，是你的灵感、审美与好奇心。’",
-      "他最有名的一件作品叫《如果文物都回家》。3月，一个‘文物回家’的视频在互联网走红：地图上，埃及的罗塞塔石碑、墨西哥的奥尔梅克蛇纹石面具、伊朗的伊斯兰书法册页，以及中国东晋画家顾恺之的《女史箴图》、敦煌的佛经画卷……来自99个国家的近5000件文物，变成一个个光点，从大英博物馆飞向世界各地。短短一分钟的视频内，轻点任意一件文物，一段‘身世’便徐徐展开：它来自哪里，何时入藏大英博物馆，如今寄身哪一座展厅。‘这不是一个冰冷的数据项目，每一个光点背后都是一段离家的故事。’这些承载着人类文明的光点，也戳中了无数人——海外社交媒体上，几百万人看过这一作品。这个念头其实埋了很多年。2008年，18岁的瑞贤独自来到英国，就读于中央圣马丁艺术与设计学院的平面设计专业。在伦敦时，他不止一次走进大英博物馆。每次，隔着玻璃和文物对视时，他心里总忍不住发问：这些展品，究竟来自多少个国家？又为什么出现在这里？本科毕业后，瑞贤放弃了英国皇家艺术学院的硕士深造资格，回国从事产品研发相关工作。2016年，瑞贤申请了MIT的研究助理，系统学习信息可视化的更多技能；后来，他又申请了MIT城市研究与规划系硕士项目，提出人工智能（AI）大模型与数据可视化展示融合研究的创新方向，拿到全额学费奖学金及专项生活补助。",
-      "他做的不止是文物。在《世界神话地图》中，‘一滴水’代表了洪水主题的神话，点击它，既能听到大禹治水的传说，也能了解诺亚方舟和苏美尔大洪水；在《世界农作物地图》中，一颗小麦连起了法国、意大利、德国的种植带，也连起了世界人均消耗量最多的埃及，毕竟在阿拉伯语里，面包就是‘生命’；在《中国戏曲地图》中，同一个黑脸包公，京剧唱得‘调门高、嗓子冲、发音狠’，秦腔唱得‘铿锵有力、慷慨激昂’，豫剧唱得‘雄浑厚重、正气凛然’……瑞贤说：‘一个带箭头的地图导航，总是比‘先往东走100米后再往北’的语言表述更加高效，这就是可视化的意义。’地铁路线图、天气App、食品包装袋上的营养含量图表，都在帮大脑把零散的信息整理成一眼能懂的结构。为此，他花三个月翻阅上百本资料，光是29卷的《中国戏曲志》，就啃了又啃。‘选哪些剧种、哪些经典角色，怎么串起彼此的关联、怎么兼顾地域的广度与历史的厚度，只能由人来判断。’",
-      "在《跟着诗词去旅行》《诗词山河》等短视频作品中，他把中国跨越三千年的近二百首诗词，变成了地图上的一个个坐标。‘传统汉语的表达形式就是竖体字，所以我让诗词悬立在山河之上，本身就是一种美感。’瑞贤说。在长安，他选择了大众熟悉的《春望》；在济南，他留下了‘争渡、争渡’的《如梦令》；在苏州，他挑出了‘姑苏城外’的《枫桥夜泊》，‘传递的信息一定是能够引起共鸣的’。在视觉效果上，AI无法直接呈现出传统文化的韵味。他让AI提取《千里江山图》的配色，在给出的众多版本中反复生成、逐一尝试，主题配色至少换了11套；为了让AI画出从‘银河’倾泻而下的瀑布，他一遍遍地‘教’：不要全实心，要有雾气，要有渐变，落下的瞬间溅起水花，再荡开波纹……‘AI生成的往往是平均化的表达，总是迎合你的观点；可美恰恰贵在独特，这便离不开人的取舍。’他想到了在学习设计时，总要先从留白入手，‘只有先吃透黑白，懂得留白的分寸，才能在此基础上释放想象力。’",
-      "这些想法都是从哪里来的？‘这些都是我最直接的好奇。’瑞贤说，就像当年站在大英博物馆里，他会不自主地想象中国文物‘回家’的模样，‘这是推己及人的感受，我相信埃及人、希腊人，都会有这样的想法。’好奇心从日常里长出来。‘你知道每天吃的食物从哪里来吗？’小麦、水稻、玉米，这些最普通的东西，分布在哪里、产量多少、出口到哪里，都是他最直接的好奇。‘你知道吗？人均土豆消耗量第一的国家，不是爱吃炸鱼薯条的英国，而是白俄罗斯。’有时，好奇又来得很偶然。读《远东冰原上的猫头鹰》时，他看到一个鸟类学家为了寻找神秘的鸟类——‘毛腿渔鸮’，深入俄罗斯东部茂密偏远的森林……问题接着长出新的问题：‘世界上到底还有多少我不知道的鸟类？它们的叫声有什么区别？同一种鸟类，在不同季节、不同地区的叫声，又是否存在差异？’他曾经差点把好奇心弄丢。‘在大厂工作时，出于需要，我开始学习简单的编程语言，以及陆续出现的各种大模型。’做了几年，他逐渐迷失了方向，‘工作模式越来越固化，只是把不同数据套进模板里，创造性越来越少。’如今，他也学会了为生活留白：看书、陪伴家人、跑马拉松……一条看似简单的视频，从选题、策划到制作，他一个人往往要做几周甚至三四个月。‘这是我真正好奇的东西。而好奇心能驱赶技术焦虑，让你从‘我要学什么’变成‘我想知道什么’。’"
-    ],
-    "topics": [
-      "AI 与计算",
-      "脑与认知"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/574854.shtm",
-      "originalTitle": "MIT毕业生：什么才是人无法被AI替代的？",
-      "publishedAt": "2026-11-16 20:17",
-      "retrievedAt": "2026-11-17T04:39:43.536Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-17T04:39:37.652Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 29,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "What AI Cannot Replace",
-      "intro": "A young designer trained at MIT uses AI-powered maps to show why curiosity, judgment, and aesthetic sense still matter.",
-      "paragraphs": [
-        "Ruixian studied graphic design at Central Saint Martins in London. He later worked as a research assistant at MIT. He then completed a master’s program in Urban Studies and Planning at MIT. He now creates short videos with interactive AI maps. He uses a coding method called Vibe Coding. His videos have earned more than 300,000 followers. They have received over 3 million likes.",
-        "One of his best-known videos is 'If Artifacts Could Go Home'. It shows nearly 5,000 artifacts from 99 countries. These include the Rosetta Stone. They include the Olmec serpentinite mask. They include China’s Admonitions Scroll. Each artifact appears as a point of light. The lights fly from the British Museum to their countries of origin. Viewers can tap any artifact. Then they learn where it came from. They learn when it entered the British Museum. They learn which gallery holds it now. Ruixian says: 'This is not a cold data project. Every light point carries a story of being far from home.' The video went viral globally. Artists shared it. Tech workers shared it. Foreign embassy accounts shared it.",
-        "He also makes maps about world myths. He makes maps about crops. He makes maps about Chinese opera. He makes maps about poetry. In the World Myth Map, a water drop represents flood stories. Clicking it plays Yu the Great’s flood control. It also plays Noah’s Ark. It also plays the Sumerian flood. In the World Crop Map, wheat connects France, Italy, and Germany. It also connects Egypt — where bread means 'life' in Arabic. In the Chinese Opera Map, the same character Bao Gong sounds different in Beijing opera. It sounds different in Qinqiang. It sounds different in Yu opera. To build it, Ruixian spent three months reading over one hundred books. He read the 29-volume Encyclopedia of Chinese Opera.",
-        "Ruixian says AI is useful. But AI cannot make key human choices. AI generates many images. They are often average. They match expectations. Beauty is not average. Beauty depends on human judgment. It depends on observation. It depends on knowledge. It depends on taste. For one project, he changed the theme color scheme at least eleven times. He refined visuals based on The Thousand Li of Rivers and Mountains.",
-        "Ruixian says AI cannot decide what to leave out. Good design needs thoughtful emptiness. He calls this 'leaving blank space'. His ideas begin with simple curiosity. He asks: Where does daily food come from? Which country consumes the most potatoes per person? The answer is Belarus — not Britain. Curiosity shifts the question. It shifts from 'What must I learn?' to 'What do I want to know?'. So the real question is not which skill AI will replace next. It is what you are curious enough to ask."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-17T04:46:43.235Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-17/2026-11-17-mit-ai-a2d918.webp",
-      "alt": "冷灰色调纸张质感上摊开的抽象人文地图，细线与色块构成，无人物文字。",
-      "caption": "灵感与审美，仍是地图上不可替代的坐标。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-17-what-makes-up-the-cosmos-a-20-year-survey-hints",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "二十年暗能量巡天数据公布：宇宙标准模型不再完全吻合",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-17",
-    "intro": "暗能量巡天项目公布完整数据，与另一项观测结合后，宇宙由约三成物质、七成暗能量构成的经典图景不再完全吻合。",
-    "paragraphs": [
-      "1997年，物理学家乔舒亚·弗里曼和同事打算办一个小型研讨会，主题是个冷门猜想：宇宙里可能缺少一种能量。起初只有几十人报名。到了1998年初，两个研究团队先后宣布，爆炸的恒星——超新星——似乎正被一种看不见的、无处不在的排斥力推着远离地球。弗里曼回忆说，‘Suddenly, everyone wanted to come to our workshop,’ including reporters with TV cameras，场面有点像马戏团。此后几年，宇宙学家勾勒出一幅全新的图景：一种看不见的能量在把星系推开，它似乎就嵌在空间本身里，占宇宙约三分之二（with matter — visible and dark — making up the remainder），剩下的才是物质，包括看得见的和看不见的。这种能量被命名为暗能量，弗里曼则开始了长达二十年的追踪计划，也就是暗能量巡天。",
-      "宇宙学的工作方式有点像侦探：手里只有一叠零散档案，成绩单、水电费账单、胆固醇检测报告等。你先编一个能把所有数据串起来的故事，再找新数据来修正它。1998年那会儿，档案很薄：一张早期宇宙的模糊照片，也就是宇宙微波背景（cosmic microwave background），几百万个星系，还有几十颗超新星。因为光要花时间才能到达我们这里，这些观测记录的是宇宙在过去几十亿年里不同时刻的样子。这点材料刚好够看出宇宙经历过一次意外的加速膨胀，但要问清它什么时候开始、有多快，就必须把档案做厚。",
-      "2003年，费米国家加速器实验室的几位物理学家开始筹划这件事。他们设计并造出了一台5.7亿像素的暗能量相机，是当时最强的数码相机，安装在智利安第斯山脉口径4米的布兰科望远镜上。2013年到2019年，巡天观测进行了758个夜晚，记录到的星系数量增加到数亿个。项目原计划2018年结束，因强厄尔尼诺带来的云层影响了观测质量，又延长了一段时间。来自七个国家、四百多名科学家组成团队，每隔两年梳理一次数据。一次又一次，结果都和1998年之后成形的理论吻合：宇宙约三成是物质（mostly an invisible and lethargically drifting ‘cold dark matter,’ or CDM），其余约七成是暗能量。物理学家注意到，这种能量表现得像空间真空的一种不变属性，被称为‘lambda’。空间越大，真空能量越多，宇宙膨胀得越快。这套理论因此得名Lambda-CDM。",
-      "转折出现在2024年。另一个项目DESI把暗能量巡天的观测，与一张更清晰的早期宇宙照片以及自己的新数据放在一起，发现Lambda-CDM不再完全吻合。DESI位于亚利桑那州基特峰，用的不是一台大相机，而是几千只可以各自转动、对准单个星系的小眼睛，能更精确地捕捉每个星系的运动。这让研究者看见了隐藏的宇宙结构：早期宇宙中的声波在物质里荡漾，形成一层层略为致密的球壳，壳中的物质后来聚成星系。每个壳的大小相同，所以从地球上看上去它多大或多小，就能判断那些星系有多远。把距离和其他观测结合，就能算出过去约一百亿年里宇宙膨胀的节奏（the past 10 billion years or so）。把这些球壳加进档案之后，旧模型无法拟合全部数据，拟合得更好的，是一个替换掉lambda的奇特理论。",
-      "2026年5月，暗能量巡天公布了基于全部数据集的结论（findings based on its full dataset），涵盖数千颗超新星和数亿个星系。这些结果与DESI的数据合在一起，指向同一件事：关于宇宙由什么构成的标准模型并不完整。参与其中的宇宙学家说，‘There appear to be cracks in that model,’ there’s something that doesn’t fit。他们也坦率承认，目前还说不出那究竟是什么。经过二十年相对稳定的时期，这个领域重新回到了困惑之中。一位研究者说，‘It’s certainly enough to make you either uncomfortable or excited.’"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-      "originalTitle": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-      "publishedAt": "Mon, 16 Nov 2026 15:15:33 +0000",
-      "retrievedAt": "2026-11-17T04:43:02.564Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-17T04:42:57.671Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 40,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Cracks in the Cosmic Recipe",
-      "intro": "A twenty-year survey of the sky has finished. Its final results suggest our picture of what the universe is made of may be missing something.",
-      "paragraphs": [
-        "For about twenty years, cosmologists have worked with a fairly tidy recipe for the universe. Roughly 30 percent is matter. Most of that matter is invisible cold dark matter. The other 70 percent is dark energy. Dark energy seems built into space itself. The bigger space gets, the more of this energy there is. That makes the universe expand faster. This recipe is called Lambda-CDM.",
-        "Joshua Frieman remembers when this story first took shape. He is a physicist at the University of Chicago. In the mid-1990s, he and a few others wondered whether the cosmos needed some kind of missing energy to make sense. It was a niche idea back then. When he helped plan a workshop on it in 1997, only a few dozen people signed up.",
-        "Then, in early 1998, two teams reported that distant exploding stars called supernovas seemed to be racing away from Earth. They were under the influence of an unidentified, omnipresent repellent force. Suddenly everyone wanted to attend that workshop. Reporters with TV cameras came too. Frieman described it as 'kind of a circus.' Within a few years, the missing energy had a name: 'dark energy.' It was named for its invisible nature. It was pushing galaxies apart. It made up roughly two-thirds of creation.",
-        "Frieman embarked on what would become a two-decade mission. He watched how dark energy influences all that we can see. That mission became the Dark Energy Survey. DES began in 2003. A handful of physicists at Fermi National Accelerator Laboratory started planning it. They designed and built the 570-megapixel Dark Energy Camera. It was the most powerful digital camera of its era. They installed it on the 4-meter-wide Blanco telescope in the Chilean Andes. DES ran for 758 nights between 2013 and 2019. During this time, DES increased the number of recorded galaxies to hundreds of millions. In May 2026, DES shared findings. These were based on its full dataset. The dataset included thousands of supernovas and hundreds of millions of galaxies. It spanned billions of years of cosmic history.",
-        "Those findings combined with data from DESI suggest our understanding of what the universe is made of is not complete. DESI is the Dark Energy Spectroscopic Instrument. The venerable 'standard model' of cosmology is not fully supported. Simone Ferraro is a cosmologist at Lawrence Berkeley National Laboratory. He said: 'There appear to be cracks in that model. There’s something that doesn’t fit.' Cosmologists cannot yet say what that something is. After 20 years of stability, their field is returning to confusion. Ferraro said: 'It’s certainly enough to make you either uncomfortable or excited.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-17T04:47:40.296Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
     }
   }
 ]
