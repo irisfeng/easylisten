@@ -1,5 +1,280 @@
 [
   {
+    "slug": "2026-12-11-let-s-learn-about-fireworks-chemistry",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "烟花为什么有颜色、会响？答案在化学配方里",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-11",
+    "intro": "一朵烟花升空、炸开、呼啸或轰鸣，背后是一连串被精确安排的化学反应。",
+    "paragraphs": [
+      "新年夜，很多人是伴着烟花声走进新一年的。烟花又大又亮，声音也大。它为什么能冲上天，为什么能炸出满天的颜色，又为什么会发出不同的声响？答案藏在它的化学配方里。它看起来只是一团光，其实每一步都由化学控制。最常见的烟花，工作原理很像一枚小火箭。",
+      "放烟花的人先点燃引线。引线烧到底部的火药，燃烧反应释放出大量能量和热气体，把这枚烟花向上推。烟花一边上升，一边烧到第二根引线。这根引线是专门设计的，要等烟花到达一定高度，才去点燃更多的火药。于是，装在烟花内部的小颗粒被向外炸开。这些小颗粒有个名字，叫“星体”。到这一步，烟花完成了第一幕：从地面升到空中；接下来是第二幕：在夜空里炸开。烟花的招牌效果，就是由这些星体产生的。",
+      "星体由不同的化学品做成。不同种类的金属，会让星体发出不同的颜色。原因是，金属被加热时，会以不同波长的光释放能量。波长不一样，我们看到的颜色就不一样。星体里装的是哪种金属，决定了炸开时天空中出现哪一种颜色。比如，含锶的星体会发出红光；含钡的星体把天空染成绿色；含铜的星体则烧出蓝色。",
+      "烟花的设计也影响它听起来是什么效果。如果烟花上留了一个小开口，点火后气体能从那里出去，它在高空中飞行时就会发出呼啸声。反过来，如果气体被困在一个小小的空间里，无处可去，它就会猛地冲出来，发出一声很大的轰鸣。",
+      "下次看烟花，除了抬头看颜色，也可以试着猜一猜：这朵红色的烟花里可能含锶，那朵绿色的可能含钡，蓝色的可能含铜。颜色和声音合在一起，才成了我们熟悉的烟花。每一朵烟花，都是一小包被安排好的化学。"
+    ],
+    "topics": [
+      "物质与数学",
+      "航天与宇宙"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+      "originalTitle": "Let’s learn about fireworks chemistry",
+      "publishedAt": "Tue, 08 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-10T21:28:11.286Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:28:09.858Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "How Chemistry Makes Fireworks",
+      "intro": "Based on a Science News Explores article by Maria Temming, here is how chemistry makes fireworks flash, whistle and boom.",
+      "paragraphs": [
+        "Many New Year celebrations begin with fireworks. These shows whistle, crackle and shower the post-midnight sky with a rainbow of colors. They’re big and bright and very loud. And they’re all due to a series of carefully controlled chemical reactions.",
+        "A common firework works like a rocket. The user lights a fuse, which ignites gunpowder at the base of the firework. That combustion reaction releases a lot of energy and hot gas that shoots the firework upward.",
+        "As the firework rises, it burns through a second fuse. That fuse is designed to ignite more gunpowder when the firework reaches a certain altitude. This causes pellets packed within the firework, called stars, to explode outward. Stars made of different chemicals give rise to fireworks’ signature effects.",
+        "Different types of metals in those stars create various colors. That’s because metals release energy at different wavelengths of light when they are heated. Stars with strontium, for instance, glow red. Barium-containing stars paint the sky green. Stars that contain copper burn blue.",
+        "A firework’s design also affects how it sounds. If a firework contains a small opening for gas to exit when it ignites, it can whistle as it flies high. But if that gas is trapped in a small space with nowhere to go, it’ll burst out with a big boom."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:32:52.267Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 5,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-11/2026-12-11-let-s-learn-about-fireworks-chemistry.webp",
+      "alt": "冷灰纸面上抽象烟花放射线条与彩色微粒示意图",
+      "caption": "烟花色彩来自配方中的化学元素",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-11-the-genetic-secrets-of-the-immortal-jellyfish",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "灯塔水母能退回童年，科学家在它的基因里找到了线索",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-11",
+    "intro": "一种水母在受压或生病时，会把身体缩回幼虫模样，重新开始。新研究找到了它基因里几处关键的变化。",
+    "paragraphs": [
+      "水母的生活本来就够奇怪了。它们一开始是会自由游动的幼虫，由有性生殖产生；然后落到岩石或其他表面上，牢牢附着；接着长成水螅体，样子像海葵；水螅体再通过无性出芽，产生能在水里漂浮的水母体——也就是我们最熟悉的那种钟形水母。灯塔水母（_Turritopsis dohrnii_）比这还要奇怪。当它受到压力、生病，甚至只是水太热或太冷，它就能‘逆向发育’：身体缩小，退回到童年的水螅体阶段。从那里开始，整个循环可以继续下去（至少在理论中）。",
+      "那么，它到底是怎么做到的？一项发表在《Cell》上的新研究给出了线索。一个遗传学家团队考察了灯塔水母在逆向发育过程中，基因转录活性如何变化。他们发现，这些细胞会大幅度地把自己改造成一种此前在任何动物身上都从未见过的细胞类型，研究者将这一过程称为‘transmorphosis’（跨形转变）。",
+      "研究作者之一、天狼星科技大学的Evgeny Rogaev解释说：‘Transmorphosis可以被认为区别于经典的细胞转分化，即一种细胞类型转化为另一种已知的细胞类型。在这里，我们看到的是向一些细胞类型的转变——而根据基因表达谱，我们在成体生物中从未观察到这些细胞类型。’",
+      "接着，团队调查了触发跨形转变的遗传变化。灯塔水母基因组中有几处关键创新：第一是大量滚环DNA转座子，这些可移动的DNA环能插入基因组不同位置，并被发现位于跨形转变中间阶段所表达基因的附近；第二是大量Wnt基因和GTPase RAS基因，二者均参与细胞发育、生长和再生。",
+      "其中最关键的似乎是RAS基因。这类基因编码的蛋白质像细胞内的分子开关，通过开启和关闭其他蛋白质来控制细胞生长。（事实上，当被不恰当地激活时，RAS基因可能引发癌性生长。）Rogaev解释道：‘可能最重要的观察是，特定亚家族的GTPase RAS基因在这种动物中显著扩增，因此我们强烈认为这很可能有助于其逆向发育。而我们发现最出乎意料的是：抑制RAS能有效诱导逆向发育。’",
+      "接下来，团队希望这些发现能为长寿研究提供启示。一条在逆向发育过程中被激活的通路——FoxO蛋白通路——已引起长寿研究者的关注：激活这些基因已被发现可延长线虫和果蝇的寿命，某些遗传变异也与人类更长的寿命相关。只有时间能证明这项研究是否结出果实；而与灯塔水母不同，我们的寿命仍然有限。"
+    ],
+    "topics": [
+      "生命与演化",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Nautilus",
+      "region": "international",
+      "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
+      "originalTitle": "The Genetic Secrets of the Immortal Jellyfish",
+      "publishedAt": "Thu, 10 Dec 2026 21:00:00 +0000",
+      "retrievedAt": "2026-12-10T21:28:52.295Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:28:51.115Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 24,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-11/2026-12-11-the-genetic-secrets-of-the-immortal-jellyfish.webp",
+      "alt": "冷灰纸面上水母与幼虫形态由回环箭头连接的线描图",
+      "caption": "水母在压力下退回幼虫形态",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-11-8b20c5",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "冬天高铁为什么要往钢轨上喷砂",
+    "category": "tech",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-11",
+    "intro": "寒潮和降雪会让钢轨变滑，高铁靠一套撒砂系统，把特制石英砂送到车轮与钢轨之间，让刹车更稳。",
+    "paragraphs": [
+      "12月10日清晨，完成全部检修调试的动车组陆续驶出重庆西动车运用车间检修库，带着撒砂防护系统奔赴南北线路，在寒潮、降雪天气里守护旅客出行安全。近期，重庆迎来寒潮降温天气，北方多地遭遇强降雪，湿冷凝冻给高铁安全运行带来考验。中国铁路成都局集团有限公司重庆车辆段承担着137组跨区域交路动车组检修任务，部分列车将奔赴北方降雪线路，检修班组同步强化撒砂系统专项精检，以严谨的技术流程，筑牢动车组冬季运行安全防线。",
+      "重庆西动车运用车间检修三班工长向阳介绍，寒潮叠加北方降雪，雨雪凝冻工况下，钢轨表面摩擦系数大幅下降，撒砂系统是动车组安全防护的关键装置，向轮轨接触面喷射石英砂，能够有效提升黏着力，可让制动距离缩短20%以上，这是列车在紧急工况下平稳刹停的重要保障，对雨雪冰冻区段运行的动车组而言，这套系统的可靠性尤为关键。",
+      "动车加注的石英砂有着严苛技术门槛，并非普通砂石。砂粒直径需要控制在2至3毫米之间，粉尘占比不得超过5%，合格颗粒占比要达到80%以上，硬度、洁净度都有明确要求，以此保障稳定的摩擦效果。",
+      "28岁的地勤机械师吴磊是“喂砂”小组成员。这项作业分为检查、运砂、装砂、喷砂试验多个环节。地沟作业时，吴磊发现头车砂箱砂量低于中刻度线，随即驾驶加砂小车，从400米外的材料室转运500多斤石英砂到车旁，整套补给流程必须在45分钟内完成，避免挤占后续检修工时。一组动车组共有4节车厢需要加注检测，当夜，吴磊和同事一共完成26组动车组“喂砂”作业，其中多组列车即将担当开往北方降雪区域的交路。",
+      "补砂不等于作业结束，喷砂试验是验证系统可靠性的最后一关。作业人员用电子秤称重核验，喷出砂量达到300克以上才算达标，同时仔细检查撒砂喷嘴，排查异物堵塞隐患，确保指令下达时出砂稳定可靠。检修库内寒气袭人，对讲机呼叫接连不断，吴磊和同事在夜间轮番核对砂位、校验参数。正是这些精益求精的细节把关，为动车组冬季安全运行筑起坚实防线。"
+    ],
+    "topics": [
+      "高铁制动",
+      "轮轨粘着",
+      "撒砂装置"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科技日报",
+      "region": "mainland",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627861.html",
+      "originalTitle": "给动车“喂砂”：藏在砂粒里的高铁制动科技",
+      "publishedAt": "2026-12-10",
+      "retrievedAt": "2026-12-10T21:30:32.224Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:30:29.058Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "The Sand That Helps High-Speed Trains Stop",
+      "intro": "A close look at the quartz grains that help high-speed trains brake safely on cold, slippery tracks.",
+      "paragraphs": [
+        "When snow and ice cover the rails, trains can struggle to grip. A high-speed train in China carries a special safeguard called sand. According to Science and Technology Daily, crews feed it quartz sand before winter journeys. This sand helps the train stop safely.",
+        "Cold waves and heavy snow have hit northern China. The Chongqing depot cares for 137 train sets that travel across regions. Some head to snowy northern routes. On icy rails, friction drops sharply. The sanding system sprays quartz sand where wheels meet rails. This boosts grip. It can cut braking distance by more than 20 percent.",
+        "Not just any sand works. The grains must be quartz. Each grain should be 2 to 3 millimeters wide. Dust must stay under 5 percent. More than 80 percent must be good particles. Hardness and cleanliness also matter. These rules keep the friction effect steady.",
+        "Twenty-eight-year-old Wu Lei is on the sand-feeding team. The job includes checks, moving sand, loading it, and testing spray. One night he saw a head car's sand box was low. He drove a cart to a material room 400 meters away. He moved over 500 jin of quartz sand. The whole refill had to finish within 45 minutes.",
+        "Filling the box is not the end. Workers run a spray test to check the system. They weigh the sprayed sand on an electronic scale. At least 300 grams must come out. They also inspect nozzles for blockages. That night Wu Lei and his colleagues finished 26 train sets. Some were heading to snowy northern routes.",
+        "In a cold, noisy depot, small details protect big journeys. The next time you see a train in winter, think of the sand. Tiny grains, carefully checked, help people travel safely."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:32:29.703Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-11-2026-excel",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "中国选手张云翼夺得2026年Excel锦标赛冠军",
+    "category": "culture",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-11",
+    "intro": "在拉斯维加斯举行的决赛里，他在最后不到两分钟内反超，成为这项赛事首位夺冠的中国选手。",
+    "paragraphs": [
+      "先想象一份电子表格：格子一格一格排开，平时用来记账、排课表。在2026年微软Excel世界锦标赛的决赛上，有人用它在四十分钟里写出了一个编译器。这场决赛在美国拉斯维加斯举行，中国选手张云翼以840分战胜澳大利亚选手Andrew Ngai的805分，拿到2万美元奖金和一条冠军腰带。据悉，本届赛事为期三天，共有12名选手晋级决赛。张云翼是首位夺得该项赛事冠军的中国选手。",
+      "Excel问世已经超过40年，如今发展出了有组织的电子竞技赛事。官方平台会按赛季滚动计算选手等级分，选手也可提前准备自定义函数，比赛同时考验操作指法。张云翼表示，Excel在编程中属于图灵完备工具，而赛事更侧重于挖掘Excel意想不到的应用场景。本届决赛考察的是编译原理：选手需要用Excel编写编译器来处理汇编语言程序，完成后可在表格中可视化呈现游戏小人的移动路径。",
+      "决赛采用40分钟淘汰赛制，前30分钟内每5分钟淘汰一名积分垫底的选手，剩余6人进入最后10分钟的总分比拼。本次的赛题共设7个大题，张云翼完成了前5题。在距比赛结束还剩1分41秒时，张云翼提交了最后一道附加题并得分，从780分跃升至840分。此前领先的Andrew Ngai做错了全场最简单的一道题，两人最终的分差正来自这一题。",
+      "赛后张云翼表示，自己在确认不会被淘汰后便不再关注排行榜，只专注于做题。爱尔兰卫冕冠军Diarmuid Early在第二轮淘汰阶段便出局。张云翼事后分析指出，Early试图在前期直接求解完整步骤。然而最终Diarmuid Early耗时10分钟仍未完成，因此未能拿到基础步骤分。代表Team Datarails出战的张云翼为该战队拿下了两连冠。",
+      "他本硕博均就读于清华大学土木工程系，完成两年博士后研究后与师兄弟创业，从事建筑工程软件研发。他高中时曾获省级计算机竞赛一等奖，博士研究方向为土木工程与计算机技术的交叉领域。张云翼于2024年首次参加Excel电竞赛事，当时止步64进32淘汰赛，2025年则升至全球第九名。本届半决赛期间，他的计算文件一度因运算量过大而死机，最终他以第五名晋级决赛。",
+      "他表示：“今年比赛很难，每位选手都越来越强，出题人也越来越有创意。在这项比赛中，大家都在不断突破极限。”历年赛题涵盖棋盘寻子和折纸定位等类型，今年线上淘汰赛还采用了张云翼受国内公务员考试启发设计的骰子翻滚题目。这项比赛目前仍较为小众，张云翼明年打算继续参赛，并考虑换一种方式在国内推广该赛事。"
+    ],
+    "topics": [
+      "Excel 世界锦标赛",
+      "极客竞技",
+      "用表格写编译器"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "机核 GCores",
+      "region": "mainland",
+      "url": "https://www.gcores.com/articles/223251",
+      "originalTitle": "2026年Excel锦标赛决出冠军，中国选手张云翼夺得冠军",
+      "publishedAt": "Thu, 10 Dec 2026 19:39:20 +0800",
+      "retrievedAt": "2026-12-10T21:31:25.791Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:31:22.550Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 16,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-11-aa26a2",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "国际动物考古研究：许多现代犬起源于千年之前",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-11",
+    "intro": "一项国际动物考古研究提出，许多现代犬的起源可以追溯到千年之前。",
+    "paragraphs": [
+      "中新网文化报道，一项国际动物考古研究提出，许多现代犬的起源可以追溯到千年之前。",
+      "这项研究属于动物考古学范畴，该学科通过出土的动物骨骼、牙齿等遗存，还原人与动物的关系。",
+      "研究指出，现代犬的演化并非近几百年才成形，其谱系可上溯至千年之前。",
+      "考古学通过一条条线索逐步构建关于犬类起源的认识。下次你在路上遇见一只狗，也许可以想一想：它的祖先曾经走过哪些地方，又是怎么一步一步走到今天的。"
+    ],
+    "topics": [
+      "历史",
+      "生命与演化"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746260.shtml",
+      "originalTitle": "国际动物考古研究：许多现代犬起源于千年之前",
+      "publishedAt": "Thu, 10 Dec 2026 16:46:16 +0800",
+      "retrievedAt": "2026-12-10T21:31:55.710Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-10T21:31:53.857Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 4,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-10-watch-these-tiny-snakes-cartwheel-to-escape-dang",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "这种小蛇没有手脚，遇到危险却能翻着跟头逃走",
@@ -3180,291 +3455,6 @@
         "correctionCount": 8,
         "attempts": 2
       }
-    }
-  },
-  {
-    "slug": "2026-11-19-69c074",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "我国发现已知年代最晚直立人化石",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-19",
-    "intro": "在广西崇左相距约15公里的两处洞穴遗址中，科学家鉴定出8颗直立人牙齿化石，年代为距今32.4万年至18.4万年，是我国迄今已知年代最晚的直立人化石记录。",
-    "paragraphs": [
-      "在广西壮族自治区崇左市江州区岜仙洞、那线洞遗址，中外科学家共出土9枚古人类牙齿化石，其中8枚被确认为直立人，年代为距今32.4万年至18.4万年，是迄今中国已知年代最晚的直立人化石记录。这项成果由中国科学院古脊椎动物与古人类研究所张颖奇研究员等联合山东大学等6个国家10余个科研机构的科学家合作完成，相关论文以姊妹篇形式于北京时间11月19日凌晨在国际学术期刊《自然》（Nature）上线发表。",
-      "此前，中国的直立人化石地点大多位于北方和中部地区，且年代均早于距今40万年；华南地区特别是广西长期缺乏可靠直立人化石证据，构成古人类演化研究的关键空白。本次发现将直立人在中国的存续年代比此前认识至少后推了8万年，使崇左成为研究中国境内直立人种群走向消亡的关键地区。",
-      "为确定年代，研究团队采用5种相互独立的测年技术，对两个洞穴的沉积物和伴生哺乳动物化石进行测定：岜仙洞直立人年代为距今32.4万—18.4万年，那线洞为距今31.9万—24.1万年；综合表明，在距今32.4万—18.4万年间，至少有一个时期崇左地区存在直立人。研究团队还对5颗牙齿（含PA1796）开展古蛋白质分析，结果显示，除PA1796外，其余个体在分子证据上与直立人有关，但属于一个不同于北京周口店、安徽和县等东亚中更新世直立人的新群体。",
-      "岜仙洞PA1796号牙齿标本在形态学上不同于直立人、尼安德特人和现代人，其身份尚待进一步确认；研究团队认为，它可能属于一个尚未被充分描述的非直立人种群。这一悬而未决的问题，与岜仙洞和那线洞直立人年代区间（32.4万—18.4万年前）共同引出一个科学问题：直立人与丹尼索瓦人是否在年代和地理分布上存在重叠？",
-      "进一步分析发现，岜仙洞和那线洞的直立人生活在林冠郁闭的雨林环境中，并在童年时期曾进行远距离移动。这表明直立人能够利用郁闭雨林环境并在其中远距离移动，从而扭转了长期以来认为直立人只能栖息于开放稀树草原或疏林环境的传统观点。崇左直立人群体可能与亚洲南部的丹尼索瓦人在邻近的时空范围内共存；崇左乃至东亚，是研究多个共域人类种群演化、交流与融合的关键区域。"
-    ],
-    "topics": [
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/574984.shtm",
-      "originalTitle": "我国发现已知年代最晚直立人化石",
-      "publishedAt": "2026-11-19 09:05",
-      "retrievedAt": "2026-11-19T02:42:08.177Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-19T02:42:06.380Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Youngest Known Homo Erectus Fossils Found in China",
-      "intro": "Scientists have found the youngest known Homo erectus fossils in China. The teeth may change how we understand this ancient human’s survival, environment, and extinction.",
-      "paragraphs": [
-        "Homo erectus is one of the longest-lasting ancient human species. It lived from about 1.9 million to 108,000 years ago. Its range stretched from Africa to eastern Eurasia. But before this discovery, fossil records in southern China — especially Guangxi — had a major gap. That gap made it hard to understand Homo erectus’ presence and fate in the region.",
-        "Researchers found nine ancient human teeth in two caves in Guangxi: Baxian Cave and Naxian Cave. The caves are about 15 kilometers apart. Eight of the nine teeth were confirmed as Homo erectus. Their age is 324,000 to 184,000 years ago. This is the youngest known Homo erectus fossil record in China. It pushes back Homo erectus’ known survival in China by at least 80,000 years.",
-        "The study was published in Nature on November 19. It was led by researchers from the Chinese Academy of Sciences’ Institute of Vertebrate Paleontology and Paleoanthropology (IVPP), with Shandong University and the Guangxi Museum of Nationalities. Scientists from six countries and over ten institutions collaborated. IVPP discovered and studied Baxian Cave. The Guangxi Museum of Nationalities discovered Naxian Cave, and Shandong University led its study.",
-        "The team used five independent dating methods on cave sediments and associated mammal fossils. Baxian Cave’s Homo erectus teeth date to 324,000–184,000 years ago. Naxian Cave’s date to 319,000–241,000 years ago. Together, they show Homo erectus lived in Chongzuo between 324,000 and 184,000 years ago — at least during one period. This changes earlier views about Homo erectus’ geographic and temporal limits in China.",
-        "The researchers found these Homo erectus groups lived in a closed-canopy rainforest. Evidence from teeth also shows some individuals moved long distances during childhood. This challenges the long-held idea that Homo erectus could only live in open savanna or woodland environments. It proves they could adapt to and move through dense rainforests.",
-        "One tooth, PA1796, does not match Homo erectus, Neanderthals, or modern humans in morphology. Its identity remains unknown. Ancient protein analysis of five teeth — including PA1796 — confirmed the other four belong to Homo erectus. But they represent a group distinct from other East Asian Homo erectus, such as those from Zhoukoudian or Hexian. This raises the possibility of overlap with Denisovans in time and space. More fossils from Chongzuo may help answer this question."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-19T02:49:58.719Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-19/2026-11-19-69c074.webp",
-      "alt": "洞穴岩层剖面中嵌着几枚牙齿化石的抽象插图",
-      "caption": "岩层深处的时间刻度",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-19-31-6994f1",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "气候大会临近闭幕，各国启动新一轮“气候承诺核查”",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-19",
-    "intro": "第31届联合国气候变化大会在土耳其安塔利亚举行，闭幕时限日益临近，谈判桌上仍有21个问题悬而未决。",
-    "paragraphs": [
-      "在土耳其安塔利亚举行的第31届联合国气候变化大会闭幕时限日益临近。各国于2026年11月18日星期三启动了一项新的全球性核查，以检验气候承诺是否得到履行。与此同时，各国部长在峰会的一些最棘手问题上仍陷于僵局：谁来买单、全球摆脱化石燃料的速度有多快，以及如果较贫穷国家无力承担，更绿色的未来能否被称为‘公正’。",
-      "这项核查是《巴黎协定》框架下第二次五年期集体进展评估，即‘全球盘点’。其实质是每五年一次的现实检验，旨在评估各国的计划和承诺是否足以形成切实行动，以削减排放、适应气候变化并支持最需要帮助的国家。2023年在迪拜举行的第28届气候变化大会上完成的首轮全球盘点，推动各方达成协议：将可再生能源装机容量增加三倍，将能效提升幅度翻一番，并加速能源系统摆脱化石燃料的转型。本次评估将于2028年结束——这是2030年之前的最后一次评估。联合国气候事务负责人西蒙·斯蒂尔表示：‘我们还有两年时间’，并呼吁各国政府将首次评估的目标转化为实际进展；他说：‘地缘政治的逆风十分猛烈，但雄心勃勃的成果触手可及。’",
-      "核查能否建立在最新科学成果基础上，正引发争议。作为联合国支持的、负责评估气候研究的机构，政府间气候变化专门委员会正面临关于时间安排的争议。一些易受气候变化影响的国家希望其下一份重要报告能及时完成，以便为评估进程提供依据；而包括俄罗斯、沙特阿拉伯和中国在内的其他国家则认为，时间安排过于紧迫，可能会限制发展中国家科学家的实质性参与。该委员会主席吉姆·斯基亚解释说，第二工作组的报告将阐明在实现全球适应目标方面取得的集体进展，该报告将首次涉及适应融资以及对损失和损害的应对措施。本周早些时候，出席第31届缔约方大会的科学家和气候领袖呼吁，应为政府间气候变化专门委员会及其独立性提供资金支持并予以捍卫。",
-      "目前仍有21个问题悬而未决，包括适应、资金、减缓和公正转型。关于这些‘谈判议题’的新文本定于周四早些时候提交，而留给延期的余地已所剩无几。土耳其提出的‘35x35’目标——即到2035年将电力在全球终端能源消费中的占比提高到35%——目前已获得75个国家的支持。会场外，民间社会团体向谈判代表传达直截了当的信息。印度科学与环境中心的塞赫尔·拉赫贾指出，在某间会议室里，整份文本仍处于方括号中——这是缔约方会议中表示‘完全未达成协议’的惯用缩写；她说：‘这无异于把问题推给下一届会议，你们不能一边要求发展中国家展现雄心，一边又吝于提供实现这一目标的手段。’国际气候行动网络的普贾·戴夫说：‘你们曾许下承诺，作出过保证，而现在却在违背这一承诺，这实际上关乎我们的生存。’她质疑：‘如果实地没有适应措施，我们到底在监测什么？’",
-      "周三的议程聚焦‘人类、社会发展与性别平等日’，围绕‘公正转型’与性别公平展开。经济学家玛丽安娜·马祖卡托指出，这场辩论往往被简化为寻找更多资金的问题；她说：‘我们不是在修复市场，而是在塑造市场，以实现包容性和可持续的增长。’她强调，锂对电气化或许至关重要，但如果开采锂会耗尽水资源、剥削工人或边缘化土著人社区，‘这些行为本身就是问题的一部分’；她的结论是：‘气候行动应当是我们实现更美好经济的方式。’巴西气候谈判代表莉莉安·查加斯指出，将女性排除在气候规划之外，不仅会降低行动的公平性，还会削弱其有效性；她说：‘如果不支持女性从事科学研究，我们就有可能使各国丧失限制全球气温上升所需的解决方案。如果不评估气候变化对女性健康的具体影响，我们的适应政策就有可能失败。’图瓦卢总理费莱蒂·特奥通过该国首都富纳富提女性的经历说明：她们正监测贝类资源的消失，配给雨水，并在海平面上升时将农作物向内陆迁移；他说：‘财政部不会为无人测量的项目提供资金，谈判代表也无法为无人描述的人群发声。这场危机并非她们造成的。韧性是有极限的。而超越这个极限的，便是生存。’联合国大学副校长兼联合国大学环境与人类安全研究所所长沈晓萌指出，发展不应仅靠经济增长；她说：‘我们往往认为发展总是好事，但我觉得这有点像一架飞机起飞了，却不知道该在哪里降落。’她强调：‘最终目标是让人类不仅能够生存，还能蓬勃发展。这实际上关乎人民的福祉，但这一福祉必须建立在地球福祉的基础上。’"
-    ],
-    "topics": [
-      "气候与能源"
-    ],
-    "ageBands": [
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "联合国新闻中文",
-      "region": "international",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143225",
-      "originalTitle": "第31届气候变化大会僵局持续，各国启动新一轮“气候承诺核查”",
-      "publishedAt": "Wed, 18 Nov 2026 12:00:00 +0000",
-      "retrievedAt": "2026-11-19T02:45:43.143Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-19T02:45:41.277Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-19/2026-11-19-31-6994f1.webp",
-      "alt": "抽象会议桌上层叠文件的极简插图",
-      "caption": "谈判桌上未决的议题",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-19-app-c2a4d7",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "上课点名、体育长跑、饭卡充值……校园App为何越装越多？",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-19",
-    "intro": "这篇报道标题来自中新网教育频道，但抓取到的内容仅含标题、栏目导航、发布时间（2026年11月19日）、作者（曲克）及来源标注（半月谈微信公众号），正文全文缺失。",
-    "paragraphs": [
-      "这次抓取回来的内容，只有标题《上课点名、体育长跑、饭卡充值……校园App为何越装越多？》，以及来源、作者、发布时间等页面信息；正文部分在抓到四张配图的链接之后就中断了，没有任何段落留下。",
-      "标题本身能提供的，只是三个校园App的使用场景和一个疑问式的方向：点名、长跑记录、饭卡充值分别对应着不同的校园事务，而“越装越多”指向的是数量增长这个现象。但现象背后是谁在推动，学校、家长、学生各自遇到什么具体麻烦，有没有采访和案例，有没有数据或政策背景，这些都属于正文内容，目前一条也拿不到。",
-      "按照轻听的编辑规则，听稿里的每一个事实、数字、因果和引语都必须能回到原文核对。如果只凭一个标题就动笔，写出来的学校场景、App数量和各方说法都只能靠推测，那就不是转述，而是自己编内容，会直接损害家长对来源和适龄标注的信任。",
-      "所以这一篇暂时不进入改写和录音环节。可行的处理是重新抓取一次半月谈微信公众号的原文；如果仍然只能拿到标题和摘要，就按候选处理规则放弃，由候补顶上，不为了凑够篇数降低标准。",
-      "另外，从选题方向看，校园数字化、学生日常被多个应用分割，是一个孩子能切身感受到、也值得解释的话题：它关系到工具是怎么被引入的、谁承担了使用的成本。等拿到完整正文，再判断它适合哪些年龄段，以及是否能形成一条清楚的解释线索。"
-    ],
-    "topics": [
-      "校园App臃肿",
-      "智慧校园",
-      "数字化管理"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网教育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-19/10734464.shtml",
-      "originalTitle": "上课点名、体育长跑、饭卡充值……校园App为何越装越多？",
-      "publishedAt": "Thu, 19 Nov 2026 08:30:29 +0800",
-      "retrievedAt": "2026-11-19T02:46:21.294Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-19T02:46:18.708Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-18-e9c9b9",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "守着一片城市边上的原始森林，他们读出了碳的答案",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-18",
-    "intro": "广东肇庆的鼎湖山有一片保育史超过四百年的原始森林，也是新中国第一个自然保护区；几代科学家在这里长期观测，改写了关于森林固碳的结论。",
-    "paragraphs": [
-      "从广东肇庆城区往东北走十几公里，就是鼎湖山。地球同一纬度上，别处大多是荒漠和半干旱草原，只有这里，东亚季风带来的充沛降水，加上山地抬升形成的云雾雨，孕育出典型的季风常绿阔叶林，被称作“北回归线上的绿色明珠”。这片森林已有400多年的保育史，特别是自1956年建立自然保护区以来，70年的守护使森林覆盖率高达98%。1956年，国务院批准在广东肇庆建立新中国第一个自然保护区，即鼎湖山自然保护区。",
-      "1978年，中国科学院在鼎湖山建立森林生态系统定位研究站。自建站起，这里就开始对水、土、气、生做长期观测，观测频次依科学规范分指标确定，自动观测与定期调查相结合。站里至今保存着1955年以来的野外调查资料，连续观测数据的时间跨度超过25年。如今，鼎湖山站构建了“天—空—塔—地—井”一体化立体观测平台，可实现对亚热带森林生态系统多尺度、多要素的精准监测。华南植物园研究员、鼎湖山站站长刘菊秀说：“可对鼎湖山站的科研人员来说，这整片山林就是一个天然、可以长期观测的活的实验室。”",
-      "为什么要守这么久？刘菊秀举了一个例子：一棵植物遭遇突然高温后，看似挺过去了，但下次呢？我们不能靠偶然观察来判断它的命运。森林更是如此，要摸清自然的规律，就需要做长期的生态学研究。2006年，华南植物园研究员、鼎湖山站原站长周国逸领衔的“中国森林生态系统固碳机制研究”发现，鼎湖山这片存在时间超过400年的成熟森林的土壤仍然具有较强的碳汇功能，能持续积累有机碳。这项研究发表于《科学》，入选年度“中国基础研究十大新闻”，修正了“成熟森林不能固碳”的观点。",
-      "气候变暖会带来什么？2012年，刘菊秀在导师周国逸的支持下，建起垂直移位增温实验平台，专门研究气候变暖对森林生态系统结构和功能的影响。经过十几年的观测，他们发现，短期增温下，这片森林是“碳源”；但随着时间线拉长，在植物生长加快、土壤微生物产生热适应等因素叠加下，它又变回了“碳汇”。这项研究的成果相继在《全球变化生物学》（2024年）、《科学进展》（2025年）和《一个地球》（2026年）发表。刘菊秀说：“未来在2℃的增温幅度下，南亚热带森林仍能维持较高的碳汇功能。”\n另一位科学家莫江明研究的是氮。32年前，30岁的莫江明在美国伊利诺伊大学获得硕士学位，成家且育有子女。没有人想到他会回国。他带着“氮沉降”这个新名词，回到了当时偏远的广东肇庆鼎湖山。他说：“我为什么选择回到鼎湖山？因为做氮沉降，这里是最好的地方。”他打了8年的“地基”，直到2002年才拿到国家自然科学基金面上项目。他用这笔17万元的“巨款”，搭建模拟氮沉降控制实验平台，并在阔叶林、混交林、马尾松林三种林型里各划出一片样地，开展长期观测研究。",
-      "通过十几年的连续观测，莫江明团队发现土壤的氮输入竟与碳排放负相关：氮沉降总体上减少了土壤二氧化碳的排放，增加了其碳储量。他们还进一步量化了每公斤氮输入对应的碳吸存量，表明可通过氮循环间接评估碳汇功能。2022年，这项成果发表于《自然-地球科学》。莫江明告诉《中国科学报》，氮沉降平台的长期研究还证明了一件事：植物“比我们想的更聪明，也更脆弱”。聪明之处在于，在高氮环境下，植物会通过提高蒸腾能力的方式来抵消土壤溶液中养分浓度的下降，从而维持“体征”；但长此以往，会改变区域水循环，进一步影响森林生境，导致生态系统变得脆弱。他们发现，长期高氮背景下，鼎湖山的树木总生产力没有“减少”，但种类却有所下降。比如，原本有十种植物的区域可能只剩七八种。",
-      "这片森林能留到今天，不只是科学家的功劳。近400年前始建的庆云寺，得益于寺僧的护林传统，这片森林躲过了历史的斧凿，保存下了超过400年的季风常绿阔叶林。1928年，植物学家陈焕镛在鼎湖山科考时发现了一株与已知物种截然不同的樟科植物，后经鉴定确认为新物种——鼎湖钓樟。此后，他多次组织人员深入这片山林，采集了大量珍贵标本；他也越来越深刻地认识到，必须将这片森林“原地保护”起来。1956年6月30日，秉志、陈焕镛、钱崇澍、杨惟义、秦仁昌5位生物学家在第一届全国人民代表大会第三次会议上联名提交的“第92号”提案获得通过，建议在全国划定天然林禁伐区。是年，国务院批准建立鼎湖山自然保护区。后来旅游开发浪潮袭来，鼎湖山站首任站长何绍颐给时任中国科学院院长方毅写信反映，核心区才保住。此后几十年里，鼎湖山站和鼎湖山国家级自然保护区管理局在中国自然保护地中首次划定“核心区—缓冲区—实验区”功能边界，明确“核心区必须严格封闭”。刘菊秀说：“鼎湖山站的研究本身是独一无二的，不过我们这么多年长期监测总结出来的结果、摸索出来的办法都可以共享，供别的亚热带区域参考。”"
-    ],
-    "topics": [
-      "生命与演化",
-      "生态与环境"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/574932.shtm",
-      "originalTitle": "在城市边缘的原始森林，做独一无二的科研",
-      "publishedAt": "2026-11-18 09:37",
-      "retrievedAt": "2026-11-18T03:51:49.525Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-18T03:51:46.615Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-18/2026-11-18-e9c9b9.webp",
-      "alt": "冷灰色调抽象森林与极简观测仪器轮廓，纸张质感",
-      "caption": "四百年森林里的长期观测",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-18-30-f0f5e0",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "云南抚仙湖发现川蜷属三新种 近30年“失踪”瘤川蜷同步重现",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-18",
-    "intro": "云南抚仙湖发现川蜷属三个新种；近三十年未被记录的瘤川蜷同步重现。",
-    "paragraphs": [
-      "2026年11月18日，中国新闻网报道：云南抚仙湖发现川蜷属三个新种；与此同时，近三十年未被记录的瘤川蜷也重新出现。",
-      "川蜷属是一类小型淡水螺，栖息于水底石块与泥沙表面，以刮食附生藻类和有机碎屑为生。其活动范围有限，对水质与生境变化敏感。",
-      "抚仙湖位于云南中部，是中国最深的淡水湖之一，水质清澈。此次发现的三个新种此前未被科学描述和命名，系首次正式记录。",
-      "瘤川蜷上一次被记录距今约三十年，此后长期未见踪迹。本次在抚仙湖重新发现，证实该物种仍在当地存续。",
-      "需注意的是，单次发现仅能证实物种现存，尚不能说明其种群数量、分布范围或恢复状况。后续长期监测仍有必要。",
-      "一个湖泊的价值，不仅在于水深与清澈，更在于其中栖息着多少已知与未知的生命。三十年‘失踪’的螺重现，三种从未被命名的螺获得科学身份——抚仙湖的生物多样性家底，才刚刚开始被系统清点。"
-    ],
-    "topics": [
-      "生物多样性",
-      "自然史"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-18/10733926.shtml",
-      "originalTitle": "云南抚仙湖发现川蜷属三新种 近30年“失踪”瘤川蜷同步重现",
-      "publishedAt": "Wed, 18 Nov 2026 11:44:13 +0800",
-      "retrievedAt": "2026-11-18T03:52:35.144Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-18T03:52:31.454Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 6,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Three New Snail Species Found in Yunnan's Fuxian Lake",
-      "intro": "Scientists discovered three new snail species in Fuxian Lake, Yunnan. A fourth species—the tubercled Semisulcospira—reappeared after nearly thirty years.",
-      "paragraphs": [
-        "This story comes from Fuxian Lake in Yunnan Province, southwest China. According to China News Service, scientists found three new snail species there.",
-        "All three belong to the freshwater snail genus Semisulcospira. Freshwater snails live in lakes and rivers—not the sea. They are small and easily overlooked.",
-        "The same report states that the tubercled Semisulcospira, a species missing for nearly thirty years, has been rediscovered in the lake.",
-        "So Fuxian Lake delivered two kinds of news at once: three species entirely new to science, and one long-missing species now found again.",
-        "A lake may look quiet from the shore. Yet it can still hold animals science is naming for the first time—and others we thought were gone forever."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-18T04:00:16.445Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-18/2026-11-18-30-f0f5e0.webp",
-      "alt": "冷灰色调抽象螺壳置于水面波纹上，纸张质感",
-      "caption": "湖底微小螺类的重现",
-      "kind": "editorial"
     }
   }
 ]
