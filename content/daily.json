@@ -1,5 +1,230 @@
 [
   {
+    "slug": "2026-12-12-ai-aigc-9a819c",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-12",
+    "intro": "这篇报道出自《中国青年报》，但中新网页面仅完整呈现了开头一段正文，其余内容缺失。根据轻听规则，所有事实陈述必须逐句可回溯至原文，无法核对的部分不得编造或推测。",
+    "paragraphs": [
+      "先说明这篇为什么没有写成听稿。中新网转载的这篇报道出自《中国青年报》，但正文在网页中只保留了开头一段，后续段落被导航栏、广告和链接代码截断，未能获取。按轻听编辑规则，听稿中的每个事实、数字、因果关系和人物说法，都必须能一句一句回到原文核对；拿不到全文，就无法完成验证，因此本次不生成正式听稿，也不用常识或经验补充任何信息。",
+      "目前能够核实的只有开头这一段。报道提到：福建某高校本科生林晓（化名）向中青报·中青网记者介绍自己给论文‘降AI率’的办法——把一段原本读起来很顺的文字，删掉承上启下的关联词，拆开完整的句子，再换上几处口语化表达。这样处理后，人工智能生成内容（AIGC）率从75%降到了15%。",
+      "这一段本身已说明一个关键现象：同一个人写的同一篇内容，仅调整句式连接方式和表达口吻，AIGC检测结果就发生大幅变化。但报道后续是否涉及检测工具原理、学校使用方式、师生反应等，原文未呈现，因此本稿不作延伸或推断。",
+      "等拿到《中国青年报》原文全文，就可以重写为适合13至16岁学生及家长收听的听稿。届时将聚焦三个核心问题：AIGC检测究竟在测什么？它给出的是概率判断还是确定结论？当人写的文字被判定为‘有AI味儿’，而该结果又被用于评判论文原创性时，会带来哪些真实困扰？"
+    ],
+    "topics": [
+      "教育",
+      "AI 与计算"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
+      "originalTitle": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+      "publishedAt": "Fri, 11 Dec 2026 10:52:43 +0800",
+      "retrievedAt": "2026-12-11T21:26:05.560Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:26:04.210Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "When Human Writing Looks AI-Generated",
+      "intro": "A student's experiment with style shows how easily an AIGC detection score can change.",
+      "paragraphs": [
+        "Imagine writing a paper yourself and then being told it looks AI-generated. A China Youth Daily report describes this problem in student writing. It says AIGC detection is disturbing ideas about original work. AIGC means artificial intelligence generated content.",
+        "The report shares one case from Fujian. An undergraduate named Lin Xiao, a pseudonym, spoke to China Youth Daily and China Youth Net. The student explained a way to lower a paper's AIGC rate.",
+        "The paper first read smoothly. Then the student removed linking words that connected ideas. The student split complete sentences into shorter ones. The student also changed some phrases into everyday speech.",
+        "After these style changes, the AIGC rate fell from 75 percent to 15 percent.",
+        "This case raises a serious question. If a detector's score can change so much, what is it really measuring?",
+        "So the lesson is not to chase a machine's approval. A number is not the same as truth. Original work still needs a writer's own thinking, choices, and responsibility."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:36:32.521Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-12-ad8f4a",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "我国首次将全连接量子通信网络性能推过无中继容量界限",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-12",
+    "intro": "北京量子信息科学研究院联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，首次将全连接量子通信网络性能推过无中继网络容量界限。",
+    "paragraphs": [
+      "先想象一台老式电话交换机。想找谁通话，得请接线员把线一根根插到交换台上，并且一次只能接通一对；想换个人，就得重新插线。近日，北京量子信息科学研究院光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，简单来说，就是三个用户之间可以‘两两同时’生成安全密钥，不必再像传统通话那样‘轮流切换’。",
+      "我们平时用手机转账、聊天，靠的是一套套加密代码。再复杂的密码也可能被算力破解。量子通信则依托量子纠缠、不可克隆定理实现物理层面安全，安全性不受算力威胁。据北京量子院团队介绍，这项突破是给未来的量子通信提前铺好了一段‘多维立交桥’，在真实城市光纤里让三个用户‘两两同时’握手，还把链路延伸到440公里以上，大致覆盖京津冀范围。",
+      "‘全连接’是这项突破的关键。过去的量子通信，本质都是‘排队打电话’：一次只让一对用户通信，换一对就得切换。新网络下，通路预先铺好，任意几对用户可以同时通话、互不干扰。三个用户意味着三对密钥同时生成；若扩展到N个用户，同时生成密钥的对数就是N(N−1)/2。",
+      "该成果密钥生成速率较此前同类光纤全连接量子网络提升超过三个数量级（1000倍）——相当于从‘千’的量级跃升到‘兆’的量级；并进一步将用户对通信链路拓展至440公里以上，首次实现全连接量子通信网络性能超越无中继网络容量界限。有限码长效应和渐近情况的安全密钥率分别达到理论极限的1.29倍和2.49倍。",
+      "12月10日，相关成果以‘超越无中继网络容量界限的长距离相干量子通信网络’为题，在线发表于国际顶级学术期刊《自然·光子学》。北京量子院团队表示，这一成果意味着北京在长距离、高性能量子通信网络领域取得重要原创性突破，为未来量子互联网的发展奠定了技术基础。在未来，量子通信就有可能像电力、自来水一样，成为城市基础设施的一部分，走进金融、政务、能源等更多对安全有刚需的场景。"
+    ],
+    "topics": [
+      "量子物理",
+      "工程与制造"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576210.shtm",
+      "originalTitle": "我国实现全连接量子网络突破无中继网络容量",
+      "publishedAt": "2026-12-11 18:14",
+      "retrievedAt": "2026-12-11T21:26:57.084Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:26:53.175Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-12/2026-12-12-ad8f4a.webp",
+      "alt": "灰蓝色线条交织成光纤网络节点，光点在节点间并行延展。",
+      "caption": "光在节点之间并行传递。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-12-the-ai-avalanche-continues-to-sweep-over-math",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "12月的头几天，AI 接连攻下几道数学大问题",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-12",
+    "intro": "从12月2日到12月7日，分析、拓扑、代数几何和数论里几道悬了很久的问题接连被 AI 解决，数学界正经历一场前所未有的发现浪潮。",
+    "paragraphs": [
+      "在数学的世界里，现在有一种感觉：任何事都可能在任何时候发生。AI 带来发现的速度太快，大公司已经不为单个结果办发布会了。OpenAI 和 Anthropic 常常只是悄悄往公开的代码仓库里更新新证明。重要结果一个接一个，快到为其中任何一个大惊小怪，都显得有点傻。12月的头几天，正好是这种状态的缩影。",
+      "12月2日，Anthropic 找到一个反例，解决了所谓的‘不变子空间问题’。12月4日，OpenAI 找到一个四维结构：它在一种意义下等同于球面，在另一种意义下却不等同，从而否证了四维的光滑庞加莱猜想。12月6日，普林斯顿大学的两位数学家宣布，一位匿名者给他们寄来了450万行 Lean 代码，证明了代数几何中若干情形下的‘分辨率奇点’问题，这是这门学科最基本的问题之一。",
+      "12月7日傍晚六点刚过，Anthropic 的数学家莱文特·阿尔珀格宣布了数论里的一长串重要结果，其中包括著名的‘abc 猜想’。他上个月刚得到了黎曼假设的证明。不过截至这篇文章发稿，他没有公开这些证明本身，只公布了他说自己、一位匿名同事和 AI 模型 Claude 已经证出的结论。考虑到他过去的记录，不少数学家愿意相信他。他说，其中很多结果依赖于一个新定义。",
+      "‘不变子空间问题’可以这样理解：数学中常研究空间的变换，例如旋转、剪切或反射。在有限维空间中，这类变换可用矩阵表示。矩阵作用在一个向量上，有时新向量仍落在原向量张成的直线上——这条直线就被该矩阵‘保持’。陶哲轩指出，长期以来人们知道，再大的矩阵也总有一个更简单的部件：总存在某个直线或平面在变换下不变。这一事实对数据分析极为重要，谷歌最早的 PageRank 算法就依赖与此相关的现象。",
+      "但有限维成立的事，到了无限维不一定成立。数学家一直想知道，当空间有无穷多个维度时，这类变换是否仍然留下一个非平凡的不变子空间。Anthropic 现在找到了一个反例：存在这样的空间和算子，除了零点外，没有任何子空间能被保持。陶哲轩评价说，这个由 Anthropic 生成的反例出人意料地初等，他还在读证明，看上去它不需要任何高深的工具，只需要大量坚持和反复试验各种构造方式。",
+      "‘光滑庞加莱猜想’关注四维球面的性质。数学家把表面是二维的球叫作‘2-球面’，一维的‘球面’就是圆；更高维的则称3-球面、4-球面等。在拓扑学中，只要能连续拉伸压缩而不撕裂，正方体和橄榄球都算‘球面’，而甜甜圈不算，因为中间的洞无法消除。1961年斯蒂芬·斯梅尔证明了五维及以上的情形；1981年迈克尔·弗里德曼证明了四维的原始版本；而 OpenAI 的结果针对的是‘光滑’版本——即要求变形过程必须可微。他们的结果表明：存在一个四维形状，它在拓扑意义上等同于4-球面，却无法被光滑地变形成它。",
+      "华盛顿大学的马克斯·利布利希在奇点消解的结果公布后表示：‘人类正在见证某种真正非凡的东西诞生，对我而言，它像一个外来的神谕。’他还说：‘模型正在不断为我们建造可以探索的地形，延伸人类几千年来绘制的地图，帮我们抵达一年前还无法想象的领域。’"
+    ],
+    "topics": [
+      "AI 与计算",
+      "数学"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Quanta Magazine",
+      "region": "international",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "originalTitle": "The AI Avalanche Continues to Sweep Over Math",
+      "publishedAt": "Fri, 11 Dec 2026 16:15:03 +0000",
+      "retrievedAt": "2026-12-11T21:28:24.687Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:28:22.771Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 7,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "The AI Avalanche Sweeps Over Mathematics",
+      "intro": "In a single week of December, AI systems helped settle major open problems in analysis, topology, algebraic geometry, and number theory.",
+      "paragraphs": [
+        "Something unusual is happening in mathematics right now. Big results are arriving so fast that hardly anyone throws a party for each one. OpenAI and Anthropic often skip announcements completely. They quietly add new proofs to online code repositories instead. So many major results come out in such quick succession that celebrating any single one can feel foolish. The start of December has reflected this tumultuous state of affairs.",
+        "On Wednesday, December 2, Anthropic found a counterexample that settled the so-called invariant subspace problem. On December 4, OpenAI found a four-dimensional structure that’s equivalent to a sphere in one way, but not in another. That disproved the smooth Poincaré conjecture in four dimensions. Then, on December 6, two mathematicians at Princeton University announced that an anonymous person had sent them 4.5 million lines of Lean code. That code proved the 'resolution of singularities' in several mathematical contexts. It settled one of the most fundamental questions in algebraic geometry.",
+        "And a little past 6 p.m. EST on Monday, December 7, Levent Alpöge announced a long series of other major results in number theory. He is the mathematician at Anthropic who obtained a proof of the Riemann hypothesis last month. His announcement included a proof of the famous and controversial 'abc conjecture'. As this article went to press, Alpöge had not shared the actual proofs. He shared only the statements he says he, an anonymous colleague, and the AI model Claude have proved. But given his track record, many mathematicians are taking him at his word. He said that many of these results depend on a new definition he uncovered. 'It feels,' he wrote, 'like finally being able to meet the integers for the first time.' Max Lieblich, a mathematician at the University of Washington, told Quanta that humanity is witnessing the birth of something truly remarkable. He said it feels to him like an alien oracle. He added that 'the models are now continuously building the landscape for us to explore.' They extend 'the maps we’ve built over the last several millennia to help us reach domains that were unimaginable even a year ago.'",
+        "The invariant subspace problem was central in the analysis of infinite-dimensional spaces in the mid-20th century. Terence Tao of the University of California, Los Angeles, said this. The problem asks about how mathematical spaces can be transformed. For example, how they can be rotated, sheared, or reflected. In finite dimensions, these transformations can be represented by square arrays of numbers called matrices. In the example above, the original vector defines a one-dimensional subspace in the plane. That is the line the vector points along. The matrix stretches the vector. But the new vector still lives in the same subspace. In other words, the subspace is 'preserved' by the matrix. That isn’t generally the case. Most subspaces are not preserved. However, it’s long been known that even high-dimensional spaces always have some subspace that a given matrix leaves invariant. As Tao put it, 'Every large matrix had a simpler component buried inside of it.' This fact is enormously useful in data analysis. A related phenomenon is what made Google’s original PageRank algorithm work. But what’s true in a finite number of dimensions doesn’t always hold when there are infinitely many. Anthropic has now found an infinite-dimensional counterexample. It is a space and an operator for which no such subspace exists. Except the trivial point zero, which every transformation leaves unchanged. As Tao explained, 'In the end, the Anthropic-generated counterexample is surprisingly elementary.' He is still digging through the proof to fully understand it. But it seems to be a construction that does not require any advanced machinery. It requires only persistence and experimentation with different ways to construct a potential counterexample.",
+        "This problem asks about the nature of spheres. Most people think of a sphere as the set of all points in three dimensions that are equidistant from some central point. Mathematicians call it the 2-sphere. Although it 'lives' in three dimensions, the surface itself has two dimensions. You can define a similar object in fewer dimensions. The 1-sphere is just a circle. You can also define it in higher dimensions. There you get 3-spheres, 4-spheres, and so on. Topologists use a tool called homotopy. It counts the number of holes a given shape contains. A billiard ball with a solid interior is 'homotopy equivalent' to a point. You can squeeze the ball down to a point. By contrast, the 2-sphere consists of the surface of the ball but not its interior. It is not homotopy equivalent to a point. However much you squeeze it, you always have to leave room for a hole in the center. A point has no room for such a hole. When Henri Poincaré first formulated the conjecture named after him in 1904, he posited that any four-dimensional shape that is homotopy equivalent to a 3-sphere must also be homeomorphic equivalent. Poincaré’s original conjecture turned out to be easier to prove in higher dimensions. In 1961, Stephen Smale proved it was true for 5-spheres and above. Michael Freedman proved it for 4-spheres in 1981. He is a mathematician now at the math-AI startup Logical Intelligence.",
+        "Mathematicians are still reading these proofs and checking them. Some of the results are only statements so far. They do not yet have published proofs. That is part of why the mood in the field feels so strange. The tools are moving faster than the usual rituals of mathematics. For anyone watching, the question is less about whether AI can help with hard problems. It is about how quickly the map of mathematics will keep growing."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:38:08.809Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 2
+      }
+    }
+  },
+  {
+    "slug": "2026-12-12-ai-371216",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "瑞典一学生断网八小时写完论文：AI冲击下，全球校园掀起重回纸笔的复古浪潮",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-12",
+    "intro": "在瑞典，一位学生带着一叠打印文献和两根香蕉走进机房，在没有网络的电脑前坐了八小时，从零写完一篇论文。",
+    "paragraphs": [
+      "早上六点多钟，天还没有亮，身在瑞典的小罗已经起床，准备赶赴一场「考试」。她随身携带厚厚一叠打印出来的文献，以及两根香蕉，进入电脑机房，开始在一个 Word 文档里「奋笔疾书」。",
+      "这场考试从早上八点一直持续到下午四点，期间她不能随意外出，饿了就吃香蕉。电脑没有连通网络，这八小时中，除了自己带来的纸质文献，她不能参考任何别的东西。考试内容是，从零开始写完一篇完整的论文。",
+      "曾忙不迭将数码产品搬进课堂的教育者们，如今正努力摆脱它们的影响，重新拿起纸笔、恢复闭卷考和口试——这能解开 AI 世代的教育难题么？"
+    ],
+    "topics": [
+      "教育",
+      "数字生活"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "端传媒",
+      "region": "international",
+      "url": "https://theinitium.com/20261210-international-schools-combat-ai-with-paper-and-pen/",
+      "originalTitle": "斷網八小時「手搓論文」：AI 衝擊下，全球校園掀起重回紙筆的復古浪潮",
+      "publishedAt": "Wed, 09 Dec 2026 23:00:00 GMT",
+      "retrievedAt": "2026-12-11T21:30:23.368Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-11T21:30:14.077Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 3,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-12/2026-12-12-ai-371216.webp",
+      "alt": "桌面上叠放的打印文献、一支笔和合上的笔记本电脑。",
+      "caption": "纸笔与断网的安静角落。",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-11-let-s-learn-about-fireworks-chemistry",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "烟花为什么有颜色、会响？答案在化学配方里",
@@ -3206,250 +3431,6 @@
       "factReview": {
         "status": "verified",
         "reviewedAt": "2026-11-21T02:23:45.844Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-20-41e4ac",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "给核燃料发掘“新矿藏”，让核废料重新发电",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-20",
-    "intro": "中国科学院提出的ADANES方案，可将铀资源利用率提升150倍，放射性废物压减至千分之一。",
-    "paragraphs": [
-      "从广东惠州市区向东南驱车两小时，便来到惠东县黄埠镇。山海环绕下，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）正在加速建设中。它要验证的是中国科学院原创性提出的加速器驱动先进核能系统（ADANES）。CiADS总设计师、近代物理所副所长何源介绍，该装置如同给反应堆装上‘外挂’，能够把乏燃料、贫铀变废为宝，有望实现核燃料‘吃粗粮、吃干榨净’。乏燃料，就是核电站卸出的已使用核燃料。",
-      "现有商业压水堆里真正能直接燃烧发电的原子核仅有铀-235，占天然铀总量的0.7%。因此，现有核电站对铀资源的整体利用率还不到1%。而全球经济可开采的铀资源总量不足800万吨，我国铀资源对外依存度高达80%以上。同时，核电站卸出的乏燃料带有大量长寿命高放射性核素，放射性衰减周期长达数万年。ADANES技术路线可将铀资源利用率提升150倍，放射性废物压减至千分之一。",
-      "这套装置由高功率质子超导直线加速器、高功率散裂靶、铅铋冷却次临界反应堆三大板块构成。加速器将质子加速至约光速的80%，轰击散裂靶产生海量外源中子送入次临界反应堆，同步实现发电、燃料增殖、核废料嬗变。ADANES采用次临界运行模式，加速器就是整套系统总开关，束流一旦停止输出，链式裂变反应即刻终止；即便全装置断电，依靠非能动空气冷却系统也可以带走衰变余热，保障堆本体安全。",
-      "超导加速腔体要维持零下271摄氏度的极低温超导状态，运行在极高的电场下，一粒微小尘埃就可能造成部件性能失效，关键装配必须在极高级别超净间内完成。高功率束流传输要求束流损失控制到极低水平，每秒六亿亿级别的粒子流，只允许极少数粒子掉队，这曾被国际同行视作难以战胜的拦路虎。团队改变传统后端补救思路，选择在加速器前段识别、剔除状态不佳的粒子，只保留合格粒子向后传输，从源头上化解束流损失风险。保障超导加速器低温工况的核心设备——18千瓦大型液氦制冷机曾一度受到海外限制；中国科学院理化技术研究所和近代物理所合作开展国产化攻关，使我国成为全球第三个具备该装备和系统制造能力的国家。CiADS近百分百国产化。",
-      "CiADS于2021年启动建设，2026年和2027年分别完成加速器和高功率散裂靶的预验收；2028年完成全系统设备安装；2029年开展设备集成调试；2030年冲击满功率运行；2031年开展乏燃料再生燃料棒堆内耦合实验，力争在国际上第一次打通完整核燃料闭式循环链路。项目总指挥、中国科学院院士詹文龙表示：项目已经走入‘无人区’，没有成熟的国外标准可以套用，从工程工艺到安全监管体系都需要一边研究、一边探索完善；尽管技术已经在物理原理上得到验证，系统的安全性、经济性、规模化推广等方面还需进一步研究和论证。他坦言：‘我们有望在本世纪中叶看到ADANES规模化推广的曙光。’"
-    ],
-    "topics": [
-      "物质与数学",
-      "工程与制造"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/575026.shtm",
-      "originalTitle": "给核燃料发掘“新矿藏”，让核废料重新发电",
-      "publishedAt": "2026-11-20 08:35",
-      "retrievedAt": "2026-11-20T02:26:17.490Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:26:12.216Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-20/2026-11-20-41e4ac.webp",
-      "alt": "冷灰色纸上由细线与几何块构成的闭合循环图形",
-      "caption": "让能量再走一圈。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-20-ai-isn-t-replacing-your-job-it-s-turning-it-into",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "AI没有抢走你的工作，而是把它变成了低薪零工",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-20",
-    "intro": "当医生、律师和博士被平台按小时雇来训练AI时，他们和委内瑞拉一位前计算机教师罗格里奥，其实面对的是同一种规则：工资随时下调，任务突然消失，自己却毫无发言权。",
-    "paragraphs": [
-      "你可能听过‘AI正在取代人类工作’的说法。但一篇来自全球深度媒体Rest of World的报道指出：AI真正改变的，不是工作有没有，而是工作的样子——它正把许多专业工作，变成一种没有合同、没有保障、按件计酬的零工。比如美国的心脏病医生，被平台Outlier邀请每小时180美元设计复杂心脏病例、审核人工智能生成的报告、并对模型输出进行排序；而同样任务，在菲律宾用他加禄语完成，时薪是7.50美元；在坦桑尼亚用斯瓦希里语完成，时薪是12.50美元。",
-      "这种差异不是偶然。平台先在某个国家开出高薪吸引人加入，等队伍建起来，就逐步压价，再把新任务转移到人工成本更低的地方。委内瑞拉一位前计算机教师罗格里奥，就是这么被卷入的。2020年，他和13岁的儿子用 Hugo Chávez 政府十年前发放给学童的笔记本电脑，在平台Hive和Scale AI的Remotasks上标注汽车和道路图片，儿子干几小时赚18美分，他第一天赚了略超2美元。后来有个叫‘Beast Mode’的任务，全家一起干一天曾挣到20美元——那是他们最高的一次收入。可到2021年初，这个任务就消失了，他们的收入也跌到了Hive每周5美元的最低发放线以下。",
-      "平台的条款写得很清楚：如果怀疑某位工作者的任务有问题，公司可以暂停或中止付款，并在‘公司单方面认定’存在违规时，扣发‘部分或全部应得报酬’；也可以‘无需事先通知’立即停用账户。这些条款，从委内瑞拉到肯尼亚、尼日利亚、巴基斯坦，几乎一模一样。2024年，Scale AI旗下Remotasks在肯尼亚、尼日利亚和巴基斯坦突然关停业务，理由是‘加强安全协议’，但后来承认因‘运营错误’，肯尼亚工人并未收到提前三周的通知，多数工人表示账号被直接冻结。",
-      "这种模式有个名字，叫‘提取主义’——就像过去开采石油或矿产，把资源从一个地方抽走，价值却留在别处。不同的是，油井不会搬家，而AI平台可以随时把下一批任务派给另一个国家的工人。一位靠委内瑞拉国家石油公司养老金生活的妇女告诉我，2021年她的养老金每月只剩约1美元，连半打鸡蛋都买不起；她靠在Hive标注数据补贴家用，但这份收入比养老金更不稳定。",
-      "更值得注意的是，这类工作正在覆盖越来越多的专业人群：被裁员的律师、科学家、编剧、设计师，都在平台上接单。有人为Meta标注视频，起初每小时21美元，项目因‘范围调整’终止后，同类型任务几天后以新名字上线，时薪降到了16美元——和五年前罗格里奥家经历的，完全一样。平台说‘你可以随时离开’，但留下的人，常常是因为真的走不了：有人因健康原因无法出门，有人全家只靠这一份收入。",
-      "目前，美国已有针对Scale AI平台的集体诉讼，已获旧金山法院初步批准和解；肯尼亚法院曾在2023年3月暂时阻止Meta解雇260名内容审核员，并禁止Meta及其承包商Majorel将工人列入黑名单。但案件仍在进行中。无论你是拿三位数时薪的心脏病医生，还是每天标注几百张图的委内瑞拉中学教师，你们共有的处境是：工资可以突然变，任务可以突然没，而决定权，从来不在你手里。"
-    ],
-    "topics": [
-      "AI 与计算",
-      "数字生活"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Rest of World",
-      "region": "international",
-      "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "originalTitle": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
-      "publishedAt": "Thu, 19 Nov 2026 11:00:00 +0000",
-      "retrievedAt": "2026-11-20T02:29:50.528Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:29:41.908Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Gig Work Behind AI",
-      "intro": "A Rest of World essay argues that AI is reshaping some expert work into platform-controlled gigs rather than simply replacing jobs.",
-      "paragraphs": [
-        "The essay's author is Julián Posada. He is an assistant professor at Yale University. He wrote 'Platform Extractivism: Data Work and the People Powering Artificial Intelligence.' Platforms like Outlier recruit physicians, lawyers, and Ph.D.s. Outlier is run by Scale AI. Workers generate and annotate data. They rank model answers. They verify outputs. Higher credentials can raise advertised rates. But platforms control payment and working conditions.",
-        "Outlier advertised up to $180 an hour for U.S. cardiologists. They designed cardiac scenarios. It advertised up to $7.50 an hour for Tagalog work in the Philippines. It advertised up to $12.50 an hour for Swahili work in Tanzania.",
-        "Posada spent six years interviewing data workers. Most were in Venezuela. One worker was Rogelio. He taught computer science. Economic collapse and the pandemic left his family without work.",
-        "His 13-year-old son found image-labeling tasks. He used a laptop issued by the Hugo Chávez government. The boy earned 18 cents for a few hours of work. Rogelio joined him. He made just over $2 on his first day.",
-        "A task called Beast Mode paid more than any other work the family had done. Workers labeled objects in people’s homes. In December 2020, the whole family worked. Schools were closed. They earned $20 in a single day. That was the most they would ever make.",
-        "By early 2021, Beast Mode had disappeared. Their earnings fell below Hive’s $5 weekly payout threshold.",
-        "Posada calls this pattern extractivism. It is a system that takes resources and value from people and places. Value goes to others elsewhere. Terms are set by the buyer—not the worker.",
-        "Platforms often begin by paying well. They build a workforce. Then they cut rates. Then they move on.",
-        "Remotasks ended its hourly program in Venezuela in 2021. It made a splash in Kenya the same year. In March 2024, it discontinued operations in Kenya, Nigeria, and Pakistan.",
-        "Scale AI attributed the closures to 'enhanced security protocols.' It said notices had gone out three weeks ahead. It later acknowledged Kenyan workers never received them. It cited 'operational errors.' Most workers who spoke to Rest of World said the platform froze them out.",
-        "Outlier’s terms let it delay or suspend payment. This can happen during an investigation. It can withhold 'some or all amounts accrued.' It does so if it finds a violation 'in the company’s sole determination.' It may deactivate an account 'immediately without prior notice for any reason.'",
-        "The same language appeared word for word in the Remotasks terms. Rogelio’s family worked under those terms in 2021.",
-        "Josh Dzieza reported on laid-off lawyers, scientists, and screenwriters. They now fill these platforms. He interviewed more than 30 workers. Nearly all described increasing demands. Target times shrank. Pay fell as projects went on.",
-        "One designer tagged videos for Meta at $21 an hour. The project ended for 'scope changes.' Days later, the same job reappeared. It was under a new name. The pay was $16 an hour.",
-        "Workers can leave. Many do. But those who stay are often those who cannot leave. One woman was confined to her home. She had a health condition. She could not risk losing the job. She said, 'This is my only source of income.'",
-        "In a 2024 meeting, AI companies said they did not employ the data workers. Outsourcing firms said their operations were determined by the prices AI companies expected. Everyone agreed pay should be better. When representation came up, the room went quiet. No workers were present.",
-        "In March 2023, a judge in Kenya temporarily halted the dismissal of 260 Facebook content moderators. It prevented Meta from moving their work to another contractor. It barred Meta and contractor Majorel from blacklisting workers.",
-        "As workers fought in Kenya, Meta moved the work to West Africa.",
-        "Claims by workers on Scale AI’s platforms led to a proposed settlement. It has received preliminary approval in San Francisco. The company denies wrongdoing.",
-        "A separate class action suit alleges Mercor misclassified more than 30,000 lawyers, doctors, and engineers. Mercor set their pay. Mercor reviewed their work. Mercor’s clients included OpenAI, Anthropic, and Meta. Those companies are not named as defendants. The case is ongoing.",
-        "A U.S. cardiologist offered a three-digit hourly rate is not in the same position as Rogelio and his family. What connects them is that 'the rate can change suddenly, the task can disappear without warning, and they have no say over any of it.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:36:44.708Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 21,
-        "correctionCount": 0,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-20-how-m-c-escher-s-art-creates-bizarre-mathematica",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "数学从没及格的画家埃舍尔，用鱼、鸟和蜥蜴画出数学世界",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-20",
-    "intro": "荷兰画家埃舍尔上学时数学从未及格，后来却用鱼、鸟和蜥蜴铺满画面，走进了数学的领域。",
-    "paragraphs": [
-      "如果告诉你，有位画家上学时数学从未及格，后来却成了数学家最喜欢的艺术家，你会不会觉得有点奇怪？他叫毛里茨·科内利斯·埃舍尔，1898年出生在荷兰的吕伐登，一座有运河穿城而过的小城。他曾经说，自己‘从未得到一个及格分’。后来他去学装饰艺术和版画，用画笔去研究他在身边发现的自然的奇怪规则。",
-      "埃舍尔发现，自然有时候会造出看起来不可能的图像：扭曲的倒影、奇怪的角度、叠在一起的两个世界。就像池塘的水面，你既能看到水下的鱼，也能看到岸上树的倒影。他后来说：‘By keenly confronting the enigmas that surround us, and by considering and analyzing the observations that I had made, I ended up in the domain of mathematics,’",
-      "这条路的起点，是他对‘铺满’的着迷。1922年结束艺术学习后，埃舍尔去了西班牙的格拉纳达，被阿尔罕布拉宫墙上的瓷砖图案吸引住了。他开始系统地研究一个问题：怎样用重复的形状铺满一张纸，又不留下一丝缝隙。",
-      "多年以后，他同父异母的哥哥、地质学家贝伦德，给他寄来一篇论文，作者是数学家乔治·波利亚。论文把‘用瓷砖铺满平面’的所有方式分了类，一共17组，每组的对称方式都不一样。埃舍尔正在凭直觉摸索的，其实是一个数学问题；这篇文章给了他一个数学的答案。他把论文里的图一张张描下来仔细研究，慢慢整理出自己的一套办法。研究埃舍尔的数学家多丽丝·沙茨施奈德说，他把这套办法叫作‘外行人的理论’，靠它，他知道哪条边必须和哪条边对上。于是他不用方砖，改用鱼、鸟、蝙蝠、蜥蜴这些不规则形状，把整张画面铺得满满当当。",
-      "他还自己摸到了‘颜色对称’的门道：铺在一起的两块相邻形状，永远用不同的颜色。荷兰晶体学家卡罗琳娜·麦吉拉弗里注意到了这一点，1965年专门出书分析他的画。沙茨施奈德说，麦吉拉弗里发现，在颜色对称这件事上，埃舍尔懂得比所有晶体学家都多，而这一切是他凭直觉发现的。1954年，他的作品在阿姆斯特丹的国际数学家大会上展出，他在那里认识了几何学家哈罗德·斯科特·麦克唐纳·科克斯特，两人一直通信，直到1972年埃舍尔去世。这些往来，启发了他后来一些数学上最复杂的作品。比如1945年的《阳台》，画面像被什么东西从里面顶出来一样鼓起来。今天电脑几秒钟就能做出这种扭曲，可埃舍尔是手工画出一套网格，把原画一格一格搬到变形的图上。",
-      "不过，同时走在两条路上并不轻松。1959年，他在给儿子的信里写道：‘I’m starting to speak a language which is understood by very few people. It makes me feel increasingly lonely.’ 今天在纽约的国家数学博物馆（MoMath），有一个叫‘数学与埃舍尔的艺术’的展览，会一直开到2027年2月8日。也许看完你会明白，数学不只在课本里，它也可以是一张让你看很久的画。"
-    ],
-    "topics": [
-      "艺术与设计",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-      "originalTitle": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-      "publishedAt": "Wed, 18 Nov 2026 15:51:40 +0000",
-      "retrievedAt": "2026-11-20T02:31:28.796Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:31:20.641Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "The Artist Who Found Mathematics in Art",
-      "intro": "A new exhibition at the National Museum of Mathematics in New York City explores how M.C. Escher became an inspiration to mathematicians.",
-      "paragraphs": [
-        "M.C. Escher was born in 1898 in Leeuwarden in the Netherlands. He struggled with mathematics as a student. He once remarked that he 'never got a pass mark.' He studied decorative arts and printmaking. He used his artwork to explore the strange rules of nature around him. He saw distorted reflections. He saw odd perspectives. He saw superimposed worlds. He saw the surface of a pond where you can see images of both the fish below and the trees reflected from above. His artwork took on unmistakably mathematical qualities.",
-        "Escher’s path toward math started with his love of tilings. After completing his arts education in 1922, he visited Granada, Spain. He was taken with the tile patterns at the Alhambra. He began to study how to fill a sheet of paper with repeating shapes without gaps. Years later, his half-brother Berend sent him a paper by George Pólya. The paper categorized ways to cover flat space with tiles. It broke them into 17 groups. Each group had different symmetries. Escher carefully traced the paper’s diagrams. He studied them meticulously. He developed his own system for tessellating space. He covered prints with irregular shapes. Those shapes resembled fish, birds, bats, and lizards.",
-        "Doris Schattschneider said: 'He had worked out a whole theory that he called his layman’s theory, so he knew which edges had to match which edges.' Carolina MacGillavry published a book in 1965 analyzing his drawings. She took notice of his mastery of color symmetry. Color symmetry means adjacent shapes in a tessellation are always different colors. Schattschneider said: 'She realized that [Escher] knew more than all the crystallographers about color symmetry. It was something he discovered very intuitively.'",
-        "In 1954, his work was exhibited at the International Congress of Mathematicians in Amsterdam. There, he met the geometer H.S.M. Coxeter. They exchanged letters until Escher’s death in 1972. Those exchanges inspired some of his most mathematically complex work. His artworks became more mathematically intricate. They inspired later mathematicians. Living his double life wasn’t always easy. He wrote in a letter to his son in 1959: 'I’m starting to speak a language which is understood by very few people. It makes me feel increasingly lonely.'",
-        "In _Sun and Moon_, April 1948, woodcut printed from four blocks, Escher uses tessellation. He covers the print with irregularly shaped birds. He uses two color schemes. One scheme shows a sunny day. The other shows a moonlit night. This gives the impression of night and day coexisting. In _Metamorphosis II_, November 1939–March 1940, woodcut printed from twenty blocks on three combined sheets, he adds time to his tessellations. The woodcut is more than 12 feet long. As you scroll left to right, his tessellations distort. They unfold into a story. In _Balcony_, July 1945, lithograph, he creates the illusion of a bulge pushing through the print. He worked by hand. He used a system of grids. He mapped his original image onto a warped one, square by square. In _Three Spheres I_, September 1945, wood engraving, what appears to be a three-dimensional sphere is really a flat, two-dimensional image."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:34:51.145Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-20/2026-11-20-how-m-c-escher-s-art-creates-bizarre-mathematica.webp",
-      "alt": "冷灰色纸上鱼鸟蜥蜴轮廓相互咬合的抽象密铺图案",
-      "caption": "图案之间，藏着秩序。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-20-z-411677",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "打城戏迎来“新话事人”，“Z世代”接续守护稀有剧种",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-20",
-    "intro": "本次抓取的原文只有页面导航、标题、发布时间、作者信息，未包含正文内容，无法据实改写成听稿。",
-    "paragraphs": [
-      "这篇候选先退回，原因只有一条：原文没有拿到。抓取回来的内容里，是中国新闻网的栏目导航、文章标题、发布时间、作者和责任编辑，再往下就断了，正文一个字都没有。",
-      "标题能确认的信息只有两点——打城戏这个稀有剧种有了新的“话事人”，接手的是“Z世代”的年轻人。打城戏是什么、这位年轻人是谁、他或她具体做了什么、为什么被称作新话事人，这些真正值得讲给孩子听的部分，都在没能取得的正文里。",
-      "轻听的规矩是，事实、数字、因果和引语都要能回到原文逐句核验。没有正文，就没有可核验的句子，也就写不出一篇七百字以上、段段有出处的听稿。",
-      "这一篇先放回候补池。等完整原文取得，再按听稿要求重新核对、重新改写，讲清楚一个地方剧种怎样在年轻人手里被接住。"
-    ],
-    "topics": [
-      "艺术与设计",
-      "历史"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-19/10734756.shtml",
-      "originalTitle": "打城戏迎来“新话事人” “Z世代”接续守护稀有剧种",
-      "publishedAt": "Thu, 19 Nov 2026 17:32:15 +0800",
-      "retrievedAt": "2026-11-20T02:32:22.099Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-20T02:32:19.489Z",
         "reviewer": "qwen-plus",
         "evidenceCount": 4,
         "correctionCount": 8,
