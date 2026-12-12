@@ -1,5 +1,238 @@
 [
   {
+    "slug": "2026-12-13-a-choir-of-ancient-insects-filled-jurassic-rainf",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "科学家从化石翅膀里，还原出1.65亿年前的昆虫合唱",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-13",
+    "intro": "侏罗纪的森林里不只有恐龙，还有一片用翅膀奏出来的虫鸣。",
+    "paragraphs": [
+      "想象一下1.65亿年前的森林：高大的蕨类和针叶树之间，藏着一群会‘拉琴’的小昆虫。科学家最近找到了它们留下的‘乐器’痕迹。这不是比喻。这些昆虫的翅膀上有一排细小的牙齿，另一片翅膀上则有一条刮器。翅膀合拢时，刮器划过那排牙齿，产生振动，再由整片翅膀把声音放大。每划一下，就发出一个声音单位，研究者把它叫作一个‘音节’。翅膀一开一合，节奏持续下去，一支曲子就出来了。",
+      "这些化石来自中国道虎沟。今天那里是丘陵和草原，而在侏罗纪，大约2亿到1.45亿年前，那里是炎热潮湿的森林。研究者检查了20件化石，它们代表9种已经灭绝的物种。他们根据牙齿间距、翅膀大小和翅膀振动区域来模拟声音，并借助演化谱系推断每个物种叫声的频率（音高）。",
+      "化石本身无法显示音节如何重复。于是研究团队参考现生的螽斯、蟋蟀和一类叫grig（中文名：格里格虫）的昆虫。这些现生昆虫的叫声节奏与身体形状、大小相关，也随温度变化。研究者用这些特征训练了一个机器学习模型，并代入侏罗纪雨林的温度，模拟出远古昆虫的叫声。他们还验证了方法：仅凭现生螽斯、蟋蟀和格里格虫翅膀的照片，就能准确复原其叫声，证实二维图像足以推断发声特征。",
+      "结果是一片合唱，不同物种各有自己的曲调。没有参与这项研究的古生物学家罗伊·普洛特尼克说，这项工作‘非常令人兴奋’，团队证明了每个物种都有独特的声音，可用于识别潜在配偶。研究者还在这些化石昆虫的前腿上发现了耳朵，扫描结果显示其结构支持听觉功能，能接收同类发出的声音。",
+      "这些声音是清晰的、像音符一样的声音，而不是嗡嗡声或嘶嘶声。后一类声音包含多种频率。英国布里斯托大学的感官生物学家丹尼尔·罗伯特指出，这种单一音调可能帮了它们大忙：依靠双耳定位捕猎的哺乳动物，难以判断单音调声源的位置。一边呼唤配偶，一边降低被天敌发现的风险，对1.65亿年前的昆虫来说，是一种实用的生存策略。",
+      "研究者顾俊杰说：‘我们常把化石想成沉默的石头，但这项工作说明，我们真的能听见1.65百万年前的动物在说什么。’这项研究于2026年8月25日发表在《美国国家科学院院刊》上。"
+    ],
+    "topics": [
+      "生命与演化",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "originalTitle": "A choir of ancient insects filled Jurassic rainforests with song",
+      "publishedAt": "Fri, 11 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-12T21:26:28.297Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:26:24.447Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Hearing the Songs of Jurassic Insects",
+      "intro": "Science News Explores reports that scientists have reconstructed the calls of ancient katydid ancestors from fossils found in Daohugou, China.",
+      "paragraphs": [
+        "Imagine a hot, humid forest full of giant ferns and conifers. That was Daohugou in China during the Jurassic Period. The Jurassic Period lasted from 200 million to 145 million years ago. Today the area has hills and grasslands. It once hosted many insects. These included ensiferans. Ensiferans include katydids, crickets and grigs.",
+        "Most fossils tell us about anatomy — shape, size and structure. Jun-Jie Gu says this. He is an evolutionary biologist at Sichuan Agricultural University in Chengdu, China. But these fossils also preserved something more short-lived: sound. They reveal wing structures used to lure mates. One wing has a row of tiny teeth. A scraper on the other wing hits those teeth when the wings close. That makes vibrations. Those vibrations are sounds. The rest of the wing amplifies the sounds.",
+        "Each stroke makes a syllable. The team calls this the basic unit of sound. The song emerges as the creatures open and close their wings with a rhythm. Scientists examined 20 fossils. These represent nine extinct species. They simulated wing sounds. They used teeth spacing, wing size and vibrating area. They also reproduced calls of living katydids, crickets and grigs. This confirmed sounds can be figured out from 2-D images like fossil photos.",
+        "How syllables repeat is not clear from the fossils. Fernando Montealegre-Zapata says this. His team looked to living ensiferans. The rhythm of their sounds relates to body shape and size. It also changes with temperature. The team trained a machine-learning model. They used those features. Then they used the Jurassic rainforest temperature. This helped simulate ancient insect calls. The result was a chorus of katydid-ancestor calls.",
+        "The researchers shared their findings August 25. They published in the Proceedings of the National Academy of Sciences. Roy Plotnick calls the work 'very exciting.' He is a paleobiologist at the University of Illinois Chicago. He did not take part in this research. He notes each species had a distinctive sound. That sound could help recognize potential mates. These ancient insects had ears on their front legs. Scans of those ears support the idea that they heard sounds from their own kind.",
+        "The Jurassic insects’ sounds are clear. They sound like musical notes. That is unlike buzzing or hissing sounds. Buzzing and hissing contain many frequencies. Daniel Robert says single-note tones could help insects call to mates while escaping predators. He is a sensory biologist at the University of Bristol in England. Such tones are hard for predatory mammals to locate. This is based on how their ears work. 'We often think of fossils as silent stones,' says Gu. 'But our work shows that we can actually hear what 165-million-year-old animals were saying.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:34:59.398Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 24,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-13/2026-12-13-a-choir-of-ancient-insects-filled-jurassic-rainf.webp",
+      "alt": "化石翅膀与抽象声波线条的编辑插图",
+      "caption": "翅脉之间，藏着远古的声音。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-13-nsf-and-doe-mark-inauguration-of-vera-c-rubin-ob",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "薇拉·鲁宾天文台在智利正式启用，将用十年反复拍摄南半球天空",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-13",
+    "intro": "美国国家科学基金会和能源部宣布，位于智利的薇拉·C·鲁宾天文台正式启用，它将在十年里反复拍摄南半球的天空。",
+    "paragraphs": [
+      "想象一台相机架在山顶上，对着南半球的天空反复按快门，一拍就是十年。把这些照片连起来快放，本来几乎不动的星空会活起来：有的天体在移动，有的忽然变亮，有的悄悄变了模样。这件事，就由刚刚在智利正式启用的薇拉·C·鲁宾天文台来做。",
+      "2026年12月11日，美国国家科学基金会（NSF）和美国能源部（DOE）宣布，位于智利塞罗帕琼山顶的NSF–DOE薇拉·C·鲁宾观测台正式启用。这座观测台由两家机构共同出资，日常运行由NSF下属的NOIRLab和DOE下属的SLAC国家加速器实验室负责。",
+      "它的主力装备有两件：口径8.4米的西蒙尼巡天望远镜，以及3.2吉像素（即32亿像素）的‘时空遗产巡天相机’。该相机在SLAC研制，被美方称为‘世界最大的数字相机’。这两件设备共同执行‘时空遗产巡天’（LSST）——不是单次成像，而是对南天反复扫描，构建一份深广、动态、随时间演化的宇宙影像记录。",
+      "这项巡天已于2026年6月启动，调试与早期运行阶段的数据产品已交付全球科学界。研究人员正利用鲁宾观测研究新发现的太阳系天体及其他天空变化。未来十年中，它将系统记录从近地小行星到遥远超新星等各类天文现象，并每晚向全球科学界发送数百万条天文警报，提示天体位置、亮度或形态的实时变化。",
+      "这些观测将与NASA的南希·格雷斯·罗曼空间望远镜等其他巡天项目协同，助力科学家探索暗物质与暗能量、太阳系与银河系的演化，以及宇宙本身的动态本质。",
+      "落成典礼于2026年12月11日前后在拉塞雷纳市及塞罗帕琼山顶观测站举行，为期两天，汇聚美智双方合作伙伴。这建立在美国与智利逾六十年天文合作基础上。观测台特别致谢智利合作伙伴与智利人民，感谢其提供场地，并在南美这片‘ exceptional skies’（卓越天光条件）下共同推进科学发现。"
+    ],
+    "topics": [
+      "航天与宇宙"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "NSF News",
+      "region": "international",
+      "url": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
+      "originalTitle": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+      "publishedAt": "Fri, 11 Dec 2026 14:01:11 -0500",
+      "retrievedAt": "2026-12-12T21:27:26.726Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:27:23.931Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-13/2026-12-13-nsf-and-doe-mark-inauguration-of-vera-c-rubin-ob.webp",
+      "alt": "天文台穹顶与星轨的抽象编辑插图",
+      "caption": "十年凝视同一片南天。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-13-9a6b47",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "这群年轻人，让中国在海洋世界“耳聪目明”",
+    "category": "tech",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-13",
+    "intro": "在水下，电磁波和激光都传不远，只有声波衰减小、能传得很远；中国科学院声学研究所的一群年轻人，做的就是让中国在海洋里‘耳聪目明’。",
+    "paragraphs": [
+      "陆地上通信用手机、探测用雷达、导航有北斗、拍照用相机，但在海洋里，都得靠声波。中国科学院院士、声学与海洋信息全国重点实验室主任王海斌说：‘在水下，电磁波和激光都传不远，只有声波衰减小，能传得很远。没有水下的“眼睛”和“耳朵”，就没法在海洋中立足。’",
+      "这个实验室的青年集体刚刚获得全国青年文明号荣誉。团队里35岁以下的年轻人有41位，占了六成多。近5年，实验室完成了30多个国家级重大项目，其中年轻人主持的就有10项。基础研究所需的所有数据都是他们在海上一点点采集的：5年来，他们组织了25个深海科考航次，在海上待了800多天，航程超过20万公里。",
+      "他们在深海远距离水声传播规律、低频远程水声信道动态模型、大陆斜坡海域声泥流效应等复杂海洋环境声传播理论方面实现了原始创新；远距离、全海深的水声通信技术已做到国际领先，自适应时频相干累积技术、高分辨鲁棒最优波束形成技术等实现重大突破；他们自主攻克了广域多频段水声通信组网技术、千公里级恒流恒稳远程供电技术、多参数立体化传感技术、水下湿插拔接驳技术等一系列‘卡脖子’难题，推动国家海底科学观测网全线贯通，并在海底进行全时、全天候的精细化观测，为地震海啸预报、资源开采、生态研究乃至国家安全提供了前所未有的数据支撑。",
+      "35岁的声学所副研究员王域博士毕业后没有去互联网大厂，他说‘被宠爱呗’——在这里有平台、有方向、有机会。实验室的老师会毫无保留地将自身技能和经验传授给年轻人；遇到具体问题，在实验室总能找到相关领域的专家并获得指导和帮助；不到30岁、还没毕业的王域，就开始独立承担重大海试任务。33岁的研究员、青年文明号号长秦继兴担任大型远洋科考首席科学家，在印度洋一待就是两个多月。实验室提倡‘研究真问题，真研究问题’，基础研究部各组基本每周开展学术交流会，不照本宣科、不走过场，就是围绕具体问题死磕；衡量成果的唯一标尺是‘是不是解决了真问题’，不唯论文、不看引用。",
+      "实验室文化源自中国水声学奠基人汪德昭院士和张仁和院士。1990年，实验室前身——声场声信息国家重点实验室建成，创建人张仁和院士就带着团队坚守初心、深耕主业。王海斌将实验室文化凝练为三点：坚持国家利益至上，发扬爱国奉献精神；精益求精，发扬求真务实精神；同舟共济，发扬团结协作精神。90岁高龄的张仁和小时候见过日军轰炸，一直心怀对国家强盛的责任感；团队取得重大突破时，他总会发来祝贺信息，时常激动得热泪盈眶；一年前因病住院，出院没几天就把研究人员召集起来分享病床上萌生的新想法；今年春节刚过，他又组织大家讨论春节期间想到的可探索新方向。他常对年轻人说：‘做基础研究的、做工程的、做保障的，得互相欣赏’‘先进但不可靠，等于不先进；可靠但不先进，等于不可靠。’",
+      "上世纪90年代，张仁和曾问王海斌：‘声波能不能在海洋里实现远距离的信息传输？’没有参考文献，没有实验设备，也没有数据，他不敢贸然回答，但心里有了一个梦想——迟早有一天要在深海大洋里传输一首李白的《早发白帝城》。几十年后，在一次远洋试验中，实验室里的年轻人把这首诗编码成信号，从大海的一头发出去，在另一头准确接收了。‘我二十几岁时的想法，团队成员将其变成了现实。’王海斌感慨道。德昭楼里用了40多年的管道还在叮叮咣咣地换，而从汪德昭到张仁和，从王海斌到秦继兴、王域，四代人接替上场，为的是让中国在海洋世界里‘耳聪目明’。"
+    ],
+    "topics": [
+      "水声学",
+      "海洋信息",
+      "青年科研团队"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576177.shtm",
+      "originalTitle": "这群年轻人，让中国在海洋世界“耳聪目明”",
+      "publishedAt": "2026-12-11 07:57",
+      "retrievedAt": "2026-12-12T21:28:57.677Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:28:54.438Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-13-b37ae1",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "甘肃“秦人第一陵园”添新“秦公礼乐器”",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-13",
+    "intro": "国家文物局从法国成功追索一件被盗流失的秦公镈，证实甘肃陇南市礼县大堡子山遗址及墓群除秦子礼乐器外，还有秦公礼乐器。",
+    "paragraphs": [
+      "一口两千多年前的青铜镈钟，最近从法国回到了中国。它不是一口寻常的钟：钟身上刻着“秦公”的铭文，是秦人国君级别的青铜重器。它的归来，证实甘肃陇南市礼县“秦人第一陵园”大堡子山遗址及墓群除秦子礼乐器外，还有秦公礼乐器。",
+      "2026年12月12日，中新社兰州电（记者 冯志军）报道：近日，中国国家文物局从法国成功追索一件被盗流失的秦公镈。这件镈钟已经由法国拍卖人移交给中国驻法大使馆。它证实甘肃陇南市礼县大堡子山遗址及墓群除秦子礼乐器外，还有秦公礼乐器，器物组合以镈钟、编钟等为主。",
+      "镈是一种单件的大铜钟，个头大、声音低，在古代乐队中常用于定节奏；编钟则是一组大小不同的铜钟，按音阶排列悬挂，可演奏乐曲。报道指出，大堡子山遗址出土的这类器物，组合以镈钟、编钟等为主。",
+      "大堡子山遗址位于甘肃陇南市礼县，被报道称为“秦人第一陵园”。这里过去已出土秦子一级的礼乐器；此次追索回国的秦公镈属于秦国国君级别，标志着同一遗址中确认存在两个等级的礼乐器——秦子级与秦公级。",
+      "在古代，礼乐器的形制、数量和铭文内容均体现使用者身份等级。青铜器上的铭文常记载作器者及受祭者身份。这件刻有“秦公”铭文的镈钟，本身就是国君身份的直接物证。",
+      "这件秦公镈的回归，为研究秦人早期历史与礼乐制度提供了关键实物证据。它曾被盗流失海外，经国家文物局追索后回归，其流转过程本身也折射出文物保护与跨国追索的重要意义。"
+    ],
+    "topics": [
+      "秦公镈",
+      "大堡子山遗址",
+      "文物追索"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747539.shtml",
+      "originalTitle": "甘肃“秦人第一陵园”添新“秦公礼乐器”",
+      "publishedAt": "Sat, 12 Dec 2026 20:55:08 +0800",
+      "retrievedAt": "2026-12-12T21:29:46.149Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:29:44.528Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "A Bronze Bell Comes Home, and a Qin Cemetery Looks Different",
+      "intro": "A stolen bronze bell returns from France. It adds a missing piece to the story of an ancient Qin cemetery in Gansu.",
+      "paragraphs": [
+        "A bronze bell has come home to China. It was stolen long ago. It ended up in France. Now it has been returned.",
+        "China's National Cultural Heritage Administration recovered the bell from France. It is a bronze ritual instrument called a bo. It was made for a Qin state ruler.",
+        "The bell carries an inscription that names a Qin duke.",
+        "The bell points to a place in Gansu Province. It is the Dabuzishan site and tomb group in Li County, Longnan City. People call it the 'first cemetery of the Qin people'.",
+        "Until now, the site had produced ritual instruments linked to Qinzi. Researchers now know the cemetery also held instruments for a Qin duke. Those sets were built mainly from bo bells and bianzhong chime bells.",
+        "This bell shows the cemetery held instruments fit for a duke. It did not hold only instruments for figures below that rank."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-12T21:35:42.351Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
     "slug": "2026-12-12-ai-aigc-9a819c",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
@@ -3224,218 +3457,6 @@
       "alt": "层叠的灰白冰体切面与远处浅灰山脊轮廓",
       "caption": "高山冰川的层叠切面",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-22-0-3-78e8f7",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "世界儿童日：专家呼吁关注0-3岁儿童早期发展",
-    "category": "living",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-22",
-    "intro": "世界儿童日这天，专家提醒：0到3岁是人一生中大脑发育最迅速的阶段。",
-    "paragraphs": [
-      "11月20日是世界儿童日。今年这一天，照亮0-3中国儿童早期发展共建项目总干事、中国乡村发展基金会副秘书长秦伟呼吁全社会关注0-3岁儿童早期发展。",
-      "秦伟指出：‘0-3岁是人一生中大脑发育最迅速的阶段，这一时期的养育质量，深刻影响孩子此后的认知、情感与社会能力发展。’",
-      "他强调，这一影响体现在认知（认识和理解世界的能力）、情感（感受和表达情绪的能力）以及社会能力（与人相处、合作及理解他人）三方面——这些能力的基础，都在0-3岁阶段开始奠定。",
-      "‘最迅速’意味着大脑发育在此阶段高度集中；‘此后’则表明，这一时期的发展成果不会即时显现，而将在孩子成长后续多年中持续显现。因此，早期发展不是入学后才开始的事。",
-      "秦伟表示，项目从政策研究、项目创新、公众教育三个板块推动0-3岁儿童早期发展，并已在江西婺源、石城和北京平谷建成3个养育中心、60个服务站点，服务1300余名0-3岁儿童及其家庭。",
-      "世界儿童日每年都有，而今年的倡导特别聚焦于最小的孩子，也指向照看他们的成人。我们可带着一个问题去观察：身边0-3岁的孩子，正在被怎样养育？",
-      "儿童日不只是给孩子的一天，更是提醒成人回望起点、重视最初三年的日子。"
-    ],
-    "topics": [
-      "健康与医学",
-      "心理与情绪",
-      "儿童发展"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网教育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-20/10735434.shtml",
-      "originalTitle": "世界儿童日：专家呼吁关注0-3岁儿童早期发展",
-      "publishedAt": "Fri, 20 Nov 2026 19:03:08 +0800",
-      "retrievedAt": "2026-11-22T01:28:40.538Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:28:39.429Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 7,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-21-90be55",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "杨起：荒山野岭中他被狼尾随了一路",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-21",
-    "intro": "1945年，云南滇西。26岁的地质研究生杨起在野外采集标本至暮色四合，返程途中被一头狼尾随许久，却始终未丢下背包里任何一块地质标本。",
-    "paragraphs": [
-      "1945年，云南滇西。一位年轻人正在野外采集地质标本。山野渐渐暗了下来，他却仍专注于眼前的地质现象，直到暮色笼罩四周，才意识到天色已晚，只得收拾东西，背起装满标本的背包往回走。走了一段路，他无意间回头，发现几步之外竟站着一头狼，正盯着自己。",
-      "年轻人不敢停下脚步，一边继续赶路，一边挥动手中的地质锤，试图吓退它。狼却迟迟不肯离去，尾随着他走了很长一段路。尽管他已经筋疲力尽，却舍不得丢下一块地质标本，只能咬紧牙关继续前行，直到午夜才回到住地。这位年轻人，叫杨起。那一年，他26岁，是北京大学理科研究所地质学部的一名研究生。",
-      "1937年，抗日战争全面爆发，杨起离开北平，辗转南下，借读于长沙临时大学。次年，长沙临时大学被迫迁往昆明，改为国立西南联合大学。为了继续求学，杨起参加了“湘黔滇旅行团”，跋山涉水、晓行夜宿，经过盘江天险，翻越关索岭的24道盘山弯，步行3000多里，历时两个多月抵达昆明，后经考试正式成为西南联合大学的学生。后来，在李四光的影响下，他萌生了学习地质为国寻宝的想法，随即转读地质系，从此与地质结下了不解之缘。",
-      "1943年，杨起进入北京大学理科研究所地质学部攻读研究生。第二年，他参与新疆地质调查所的筹建，成为我国早期涉足准噶尔盆地的地质研究者之一。当时的新疆交通不便，自然条件恶劣。一次，他骑马前往妖魔山考察，没想到，当地突然降下大雪，积雪覆盖道路，他一度迷失方向。幸好老马识途，把已冻僵了的他驮了回来，才使他脱险。此后，他还在乌鲁木齐八道湾矿区开展煤田地质调查，获得了有关煤系地层、构造和含煤性的宝贵资料，为后来当地煤田的进一步开发提供了重要依据。",
-      "新中国成立后，国家工业建设急需煤炭资源，也急需专业人才。1952年，杨起参与北京地质学院建院工作，负责创建我国高校第一个煤田地质与勘探专业。从课程设置、教材编写到人才培养，他投入大量心血，为我国煤田地质教育搭建起基础。此后，他长期致力于煤田地质学、煤岩学、煤地球化学和煤层气地质学等领域的教学与研究，在多个领域取得开创性成果，推动了我国煤地质学科的发展。1989年，70岁的杨起被确诊为直肠癌。面对疾病，他表现得十分镇定。手术前，身边的同志焦急地送他进入手术室，他却叮嘱大家不要耽误工作。刚从麻醉中醒来，他顾不上询问自己的病情，开口便问一位即将出国留学的研究生是否准备妥当。出院后不久，杨起便重新投入科研工作。为了深入研究中国煤变质作用类型和煤化作用机理，他不顾病后体弱，再次背起地质包，顶着烈日、冒着酷暑，前往北京西山进行野外实地考察。",
-      "对杨起来说，地质研究始终离不开野外。无论是年轻时在滇西山野采集标本，还是年过七旬、病后重返北京西山，他都愿意走到现场，寻找地层与岩石中的答案。那些曾被他小心带回的地质标本，那些走过的山路与矿区，串联起一位地质学家数十年的探索，也见证着中国煤田地质学的发展历程。"
-    ],
-    "topics": [
-      "生命与演化",
-      "历史"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/575099.shtm",
-      "originalTitle": "杨起：荒山野岭中他被狼尾随了一路",
-      "publishedAt": "2026-11-21 09:15",
-      "retrievedAt": "2026-11-21T02:20:59.329Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-21T02:20:57.284Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-21/2026-11-21-90be55.webp",
-      "alt": "冷灰色纸张质感上，暮色山脊剪影与细长动物尾迹，前景散落几何岩石。",
-      "caption": "暮色归途，标本比恐惧更重。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-21-is-this-the-hidden-cause-of-allergies",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "过敏也许不是免疫系统太敏感，而是细胞的能量工厂先出了故障",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-21",
-    "intro": "一项分析了一百一十多个研究队列的新假说，把过敏的起点从免疫系统往前挪了一步。",
-    "paragraphs": [
-      "在美国，湿疹、花粉症和食物过敏的病例几十年来一直在增加。科学家提出过很多解释，有的说是环境太干净，有的说是肠道里的微生物不够。最近，一项发表在《过敏》期刊上的研究提出了一个更靠前的可能：我们对过敏的理解，也许从一开始就弄反了方向。",
-      "过去六十年，教科书上的说法是，过敏从免疫系统开始。一个本来无害的东西，比如花粉或者花生，被过度敏感的免疫系统当成了敌人，于是引发一连串反应，打喷嚏、发炎，严重的甚至危及生命。在这场混乱里，肠道、皮肤和呼吸道表面那层上皮细胞组成的屏障也会受损。但研究作者彼得·K·史密斯在一份声明中说：‘对于60年，我们教的是过敏始于免疫系统，而屏障破裂是后果；但我们的工作表明，可能是反过来的。’",
-      "史密斯和团队分析了公开数据集，涵盖一百一十多个病例对照队列、三千七百多名过敏患者，聚焦于屏障细胞中被转录的基因。他们发现，在过敏患者身上，负责清除受损线粒体的那些基因活性更低。",
-      "线粒体常被叫作细胞的能量工厂。它除了供能，还有一个重要任务：老化或受损后要被及时清除，否则可能引发问题。研究者指出：‘屏障细胞无法满足现代环境下的能量和应激需求，因此过早发出警报，随后才出现我们所识别为过敏的免疫事件。’",
-      "不过，证据的强弱并不一致。最有力的发现在嗜酸性食管炎患者中——所有被研究的队列都显示线粒体清除相关的转录活性减弱。湿疹患者身上也存在同样模式，甚至在未发炎的皮肤细胞中也是如此。但花粉症患者仅表现出部分减弱，而在哮喘和鼻息肉患者身上，这一模式完全未出现。",
-      "史密斯说：‘这不是一种疗法，而是我们此前从未有过的东西——一个合乎逻辑的起点。’"
-    ],
-    "topics": [
-      "健康与医学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Nautilus",
-      "region": "international",
-      "url": "https://nautil.us/is-this-the-hidden-cause-of-allergies-1286943/",
-      "originalTitle": "Is This the Hidden Cause of Allergies?",
-      "publishedAt": "Sat, 21 Nov 2026 00:00:00 +0000",
-      "retrievedAt": "2026-11-21T02:22:59.092Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-21T02:22:57.558Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Where Allergies May Really Start",
-      "intro": "Nautilus reports on a new study that asks whether allergies begin in barrier cells instead of the immune system.",
-      "paragraphs": [
-        "Allergies are on the rise. According to government statistics, cases of eczema, hay fever, and food allergies have been steadily climbing in the United States over the past few decades. A slew of hypotheses for the increase have been offered. These include too much hygiene. They also include not enough gut microbes. Now, a new study published in the journal Allergy suggests our understanding of the illnesses may be flawed from the beginning.",
-        "Allergies have traditionally been understood as an exaggerated response from an oversensitive immune system. A harmless allergen triggers a cascade of immune activity. This causes sneezes. It causes inflammation. In extreme cases, it can even cause death. On a tissue level, part of the damage done by allergies has been to epithelial barrier cells. These line the gut, skin, airways, and more. But what if we have things backwards?",
-        "For 60 years, we’ve taught that allergies start with the immune system. And the barrier breaks as a consequence. But our work suggests it may be the other way around. Allergy diseases affect up to one in three children. They may start one step earlier. This step is a power failure in the mitochondria of the epithelial cells. These cells form the body’s barrier surfaces.",
-        "Smith and a team developed the hypothesis after analyzing public datasets. These came from more than 110 case-control cohorts. The cohorts included over 3,700 allergy patients. The team focused on the genes transcribed in barrier cells. They found that genes responsible for clearing damaged mitochondria were less active in allergy patients. According to the team, this mitochondrial failure may be the first domino to fall. It could be the primary cause of many allergies.",
-        "The strongest evidence for the theory was among eosinophilic esophagitis patients. All cohorts studied showed diminished mitochondria-clearing transcription activity. The same pattern was present in eczema patients. It appeared even in skin cells that were not inflamed.",
-        "Those with hay fever only showed a partially diminished capacity to clear damaged mitochondria. The pattern was completely absent in those with asthma and nasal polyps. In other words, there’s more work to be done. But the findings may give researchers a new perspective. These diseases have been stubbornly rising. As Smith put it, 'This is not a cure. But it is something we have never had before—a logical starting point.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-21T02:30:45.210Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-21/2026-11-21-is-this-the-hidden-cause-of-allergies.webp",
-      "alt": "冷灰色纸张质感背景上，抽象细胞与折纸状线粒体结构，周围漂浮柔和颗粒。",
-      "caption": "能量工厂的微小故障，或许是过敏的起点。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-21-10b539",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "浙江探路综合高中 给成长多留一段“缓冲期”",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-21",
-    "intro": "这篇稿件标题来自中国新闻网教育频道，发布于2026年11月20日。但正文内容未能获取，仅存标题、来源与发布时间等元信息。",
-    "paragraphs": [
-      "我们能确认的只有标题《浙江探路综合高中 给成长多留一段“缓冲期”》、来源中国新闻网教育频道（https://www.chinanews.com.cn/edu/），以及发布时间是2026年11月20日20:41。",
-      "标题中‘探路’表明浙江正在尝试‘综合高中’这一办学类型；‘缓冲期’是报道使用的比喻性表述，用于形容该探索对学生成长可能起到的延展或调适作用。",
-      "根据轻听审稿规范，听稿中所有可核查事实（如定义、数据、主体、过程、效果等）均须有原文明确支撑。当前仅获标题与元数据，无任何正文陈述可供核验。",
-      "因此，该候选稿件因正文缺失，无法生成符合事实核查要求的听稿，暂不进入制作流程。"
-    ],
-    "topics": [
-      "教育",
-      "城市与公共"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网教育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-20/10735521.shtml",
-      "originalTitle": "浙江探路综合高中 给成长多留一段“缓冲期”",
-      "publishedAt": "Fri, 20 Nov 2026 20:41:09 +0800",
-      "retrievedAt": "2026-11-21T02:23:47.683Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-21T02:23:45.844Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 8,
-        "attempts": 2
-      }
     }
   }
 ]
