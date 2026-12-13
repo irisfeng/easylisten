@@ -1,5 +1,171 @@
 [
   {
+    "slug": "2026-12-14-how-one-writer-explored-what-brain-rot-does-to-u",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "“脑腐”是真的吗？一位科技记者认真查了查",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-14",
+    "intro": "一位写了二十五年技术的记者，决定认真查一查：孩子们口中那个玩笑词“脑腐”，会不会有一半是真的。",
+    "paragraphs": [
+      "“脑腐”这个词，很多孩子聊天时随口就说。看见谁刷了一下午短视频，就笑他脑腐了。写作者凯瑟琳·胡利克起初也把它当成玩笑。后来她决定认真查一查：这个玩笑，会不会有一半是真的。她为《科学新闻·探索》写的两篇报道，上个月获得了一个重要的科学新闻奖，其中一篇就是关于“脑腐”的。",
+      "胡利克关注人工智能已经超过二十五年。高中时，她做过一次演讲，题目是计算机有没有可能学会思考。从那以后，她一直在追这条线。她最初想弄清楚的问题很朴素：手机、搜索引擎、人工智能、刷不完的短视频，正在怎样改变我们的大脑？很多人凭直觉觉得这不是好事。但直觉不算数，她要去看研究到底怎么说。",
+      "“脑腐”这个词，是写作过程中比较晚才进入她视野的。当时她儿子和朋友们十岁、十一岁，满嘴都是这个词。她开始琢磨这几个字：它明显是个玩笑，可它真的只是个玩笑吗？这成了整篇报道的核心问题。查完资料后，她特别想讲清楚一件事：目前关于“脑腐”或社交媒体影响思考能力的证据，比影响心理健康的证据要少得多。也就是说，这些东西确实可能有害，但最清楚的风险落在情绪和心理上。",
+      "她还发现，伤害常常来自你因此错过的事，而非屏幕本身。那些花掉的时间，本来可以用来睡觉、和家人朋友待在一起、写作业、跑跑跳跳。这些事一旦长期缺席，受影响的正是成长本身。",
+      "采访中让她印象最深的，是年轻女孩艾玛·伦布克。伦布克曾经对社交媒体上瘾，后来干脆彻底退出，把Instagram从手机上删掉。胡利克说，知道有这么多年轻人在往回走，她很受触动。很多大人明明也放不下手机，反而是这些孩子先说了“不”。",
+      "不过，胡利克并不打算告诉孩子该怎么做。她说，孩子是聪明人，看到事实，可以自己判断。也没有人要求他们从此不碰技术，那不现实。伦布克现在回到了社交媒体，但按自己的规矩用。关键在于关系：你控制设备，而设备控制不了你。胡利克在文章开头把“脑腐”比作糖果：偶尔在游戏或社交软件上胡闹一会儿，不会把你怎么样；可如果它占满了一整天，伤害就从这里开始。"
+    ],
+    "topics": [
+      "脑与认知",
+      "AI 与计算"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "originalTitle": "How one writer explored what brain rot does to us",
+      "publishedAt": "Thu, 10 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-13T21:27:44.407Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-13T21:27:42.063Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-14/2026-12-14-how-one-writer-explored-what-brain-rot-does-to-u.webp",
+      "alt": "摊开的笔记本、铅笔与眼镜置于冷灰纸纹背景上",
+      "caption": "认真查一查，玩笑背后也许有真问题。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-14-67eb37",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "AI帮看核情报出现误判，人类还能守住核决策防线吗",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-14",
+    "intro": "2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报，AI错误判断一艘通过霍尔木兹海峡的船载有与伊朗核武器计划有关的部件；该误判导致美方军事飞机已升空，后被紧急叫停。",
+    "paragraphs": [
+      "想象一下：你正在玩一个需要快速反应的游戏，屏幕上不断闪过各种线索。突然，系统‘叮’一声提示：‘危险！立刻行动！’你只有几十秒决定要不要按下红色按钮。可你根本没看清线索是怎么来的，也不知道系统为什么这么肯定——它只是快，不是全对。这正是今天核武器决策中正在发生的事：人工智能正越来越多地参与卫星监测、情报分析、威胁评估、预警和军事决策支持，但它不解释自己怎么想的，也不说哪些信息其实很模糊。",
+      "专家提醒，真正的风险不在AI‘抢着按按钮’，而在于它悄悄改变了人怎么看世界。比如一张卫星照片显示某军事基地有新车辆进出，AI可能直接判断‘对方在准备攻击’；但真实原因可能是修设备、换岗哨，甚至只是送快递。过去，人类分析员会交叉查证、反复追问；现在，AI几秒钟就给出结论，还附带一个看似明确的判断或置信度分数——可这个分数怎么算的？它漏看了什么？它用的数据准不准？这些不确定因素未必会随着最终结果一起传递给决策者。",
+      "更关键的是时间。AI让情报处理变快了，但快出来的这几分钟，不一定用来多想，反而可能让人更急着下结论。就像跑步比赛，你发现对手加速，自己也忍不住提速，结果两人都喘不过气、看不清路。在核问题上，这种‘竞速’会让模糊的军事活动被解释为迫在眉睫的攻击，从而推动局势升级；而在和平时期，它也可能不断夸大威胁评估，为核武器现代化和军备竞赛提供理由。",
+      "那人类还能控制吗？联合国大会2025年通过第80/23号决议，要求在彻底消除核武器之前，应当确保对核武器指挥、控制和通信系统，包括融入人工智能技术的系统，维持人类控制和监督。但问题来了：如果一个人只有几分钟时间作出决定，而依据的是自己无法核实、甚至无法真正理解其来源的信息，那么他就没有真正意义上的控制权。罗马教廷常驻联合国观察员、总主教克里斯托夫·扎基亚·埃尔-卡西斯指出：道德判断不能被简化为计算，它涉及良知、个人责任，以及承认他人同样是具有尊严的人；速度和效率绝不能凌驾于反思和审慎判断之上，尤其是在涉及人的生命和人类未来的时候。",
+      "科学家提出三个实际办法：第一，人工智能生成的情报评估应当保留清晰的数据来源记录，让决策者知道卫星监测了哪些区域、采用了什么识别标准，以及哪些信息可能被遗漏；第二，必须让不确定性与人工智能的结论一同传递，而不是只向决策者提供一个看似明确的答案；第三，应当保护专家提出不同意见的权利，并确保这些意见能够沿着决策链条传递到最高层。最后，人工智能节省下来的时间，应当用于独立核实和审慎判断，而不是进一步压缩决策过程。",
+      "最后，奥地利裁军事务大使格奥尔格·威廉·加尔霍费尔指出：少数几个国家正在就其他国家无法看到的系统作出决定，而这些系统可能决定我们所有人的命运；核武器的风险不是能够通过编写更好的代码来修复软件漏洞，减少风险只是在对危险进行管控，而禁止核武器才是从根本上消除危险。"
+    ],
+    "topics": [
+      "全球时事",
+      "AI 与计算"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "联合国新闻中文",
+      "region": "international",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "originalTitle": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+      "publishedAt": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "retrievedAt": "2026-12-13T21:30:32.754Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-13T21:30:28.021Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-14-52fed1",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "强流重离子加速器装置：地下长龙探微观",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-14",
+    "intro": "广东惠州稔平半岛，冬日的风掠过园区草坪。地表之下13米处，总长上百米的钢铁管道环环相接，精密磁体沿线路一字排开，像一条蛰伏的长龙，静候着每一次束流的奔涌。",
+    "paragraphs": [
+      "广东省惠州市稔平半岛，冬日的风掠过园区的草坪。地表之下13米处，总长上百米的钢铁管道环环相接，精密磁体沿线路一字排开，像一条蛰伏的长龙，静候着每一次束流的奔涌。12月9日，这条“长龙”正式解锁——国家重大科技基础设施强流重离子加速器装置（HIAF）通过国家验收，全面开放运行。一套埋在地下的大机器，既不飞天也不潜海，凭什么称得上核物理领域的国之重器？",
+      "“底气，就藏在‘强流’这两个字里。”中国科学院近代物理研究所副所长、HIAF总工程师杨建成一语中的，“这是目前世界上脉冲流强最高的大型全离子加速器。”元素周期表里，从最轻的氢到最重的铀，所有种类的离子，它全能加速。能量跨度从百万到数十亿电子伏特，能量范围宽、精度高，想让离子慢下来精细研究可以，想推到近光速冲击极端物理条件也可以。所谓“强流”，就是单位时间内打出的离子束更密、脉冲更强。打个通俗的比方，别的装置做实验像“气枪点射”，攒够数据要几个月；而它，像“重机枪扫射”，几天就能拿到同等量级的结果。",
+      "更提气的是，这身“硬功夫”，从头到脚全是自主家底。杨建成告诉记者，从2008年最初构想到2018年惠州动工，再到2025年束流全线贯通，17年攻坚，团队把强流束流动力学、骨架内衬真空室、油冷磁合金高频系统等一串核心关卡挨个“啃”了下来，从核心部件到控制算法，实现了全链条自主可控。国家验收委员会的结论很干脆：整体性能国际同类领先，实现了我国强流重离子加速器装置的跨越发展。",
+      "本事硬不硬，靠成果说话。试运行才短短几个月，HIAF已经交出一串具备国际分量的成绩单：科研团队用它鉴别出稀有核素铪-153；发现新核素镄-242，直接澄清了这一核素长达50年的学术争议；在丰质子稀土区，一口气精准测出35个短寿命原子核的质量，拿出了该核区20年来首批精确质量数据……每一项成果，都在把人类对物质本质、宇宙重元素起源的认知，往前推一小步。更让人振奋的是聚变领域的突破。科研人员依托它最高流强的氙束流，初步验证了重离子驱动磁惯性聚变的全新技术路线。",
+      "别以为它只待在实验室里做基础研究。一身本领落到产业民生上，同样是硬抓手。按照“边建设、边转化”的思路，HIAF的核心技术已落地到新一代医用重离子加速器，为国产癌症治疗装备筑牢技术底座。依托它打造的医用同位素量产装置、重离子微孔膜生产装置，将直接服务医疗、环保、精密制造等领域。“大到整星整机的抗辐照检测，托举航天安全；细到用缪子成像技术开展大尺寸工件的无损探伤、特殊材料的安全检测，强流重离子加速器装置都能精准发力。”杨建成介绍。一头扎进科学最前沿，一头连着产业最实处，这台国之重器未来还会催生多少惊喜？让我们一起期待吧！"
+    ],
+    "topics": [
+      "强流重离子加速器",
+      "大科学装置",
+      "核物理"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576256.shtm",
+      "originalTitle": "强流重离子加速器装置：地下长龙探微观",
+      "publishedAt": "2026-12-13 09:10",
+      "retrievedAt": "2026-12-13T21:31:39.198Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-13T21:31:37.724Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "The Underground Dragon That Accelerates Ions",
+      "intro": "A ScienceNet report describes a huge new machine in southern China that is ready to explore the tiny building blocks of matter.",
+      "paragraphs": [
+        "Imagine a steel dragon buried thirteen meters under the ground. It stretches over one hundred meters. Pipes connect in sequence. Precision magnets line up along the route. This is the Heavy Ion Accelerator Facility (HIAF) in Huizhou, Guangdong. On December 9, it passed national acceptance. It opened fully for operation.",
+        "What makes HIAF special? Its high-intensity beam. Yang Jiancheng is Deputy Director of the Institute of Modern Physics, Chinese Academy of Sciences. He is also HIAF Chief Engineer. He says it is 'the world's highest pulsed beam intensity large all-ion accelerator.' It can accelerate all ions — from hydrogen to uranium. Its energy range spans from millions to billions of electron volts. Researchers can slow ions for fine study. They can push ions near light speed for extreme physics.",
+        "High intensity means more ions per pulse. It also means stronger pulses. Other devices collect data like an air gun firing single shots. That takes months. HIAF works like a heavy machine gun. It delivers equivalent data in days. Many microscopic extreme conditions were previously out of reach. Now they may be accessed for the first time.",
+        "The project began with initial conception in 2008. Construction started in Huizhou in 2018. Beam commissioning was completed in 2025. That was seventeen years of work. The team solved core technical challenges. These include intense beam dynamics. They include skeleton-lined vacuum chambers. They include oil-cooled magnetic alloy RF systems. Key components and control algorithms are independently developed and controlled.",
+        "Even during short trial operation, HIAF produced internationally significant results. Researchers identified the rare nuclide hafnium-153. They discovered new nuclide fermium-242. That resolved a fifty-year academic controversy. In the proton-rich rare earth region, they precisely measured masses of thirty-five short-lived atomic nuclei. Those are the first precise mass data from that region in twenty years.",
+        "HIAF enabled preliminary verification of a new fusion pathway. That pathway is heavy-ion driven magnetic inertial fusion. It used HIAF's highest-intensity xenon beam. Its technology has already been transferred. It supports a new generation of domestic medical heavy-ion accelerators for cancer treatment. It enables mass production of medical isotopes. It enables production of heavy-ion microporous membranes. It serves radiation testing for satellites and equipment. It enables muon imaging. That is for non-destructive inspection of large industrial parts."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-13T21:37:11.671Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-14/2026-12-14-52fed1.webp",
+      "alt": "冷灰纸纹背景下的地下环形管道与磁体抽象剖面",
+      "caption": "地表之下，长龙静候束流奔涌。",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-13-a-choir-of-ancient-insects-filled-jurassic-rainf",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "科学家从化石翅膀里，还原出1.65亿年前的昆虫合唱",
@@ -3269,194 +3435,6 @@
         "correctionCount": 8,
         "attempts": 2
       }
-    }
-  },
-  {
-    "slug": "2026-11-22-0b3c52",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "零下几十摄氏度，机器人将在哈尔滨冰面自己看路、自己决定",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-22",
-    "intro": "2027年1月，哈尔滨的冰面上会出现一批特殊的选手：它们没有心跳，却要在零下几十摄氏度的环境里自己看路、自己决定。",
-    "paragraphs": [
-      "零下几十摄氏度的哈尔滨，冰面上站着的不只有运动员。第二届黑龙江省冰雪运动超级联赛（以下简称“冰超”）将于2026年11月至2027年3月举办，在410项、5700余场赛事活动中，机器人冰雪竞赛首次登场，成为本次“冰超”最大亮点。比赛设在哈尔滨冰雪大世界等地，北京航空航天大学、华中科技大学等高校团队，以及宇树科技、启元等企业将带来各自的机器人产品与技术成果亮相。",
-      "赛事紧扣寒地冰雪真实应用场景，共设置冰上竞技赛、水下场景赛以及寒地表演赛三大类别，共计12个竞赛项目、50余场竞赛和展示活动。冰上竞技赛在速滑馆进行，设置人形机器人、极品飞车、四足机器人等5个组别，在冰道上进行50米和80米竞速，在冰面上绕桩、爬雪坡等项目，比拼冰面防滑制动、姿态稳定控制等技术。水下场景赛将在冬泳场地举办，其中仿生水下机器人展演比拼造型巧、游得稳等，冰下探测、障碍穿越、目标抓取等寒地水下作业任务，考验水下控制、视觉识别、作业抓取等能力。寒地表演赛聚焦创意与低温适配能力，冰雪环境采集转运冰雪样本、四足机器人“拉爬犁”等将趣味上演。",
-      "各类机器人比赛怎么算输赢？“全自主”是关键。冰上竞速看时间，谁用时短谁得分高，途中碰倒锥桶、撞到围栏都要扣分；水下机器人必须把规定动作全部做完才算有效成绩，再按用时排名；表演赛则从寒地适配度、技术创新、完成度等多个方面综合打分，还会设置观众投票。最重要的是全程自己看、自己想、自己做——不遥控的全自主机器人会比非全自主机器人更有评分优势。",
-      "赛事定于2027年1月9日至11日举办，共有数十所国内外高校以及十余家高新技术企业参加，总参赛规模超过1000人。组委会介绍，这是冰雪运动与人工智能、机器人产业深度融合的创新实践，依托黑龙江的高寒冰雪条件，把极寒低温、光滑冰面、冰下水域变成机器人的天然试验场，把赛场变成寒地机器人技术验证、性能测试、迭代优化的载体，以赛事牵引寒地特种机器人技术攻关。国内顶尖高校、科创企业同台竞技交流，也助力打通研发、测试、展示、转化链条，助力寒地巡检、应急搜救、冰下探测等场景机器人成果落地。",
-      "赛事不仅将通过全媒体矩阵直播，还开设“我与机器人合个影”全民打卡、“小小工程师”科普体验日等活动，邀请观众从“看客”变成参与者。免费开放、预约观赛模式，配套科普体验和互动活动，也让前沿科创走进大众，激发青少年科学兴趣，并助力实现体育、科技、文旅进一步融合。与首届相比，这届“冰超”在项目数量、参与覆盖面、玩法等方面实现全面升级，雪地足球等大众联赛和高水平专业赛事同步举办，还配套开发“跟着冰超去旅行”产品，参赛、观赛、游玩同步进行，观众凭票根还可享受消费优惠。",
-      "过去我们看机器人，多半是在视频里看它跑、跳、翻跟头。这一次，它要在真实的寒风里、真实的冰面上，自己判断该往哪走、该怎么站稳。技术是在实验室里造出来的，却往往是在这样的场地上，被逼着长大。"
-    ],
-    "topics": [
-      "体育",
-      "机器人",
-      "冰雪运动"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "新华体育",
-      "region": "mainland",
-      "url": "https://www.news.cn/sports/20261120/94661680b0954da9962b459af7657da7/c.html",
-      "originalTitle": "追光丨零下几十摄氏度 看机器人如何“冰雪总动员”",
-      "publishedAt": "2026-11-20T17:00:54+08:00",
-      "retrievedAt": "2026-11-22T01:25:11.547Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:25:08.152Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Robots Take On the Ice and Snow",
-      "intro": "A new winter sports league in China will give robots their own cold-weather test on ice and under water.",
-      "paragraphs": [
-        "China's second Heilongjiang Ice and Snow Sports Super League will run from November 2026 to March 2027. It will include 410 events and more than 5,700 competitions and activities. For the first time, a robot ice and snow competition will be part of the league. Organizers call it the biggest highlight of this 'Ice Super' event.",
-        "The robot events will take place at places such as Harbin Ice and Snow World. University teams from Beihang University and Huazhong University of Science and Technology, and companies including Unitree Robotics and Qiyuan, will bring their robots and technical achievements. The events are tied to real cold-region and icy scenarios. There are three categories: ice racing, underwater tasks, and cold-region performances. In total, there will be 12 competition items and more than 50 competitions and demonstration activities.",
-        "Cold-region performances focus on creativity and low-temperature adaptability. Robots will collect and transport snow and ice samples. A quadruped robot will pull a sled. Ice racing will be held in a speed skating rink. It includes five categories: humanoid robots, 'Extreme Racing Cars', and quadruped robots. They will race 50 meters and 80 meters on ice, weave around poles, and climb snowy slopes. These test anti-slip braking and posture stability control on ice.",
-        "Underwater events will be held at a winter swimming site. Bionic underwater robots will demonstrate shape design and stable swimming. They will also perform under-ice detection, obstacle crossing, and target grabbing. These test underwater control, visual recognition, and operation grasping. The robot competition is set for January 9 to 11, 2027. Dozens of universities from home and abroad, and more than ten high-tech enterprises, will take part. The total number of participants will exceed 1,000.",
-        "Winning depends on full autonomy. In ice racing, the shortest time wins. Knocking over cones or hitting barriers incurs deductions. Underwater robots must complete all required actions to earn a valid score, then rank by time. Performance robots are scored on cold-region adaptability, technological innovation, and completion. Audience voting is also included. Fully autonomous robots — those that see, think, and act without remote control — receive scoring advantages.",
-        "The event will be live-streamed across multimedia platforms. Activities include 'Take a Photo with a Robot' and a 'Little Engineer' science experience day. Organizers say the goal is to integrate ice sports with AI and robotics. Heilongjiang’s extreme cold, smooth ice, and icy waters become natural test fields. The event aims to drive technical breakthroughs for cold-region inspection, emergency rescue, and under-ice detection. It also helps connect sports, technology, and tourism."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:31:44.703Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-22-bepicolombo-arrives-at-mercury",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "飞行八年后，BepiColombo进入水星轨道",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-22",
-    "intro": "欧洲与日本联合的水星探测器终于抵达目的地，接下来要看它如何解开这颗行星的磁场与身世之谜。",
-    "paragraphs": [
-      "水星是内太阳系里最少被探访的行星。经过八年飞行，欧洲空间局与日本宇宙航空研究开发机构联合的BepiColombo任务已进入水星轨道，将在那里至少进行一年的科学观测。在此之前，只有两个探测器到过水星：1973年美国的Mariner 10飞掠水星，2011年至2015年NASA的MESSENGER环绕水星运行。BepiColombo是第三个造访水星的航天任务。",
-      "到达水星，难的不是飞近太阳，而是减速并匹配轨道。欧洲空间局运行中心的Azul Pinochet-Barros说，抵达水星其实比抵达冥王星更难，真正的挑战是失去足够多的能量，让自己的路径与水星绕太阳的轨道吻合。BepiColombo于2018年发射后，先后九次飞越地球、金星和水星，每一次都借引力卸掉一点动量，逐渐向内螺旋靠近。2024年，探测器的推进器出现故障，无法满功率工作，团队因此调整轨道，将抵达时间从2025年12月推迟至2026年11月。",
-      "这次任务的特别之处在于，它首次在一次任务中将两台轨道器送入水星轨道：欧洲空间局的水星行星轨道器（MPO）和日本宇宙航空研究开发机构的水星磁层轨道器（Mio）。MPO将测绘水星布满陨石坑的表面地质，用多波段光谱仪绘制表面成分和温度地图，用测高仪测绘地形，用加速度计和重力仪测绘引力场，并通过射电科学实验测定水星核心大小；另一台仪器将研究水星的外逸层及其与太阳风等离子体的相互作用。Mio将测绘水星的磁层、磁场和等离子体环境。水星有磁场但科学家尚不清楚其维持机制，也不理解其为何偏离行星中心，Mio正是为回答这些问题而设计。",
-      "这两台轨道器此前由水星转移模块（MTM）运送，并依靠隔热罩抵御太阳高温。MTM已于2026年9月3日与轨道器分离。接下来的一步将在2026年12月9日至10日：MPO和Mio将彼此分离，并各自进入极轨道。科学观测计划于2027年4月开始，主任务为期一年，并计划延长至2029年。",
-      "水星是内太阳系中被了解得最少的行星。一个表面布满陨石坑的世界，为什么会保有自己的磁场？它的核心又是什么模样？这些问题的答案，要等两台轨道器正式开始工作之后，才会一点点展开。"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "行星科学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Eos Earth & Space Science",
-      "region": "international",
-      "url": "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury",
-      "originalTitle": "BepiColombo Arrives at Mercury",
-      "publishedAt": "Sat, 21 Nov 2026 18:48:40 +0000",
-      "retrievedAt": "2026-11-22T01:26:18.360Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:26:12.056Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 29,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-22/2026-11-22-bepicolombo-arrives-at-mercury.webp",
-      "alt": "灰色探测器剪影悬浮在浅灰弧面与星点背景之上",
-      "caption": "飞行八年，探测器抵达水星附近",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-22-b2a7e0",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "记者与科学家、青少年走近八一冰川，探寻“固体水库”的变化",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-22",
-    "intro": "联合国新闻的记者走进祁连山深处的八一冰川，和科学家、一群青少年一起，探寻这座高山“固体水库”正在发生的变化。",
-    "paragraphs": [
-      "冰川，看似坚不可摧，却是气候变化最敏感的见证者之一。在中国西北部的祁连山深处，海拔4500多米的八一冰川正经历着这样的变化。联合国新闻记者走近八一冰川，与科学家和青年探险家同行，探寻这座高山“固体水库”的奥秘，了解全球变暖背景下冰川消融的严峻现实。",
-      "八一冰川位于黑河源头地区，为绵延821公里的黑河水系提供着珍贵的水源。从高山冰雪到河西走廊，再到内蒙古额济纳旗，冰川与远方的人类生活息息相关。",
-      "随着全球气温持续上升，世界各地的冰川正在加速消融。这不仅意味着壮丽自然景观的消失，更牵动着淡水资源、生态系统和数以亿计依赖冰川融水的人们的未来。",
-      "科学家通过长期监测，为水资源管理和防灾减灾提供科学依据。联合国新闻记者此行也聚焦于科学家如何通过长期监测，了解冰川消融的严峻现实，并为应对气候变化提供数据支撑。",
-      "在由中科院西北院和公益机构极地未来共同发起的“少年冰川大使”研学活动中，一群青少年走出课堂，走进科研实验室和冰川现场，在科学家的引导下亲眼观察冰川、学习科学知识，并尝试用自己的视角讲述冰川的故事。",
-      "2025年至2034年是联合国“冰冻圈科学行动十年”。面对全球冰冻圈正在发生的深刻变化，科学研究固然重要，让年轻一代认识自然、理解气候变化，并从中找到行动的动力，同样不可或缺。当一颗探索自然的种子在年轻的心中生根发芽，保护冰川的希望，也便有了延续的力量。"
-    ],
-    "topics": [
-      "气候与能源",
-      "青年参与",
-      "地理与环境"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "联合国新闻中文",
-      "region": "international",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143243",
-      "originalTitle": "走近冰川：一场关于地球未来的青春探索",
-      "publishedAt": "Sat, 21 Nov 2026 12:00:00 +0000",
-      "retrievedAt": "2026-11-22T01:27:05.768Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:27:02.219Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Glacier and the Next Generation",
-      "intro": "UN News traveled to the Bayi Glacier in China to hear what its melting ice means for young people and the planet.",
-      "paragraphs": [
-        "A huge ice wall in northwest China is slowly disappearing. It is called the Bayi Glacier, and it sits high in the Qilian Mountains. Glaciers like this are among the most sensitive witnesses of climate change. As global temperatures rise, glaciers around the world are melting faster.",
-        "The Bayi Glacier sits more than 4,500 meters above sea level. It sits near the source of the Heihe River. That river system runs for 821 kilometers. Its water reaches the Hexi Corridor and Ejin Banner in Inner Mongolia. So the glacier is linked to life far beyond the mountains.",
-        "Melting glaciers are not just about losing beautiful landscapes. They also affect freshwater supplies and ecosystems. Hundreds of millions of people depend on meltwater from glaciers. For them, the ice acts like a frozen reservoir.",
-        "UN News joined scientists and young explorers near the glacier. The young people were part of a program called Young Glacier Ambassadors. It was organized by the Northwest Institute of the Chinese Academy of Sciences and the public welfare organization Polar Future. The young people left the classroom to visit labs and the glacier itself. With scientists guiding them, they observed the ice and learned how research works.",
-        "Scientists monitor the glacier over a long time. Their long-term monitoring helps with water management and disaster prevention. It also helps people understand what is happening as the climate warms. The United Nations marked 2025 to 2034 as the Decade of Action for Cryospheric Sciences.",
-        "Science matters, but so does helping young people understand nature. When young minds connect with a place like the Bayi Glacier, they may find their own reasons to act. A small seed of curiosity can grow into a lasting wish to protect glaciers."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-22T01:32:19.084Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-22/2026-11-22-b2a7e0.webp",
-      "alt": "层叠的灰白冰体切面与远处浅灰山脊轮廓",
-      "caption": "高山冰川的层叠切面",
-      "kind": "editorial"
     }
   }
 ]
