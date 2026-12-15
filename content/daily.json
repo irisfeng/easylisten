@@ -1,5 +1,231 @@
 [
   {
+    "slug": "2026-12-16-58b26c",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "广西这些小学把走廊和田埂变成运动场，孩子不用再等一块大操场",
+    "category": "living",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-16",
+    "intro": "操场不大、课间很短，广西几所小学把运动搬到了田埂、走廊和楼梯间。",
+    "paragraphs": [
+      "学校操场不够大，课间时间又有限，怎么让孩子每天都动起来？新华社记者近期在广西多地蹲点调研，看到了一些不一样的办法。先说一个背景：近期印发的《关于深入推进基础教育高质量发展的意见》提出，全面实行中小学生每天一节体育课，综合体育活动时间不低于2小时，普遍开展班级赛、年级赛等全员性体育比赛活动，增加学生户外活动时间。政策落到校园里，绕不开一个现实问题，就是场地。记者调研发现，不少中小学校正从提高运动场地利用率、解锁更多运动新玩法、借助科技赋能等角度，用心充实学生每日运动时光。",
+      "在农村，有学校干脆向大自然要空间。玉林市兴业县葵阳镇泉江小学结合农时农事，把运动场地搬到了田间地头：田间越野跑，户外放风筝，还有油菜花田旁边的拔河比赛。在广西兴业县葵阳镇一处油菜花田边，泉江小学的学生们在进行拔河比赛；在一处待耕种的农田，学生们在进行越野接力赛。阳光下、微风里，尽是学生运动的身影。",
+      "场地小的学校，则在时间上做文章。柳州市壶西小学学校把政策落细落地，每天1节40分钟体育课，上午30分钟室外“润武砺志”大课间，下午30分钟室内“润心雅韵”武术大课间，以及每天两次各15分钟微运动课间。依托边角场地等“微空间”，让每个孩子都能走出教室、动起来。",
+      "北海市海城区第七小学则跳出依赖大面积平整操场的传统思路，充分盘活走廊连廊、楼梯间、架空层、校园边角空地等非正式运动空间，构建立体化运动网络。由教学楼走廊连廊改造而成的慢跑道，单段区域可同时容纳40至60名学生开展折返跑等练习；由楼梯间、校园边角闲置区域改造的力量循环站、迷你运动角，每处可容纳20多名学生同时活动。在北海市海城区第七小学，学生们在课间投掷飞镖；在大课间玩“过铁索桥”的游戏。",
+      "为解决场地冲突、减少排队等候等问题，学校安排各年级错峰轮换使用不同点位，依据不同学段（低、中、高）匹配不同场地与运动项目，由体育教师统筹点位分配，班主任、配班教师现场调度，运动项目每周轮换。校长冯涓表示，错峰安排、分区布局、一物多用，不是简单解决场地不足的难题，而是给每一个孩子保留自在舒展的余地，让有限的空间生长出无限的欢乐，让运动不必等待宽敞的赛场，转身就能奔赴一场鲜活的锻炼。在百色市右江区实验小学，学生们在课间玩跳房。",
+      "从田埂到走廊，从楼梯间到架空层，这些学校没有等着建出一块大操场，而是把手里的空间和时间重新排了一遍。"
+    ],
+    "topics": [
+      "健康与医学",
+      "出行与旅行",
+      "食物与日常"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "新华体育",
+      "region": "mainland",
+      "url": "https://www.news.cn/sports/20261214/5a2ef3fecd6c459c95d735a6c4466ab5/c.html",
+      "originalTitle": "追光丨田间能跑、操场能爬，广西校园体育为啥不重样",
+      "publishedAt": "2026-12-14T16:14:36+08:00",
+      "retrievedAt": "2026-12-15T21:29:09.463Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:29:08.088Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Making Room to Move: How Guangxi Schools Get Kids Active",
+      "intro": "In Guangxi, schools are finding creative ways to help students move every day.",
+      "paragraphs": [
+        "China has issued a new guideline for basic education. It calls for students to have one PE class every day. It also says their total physical activity should reach at least two hours. Schools are encouraged to hold class and grade competitions that include everyone. They should also give students more time outdoors.",
+        "Xinhua reporters visited schools in several parts of Guangxi. They found that many schools are using their space in clever ways. Some rural schools do not have large playgrounds, so they turn to nature. At Quanjiang Primary School in Xingye County, sports move to the fields with the farming season. Students go for trail runs, fly kites, and play tug-of-war beside rapeseed flowers.",
+        "Hushu Primary School in Liuzhou has a 40-minute PE class every day. It also has a 30-minute outdoor 'Run-Wu-Li-Zhi' break in the morning. In the afternoon, there is a 30-minute indoor 'Run-Xin-Ya-Yun' martial arts break. Two 15-minute micro-exercise breaks fill the rest of the day. These activities use small spaces so every child can leave the classroom and move.",
+        "Beihai Haicheng District No. 7 Primary School does not depend on one large flat playground. Instead, it uses corridors, stairwells, open ground-floor areas, and unused corners. A corridor has been turned into a slow running track. One section can hold 40 to 60 students at the same time. Stairwells and corners have become strength stations and mini sports corners. Each can hold more than 20 students at once.",
+        "To avoid conflicts over space and long waits, the school rotates grades and activity spots. Different age groups use different areas and sports. PE teachers assign the spots. Class teachers and other teachers help direct students on site. Activities change every week. Principal Feng Juan says this is not just about solving a space problem. It gives every child room to stretch and enjoy movement. Exercise does not need to wait for a large field.",
+        "At Baise Youjiang District Experimental Primary School, students play hopscotch during break time."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:33:59.607Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-16-6576ec",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "太阳能电池板下面种番茄，作物和工人都更凉快",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-16",
+    "intro": "一项新模型把电池板、土壤、作物和空气放在一起算，发现同一片地可以既发电，又给番茄和农场工人降温。",
+    "paragraphs": [
+      "一块地，究竟该用来发电，还是用来种粮食？太阳能电池板预计到2050年将成为主导的能源来源，可它们往往装在本来能种庄稼的土地上。于是有人提出“农光互补”：让作物长在电池板的下方或周围，实现土地高效利用。过去的研究大多只关注某一方面，例如光照条件或作物生长，而未能充分考虑微气候、作物类型、光照和电池板类型之间的复杂相互作用。",
+      "Hosseini等人在《地球系统模型进展杂志》（Journal of Advances in Modeling Earth Systems, JAMES）上提出了一种新模型。该模型通过追踪能量、动量和物质在农光互补系统中的流动，模拟了太阳能电池板、作物、土壤、空气与水分运动以及二氧化碳吸收之间的相互作用。研究人员利用农光互补实地数据检验模型，包括在加利福尼亚州戴维斯市测得的叶片温度数据和在明尼苏达州芝加哥市测得的土壤温度数据。随后，他们将该模型应用于一个假想的农光互补番茄农场，使用了新泽西州普林斯顿市一个炎热潮湿天气日的气象数据。普林斯顿所在的美国中大西洋地区人口稠密，对粮食和能源的需求均十分巨大。",
+      "与露天种植的番茄相比，种植在太阳能电池板下方的番茄，其叶片温度在全天平均低了1.84°C，而在午后高温时段最高低了7.56°C，这使得因蒸散作用导致的水分流失减少了22.4%。尽管模拟作物获得的日照时间减少了47%，但其碳吸收量仅下降了31%。这表明，较温和的环境条件减轻了热应激，从而部分抵消了遮荫增加带来的负面影响。",
+      "与安装在裸露土壤上的光伏板相比，这些光伏板在白天的温度低了5.6°C，从而挽回了约15%因高温而损失的发电效率。在工作时段，人体体感平均温度降低了4.46°C，这意味着该模式能为农场工人带来显著的职业健康与安全益处。",
+      "研究人员指出，该模型可用于评估农光互补（agrivoltaic）农场的效益，以及分析其他气候条件与作物组合的适用性。需要说明的是，这是一项基于模型的模拟研究，并非长期实地观测结果。"
+    ],
+    "topics": [
+      "气候与能源",
+      "农业与生态"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Eos Earth & Space Science",
+      "region": "international",
+      "url": "https://eos.org/research-spotlights/solar-panels-can-cool-crops-and-workers-chinese",
+      "originalTitle": "太阳能电池板既能为作物降温，也能为工人降温",
+      "publishedAt": "Tue, 15 Dec 2026 14:06:28 +0000",
+      "retrievedAt": "2026-12-15T21:29:48.777Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:29:46.219Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Solar Panels That Cool Crops and Workers",
+      "intro": "A new computer model simulates an agrivoltaic system where solar panels and crops share the same land. It finds cooling effects on tomato leaves, photovoltaic panels, and farm workers.",
+      "paragraphs": [
+        "Agrivoltaics means growing crops under or around solar panels on the same land. A new model shows this setup cools both crops and farm workers.",
+        "Solar power is expected to become the dominant energy source by 2050. Large solar farms often use land that could grow food. Agrivoltaics aims to solve that by combining farming and clean energy. Past studies found solar panels shade crops and increase soil moisture. Most research looked at only one factor — like light or crop growth — not how microclimate, crop type, light, and panel type all interact.",
+        "Hosseini et al. proposed a new model published in the Journal of Advances in Modeling Earth Systems (JAMES). It simulates energy, momentum, and mass flow among solar panels, crops, soil, air, water movement, and CO₂ absorption. Researchers tested it using leaf temperature data from Davis, California. They also used soil temperature data from Minnesota. Then they applied it to a hypothetical tomato farm in Princeton, New Jersey. They used weather data from one hot, humid day there.",
+        "Tomatoes under panels had leaf temperatures 1.84°C lower on average than open-field tomatoes. In the afternoon, the difference peaked at 7.56°C. This reduced water loss from evapotranspiration by 22.4%. Sunlight dropped by 47%. Carbon uptake fell by only 31%. Milder conditions eased heat stress. That partly offset the shading effect.",
+        "The panels ran 5.6°C cooler than those over bare soil. That recovered about 15% of electricity efficiency lost to high temperatures. During work hours, human perceived temperature dropped by 4.46°C on average. This is a significant occupational health and safety benefit. The model can assess agrivoltaic benefits for other crops, climates, and panel configurations."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:34:50.480Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-16/2026-12-16-6576ec.webp",
+      "alt": "太阳能电池板下种植番茄的农田插图",
+      "caption": "同一片土地，发电与种植并行。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-16-572c41",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "张颐武：当下戏剧何以承载并重构中国精神？",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-16",
+    "intro": "北京大学教授张颐武在《中国新闻》报撰文，谈剧场为什么重新回到中国人的文化生活里。",
+    "paragraphs": [
+      "近年来，中国戏剧市场出现了一批叫好又叫座的精品剧目：舞剧《只此青绿》《红楼梦》《咏春》《永不消逝的电波》，越剧《新龙门客栈》、话剧《人世间》……演出场次持续增长，剧目供给日益密集，重点演出往往一票难求。近十余年来，剧场在中国人的文化生活中重新获得了显著的位置。全国政协委员、民进中央常委、北京大学中文系教授张颐武近日在《中国新闻》报以《当下戏剧与中国精神》为题刊文，讲述人们何以在剧场里看见同一个中国。",
+      "最常见的解释是‘文化消费变多了’。张颐武认为，这一现象不宜仅仅理解为文化消费的扩容。它更接近于一种文化症候：当社会的物质积累达到相当水平后，精神生活的重心便会从‘获取’转向‘辨认’，即重新确认自身的历史来路、价值秩序与……",
+      "他把这个变化概括成一句话：当社会的物质积累达到相当水平以后，精神生活的重心就会从‘获取’转向‘辨认’。获取，是不断地拿到新东西，看得更多，走得更远。辨认，是把已经有的东西重新看清楚，确认自己从哪里来，靠什么样的价值次序生活。",
+      "这个说法其实不难懂。就像一个孩子长大，小时候最想要的是新玩具、新书；等手里的东西多了，反而会开始问：我为什么喜欢这些，我到底喜欢什么。一个社会也是这样，物质积累到一定厚度，就会想弄明白自己是谁。",
+      "剧场为什么适合做这件事？在文章里，张颐武用一句话概括了它：人们在剧场里看见同一个中国。一批批剧目被写出来、排出来、演出来，观众坐在同一个空间里，看同一场演出。这种一起看见，本身就是辨认。",
+      "下次你走进剧场，除了看戏，还可以多留意一件事：让你心里一动的那一下，也许不只是因为好看，而是你在那里认出了什么。这个问题，适合留到散场的路上，慢慢想。"
+    ],
+    "topics": [
+      "中国戏剧",
+      "舞台艺术与社会心理"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749168.shtml",
+      "originalTitle": "张颐武：当下戏剧何以承载并重构中国精神？",
+      "publishedAt": "Tue, 15 Dec 2026 18:08:31 +0800",
+      "retrievedAt": "2026-12-15T21:30:36.326Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:30:28.322Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-16-how-indiana-businesses-got-republicans-and-democ",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "印第安纳的企业主，如何推动两党一起限制医院价格",
+    "category": "living",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-16",
+    "intro": "在美国印第安纳州，企业主受够了年年上涨的医疗费用，请州政府出手限制医院收费；共和党和民主党一起通过了十多条法案，其中一条威胁要取消大型医院系统的免税资格。",
+    "paragraphs": [
+      "在美国印第安纳州，有一家叫君主饮料（Monarch Beverage）的公司。它是全州最大的啤酒和葡萄酒分销商，鼎盛时每天要把大约五万箱啤酒送到各地零售商手里，雇了七百多名员工。公司账本上大部分数字都算得清，只有一项怎么都控制不住，那就是员工的医疗保险。公司提高保费，让员工自己多掏钱，还收紧了配偶的医保范围，都没有用。前首席执行官菲尔·特里说，他不喜欢公司对员工做的这些事，也觉得企业很无力。所以，当一群印第安纳企业主请求州政府限制医疗价格时，他很愿意加入。",
+      "企业主通常不希望政府去管私营行业。但在印第安纳这个共和党占绝对优势的州，他们主动请政府出手。从2017年起，印第安纳雇主论坛这家主要商业团体做了一系列研究，发现该州医院价格位居全国前列。其中一项研究显示，印第安纳的价格超过了纽约、马萨诸塞和科罗拉多，而这里的生活成本并不高。参与组织研究的格洛丽亚·萨奇德夫说，她一直想不通，一个中西部的州，医院价格怎么会挤进全国前十。她现在在共和党州长迈克·布朗（Mike Braun）手下担任州卫生部长。",
+      "医院价格高的一个背景，是医院本身越来越大。多年来，大型医疗系统不断买下小型医疗中心、医生诊所和其它医疗机构，长成每年营收以十亿美元计的大集团，比如阿森松（Ascension）、社区健康网络（Community Health Network）、方济各会健康（Franciscan Health）、印第安纳大学健康（Indiana University Health）和帕克维尤健康（Parkview Health）。医院方面不认同这些价格报告。印第安纳医院协会主席斯科特·蒂特尔说，一个州一个样，把商业保险价格拿来直接对比很难；商业价格也不能说明医院财务的全貌，因为医院还要看政府项目如医疗补助（Medicaid）的支付标准。他还把矛头指向保险公司，说付费方也该坐到谈判桌前。但价格数据对企业主来说是可信的。全球发动机制造商康明斯（Cummins）在多个州都有员工，它比较后发现，印第安纳的医疗成本确实更高。公司的游说者劳伦斯·麦考马克说，州里为吸引企业做了很多，而高昂的医疗成本可能正在抵消这些努力。",
+      "在州议会，这些警告点燃了行动。过去几届会议，两党议员通过了十多条法案，加强医疗行业监管。他们要求医院公开价格；禁止那些让医生难以离开大医院系统的竞业限制条款；给州总检察长更多审查医疗合并的权力；整治保险公司要求病人先获批准才能接受治疗的做法（即‘事先授权’）；还要求药品福利管理者披露更多数据。最难的仗是跟医院打的。参与推动限制医院价格的前共和党州议员马特·贝尔说，医院在许多地方都是社区最大的雇主，董事会里坐的往往就是当地商界的人物。他说还有一道障碍是观念：他们得先反驳‘共和党不做这种事’的说法。",
+      "来自韦恩堡的共和党州议员马丁·卡博（Martin Carbaugh）是一名保险代理人。他说自己被选民和客户的抱怨淹没了：有客户说，去年做个X光几乎不花钱，今年要一百一十美元，到底发生了什么。他说，越来越多立场偏右的选民在说，那就请政府想想办法吧。卡博参与起草了2025年的一部关键法律：如果印第安纳最大的几家医院系统达不到州政府设定的价格上限，就可能失去免税资格。曾和多个州合作设计控费方案的顾问迈克尔·贝利特说，这是一种全新的做法，拉的是另一个杠杆；而且一个共和党占优势的州愿意这么做，本身就很不寻常。佛蒙特、华盛顿和新墨西哥等州也设了自己的价格上限。卡博说，他得到的感谢比批评多，人们说，终于有人去管那些大医院系统了。",
+      "美国不同政治立场的人，对政府限制医院和药企可以收多少钱，都表现出开放态度。正如报道指出：‘美国人跨越政治光谱，对政府限制医院和制药公司收费持开放态度。’也许，当一个州的工厂主和普通家庭的账单指向同一个问题时，政治上那道很难跨过的界线，就有了移动的可能。"
+    ],
+    "topics": [
+      "健康与医学",
+      "经济与商业"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "NPR Health",
+      "region": "international",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+      "originalTitle": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "publishedAt": "Tue, 15 Dec 2026 05:00:00 -0500",
+      "retrievedAt": "2026-12-15T21:33:25.169Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-15T21:33:20.653Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-15-scientists-say-habitat",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "科学家说：栖息地不是整片森林，而是生物实际生活的地方",
@@ -3200,243 +3426,6 @@
         "correctionCount": 8,
         "attempts": 1
       }
-    }
-  },
-  {
-    "slug": "2026-11-25-8c5be8",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "世界帆联在青岛开年会，会场外办起非遗体验和艺术展",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-25",
-    "intro": "一场讨论奥运会帆船项目的国际会议，为什么同时在会场外办起了非遗体验和艺术展？",
-    "paragraphs": [
-      "近日，2026年世界帆船联合会年会在青岛举行，其间来自世界各地的数百名帆船界代表围绕2032年布里斯班奥运会帆船项目设置、残疾人帆船分级规则及可持续发展议程展开讨论。",
-      "会场之外，“没有议程表”的对话也在同步发生：11项胶东非遗与传统手工艺引得嘉宾驻足体验，市民队伍献上传统武术与健身气功展演，“航行之美”航海文化艺术展搭起中西丹青与海洋美学交流的平台。",
-      "对于高度依赖水域、气象与器材的帆船运动而言，观赏门槛与参与成本制约着大众普及，如何让更多人从“看比赛”走向“懂帆船、近海洋”，成为世界帆船界必须破解的课题。今年初，世界帆船联合会成立首个文化与艺术委员会，将保护、弘扬帆船文化、艺术与遗产纳入常设治理架构。世界帆联首席执行官大卫·格雷汉姆说：“成立这一委员会，正是为了加强帆船运动与文化艺术的结合，进一步提升这项运动的全球知名度。”这一探索也呼应了现代奥林匹克运动长期倡导的理念——《奥林匹克宪章》明确提出将体育与文化和教育融为一体。百余年前顾拜旦复兴现代奥林匹克运动时，便力推艺术与体育相融。",
-      "在青岛国际会议中心民俗展示区，代表与外宾们尝试剪纸、糖画，触摸螺钿纹样，借助手势与翻译交流心得。对于常年与风浪打交道的航海人而言，语言隔阂在共同的自然感知中消融，人们从“向海而生、依海造物”的民间技艺里读懂海滨城市的生活智慧。登台展演的中国武术与健身气功，则以身心调和的东方哲思，呼应着帆船“顺应自然、与风浪协奏”的精神内核。“航行之美”航海文化艺术展厅呈现出跨越东西方的艺术共创。展览沿“溯源—观物—对话—创新—在场—共航未来”动线展开，融合国画、油画、水墨精品与数字艺术，展现东方航海美学。徐悲鸿长孙、徐悲鸿艺术馆馆长徐小阳题写“一马当先”“马到成功”，齐白石孙女、齐派艺术第三代传人齐慧娟创作墨虾等水墨画作赠予世界帆联；世界帆联副主席科琳·米格海恩以青岛海图为底作画，回赠组委会。世界帆联主席李全海表示，艺术家们将中国传统艺术与体育有机结合，丰富了年会内涵，加深了中外帆船界的理解。格雷汉姆也表示“已观赏过多次”，盛赞中国文化与帆船运动交融的感染力。",
-      "自2008年北京奥运会帆船比赛在浮山湾留下被业界誉为“青岛模式”的办赛经验以来，这座城市没有让奥运场馆止步于“打卡地”——连续20年牵手克利伯环球帆船赛并承建国际赛事标准远洋大帆船，创办“远东杯”、城市俱乐部国际帆船赛等20余项自主品牌赛事，走出郭川、宋坤、徐京坤等航海领军人物，2006年启动“帆船进校园”至今命名114所帆船特色学校、32所特色示范学校，累计培训青少年超11万人次。",
-      "海风掠过浮山湾，点点白帆与岸上的笔墨、匠心彼此映照。现代体育锚定人文价值与文化连接，世界帆船运动从青岛扬起的，不仅是一届年会的风帆，更是一条通往更广阔公共视野与文明互鉴的远航之路。"
-    ],
-    "topics": [
-      "体育",
-      "艺术与设计",
-      "文化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "新华体育",
-      "region": "mainland",
-      "url": "https://www.news.cn/sports/20261124/29511a3dc3624ad1add17095f69e2360/c.html",
-      "originalTitle": "体育可以有更丰富的文化表达——世界帆联青岛年会观察",
-      "publishedAt": "2026-11-24T17:20:52+08:00",
-      "retrievedAt": "2026-11-25T05:01:47.927Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T05:01:44.177Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Sailing Beyond the Race: Inside the World Sailing Conference in Qingdao",
-      "intro": "A World Sailing conference in Qingdao talked about Olympic rules inside its meeting rooms. It also celebrated paper cutting, martial arts and ink painting just outside them.",
-      "paragraphs": [
-        "The 2026 World Sailing annual conference took place in Qingdao. Hundreds of sailing representatives from around the world attended. They discussed sailing events for the Brisbane 2032 Olympics. They reviewed classification rules for para sailing. They debated sustainability on the sailing agenda.",
-        "Outside the meeting rooms, an unstructured cultural exchange unfolded. Eleven Jiaodong intangible cultural heritage items and traditional crafts drew guests to try paper cutting and sugar painting. Local residents performed traditional martial arts and fitness qigong. The 'Beauty of Sailing' nautical art exhibition brought together Chinese and Western painting and digital art.",
-        "World Sailing established its first Culture and Art Committee earlier this year. Chief Executive David Graham said its purpose is to strengthen the link between sailing and culture and art. This aligns with the Olympic Charter. The Charter states sport must be united with culture and education. Over a century ago, Pierre de Coubertin advocated integrating art and sport.",
-        "At the Qingdao exhibition, Xu Xiaoyang inscribed 'One Horse Leads the Way' and 'Success Upon Arrival'. He is the grandson of Xu Beihong and director of the Xu Beihong Art Museum. Qi Huijuan created ink-shrimp paintings as gifts to World Sailing. She is the granddaughter of Qi Baishi and third-generation inheritor of the Qi School. World Sailing Vice President Corinne Miggheen painted on a Qingdao sea chart. She presented it to the organizing committee.",
-        "Qingdao hosted the 2008 Beijing Olympic sailing events in Fushan Bay. Since then, it has maintained active use of Olympic venues. It has partnered with the Clipper Round the World Yacht Race for 20 years. It built international-standard offshore yachts. It launched over 20 homegrown sailing events. It has produced sailors including Guo Chuan, Song Kun, and Xu Jingkun. Since 2006, the 'Sailing into Schools' program has named 114 sailing-specialty schools. It has named 32 model schools. More than 110,000 young people have been trained.",
-        "The exhibition included Xu Lijia’s signed award suit from the 2012 London Olympics. On August 6, 2012, she won gold in the women’s Laser Radial class. She scored 35 points. Her victory opened a new chapter for Chinese and Asian Olympic sailing."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T05:08:02.942Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-25/2026-11-25-8c5be8.webp",
-      "alt": "冷灰纸面上帆船剪影与剪纸织物纹样色块并置。",
-      "caption": "会场内外，帆影与手艺相遇。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-25-this-group-of-seamstresses-mends-shirts-to-make",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "缝纫志愿者给衬衫缝上拉链，帮助癌症患者更舒适地接受化疗",
-    "category": "living",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-25",
-    "intro": "在俄亥俄州及美国其他州，一群缝纫志愿者把捐来的T恤改成胸前带拉链的款式，帮助癌症患者更舒适地接受化疗。",
-    "paragraphs": [
-      "化疗可以很漫长，也很难熬——治疗本身、副作用、不确定性，都让人身心俱疲。连换衣服这样的小事，也可能变成巨大负担。有些患者需要通过埋在胸口皮肤下的输液港接受化疗，普通T恤没有开口，他们只能脱下自己的衣服，换上病号服，治疗结束再一件件穿回去。在俄亥俄州及美国其他州，一群会踩缝纫机的志愿者想解决这件小事。",
-      "事情从2018年开始。帕特·科克伦的朋友丹尼斯·西格要做化疗，他告诉科克伦：自己不想穿病号服——人本来就冷，还要脱衣服，治疗完再全部穿回去。科克伦是个有经验的裁缝，她为西格做了三件T恤，在胸前横着缝上一条拉链，方便护士接触输液港。西格穿着这三件衣服去了每一次化疗。后来他回来说：‘护士们想问你，能不能也给我们做一些？’",
-      "科克伦叫上朋友一起做。如今，这个志愿团体每年收到约7000件新捐来的T恤，并将它们改造成‘化疗友好型’衬衫。她们自称‘缝纫帮’（Gangstresses），科克伦喜欢这样称呼伙伴们。除俄亥俄州外，佛罗里达、威斯康星、印第安纳和北卡罗来纳州也已形成类似志愿小组。",
-      "每隔几个月，科克伦家那间颜色鲜亮的手工房就变成教室，她管它叫‘拉链学校’。帕蒂·卢瑟从俄亥俄中部开车一小时来学习：拉链要缝好、熨平，但顶端要留一小段不缝。科克伦还建议在拉链齿下方加一层柔软的泳衣面料，因为许多患者皮肤变得敏感。卢瑟把学到的方法带回自己教堂，成立了新小组。就这样，科克伦教一个人，那个人再教下一个人，队伍逐渐扩大。",
-      "做好的T恤由志愿者送到癌症治疗中心，由护士分发给患者。每件衣服里都附有一张手写卡片，写着缝制者的名字。希拉·森内特的丈夫丹收到过一件简单的蓝色T恤。她说：‘输液中心里能让人高兴的事不多（笑声），但那件衬衫真让丹那天心情很好。’丹在2023年因癌症去世，但希拉说，她一直记得那件衬衫如何让他在笑容稀缺的时候露出微笑——‘你相信我，那件衬衫每次化疗前都得洗干净、准备好（笑声）。他简直把它穿到不能再穿了。’",
-      "科克伦的缝纫机旁放着一张照片：丹尼斯·西格穿着一件带拉链的图案T恤，笑得很开。他在2019年去世。科克伦说，有时候某个尺码的衬衫快用完了，几天或一周内，新衣服就会寄到。‘这就是我想说的全部。’她仍坚持每周缝纫——一次缝一条拉链，把衣服变成安慰，让患者在接受治疗的几个小时里，还能穿着属于自己的衣服。"
-    ],
-    "topics": [
-      "健康与医学",
-      "心理与情绪"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "NPR Health",
-      "region": "international",
-      "url": "https://www.npr.org/2026/11/24/nx-s1-6044239-e1/this-group-of-seamstresses-mends-shirts-to-make-chemo-easier-for-cancer-patients",
-      "originalTitle": "This group of seamstresses mends shirts to make chemo easier for cancer patients",
-      "publishedAt": "Tue, 24 Nov 2026 16:19:27 -0500",
-      "retrievedAt": "2026-11-25T05:04:46.901Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T05:04:43.404Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-24-the-incredible-elegant-dna-repair-system-makes-g",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "DNA每天都会损坏，细胞自带的修复系统让基因编辑成为可能",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-24",
-    "intro": "DNA是生命的说明书，却是一本天天摊在灶台上、天天被弄脏的说明书，细胞必须一边使用它，一边修补它。",
-    "paragraphs": [
-      "如果把DNA想成一本菜谱，它绝不是锁在玻璃柜里的珍藏本，而是摊在厨房台面上、一日三餐都要翻的那一本。油点会溅上去，纸页甚至会被撕破。细胞里的DNA正是如此。它装着建造一个细胞、维持一个身体所需要的全部信息，却一直暴露在伤害之中。科隆大学的分子生物学家比约恩·舒马赫估计，有些细胞一天之内会经历多达十万次DNA损伤。他说：‘DNA损伤 occurs all the time’；‘Damage to the DNA is the default’。",
-      "要理解DNA为什么这么容易受伤，得先看它的结构。大部分DNA被紧紧缠在蛋白质上，打包成染色体。如果把双螺旋解开，你会看到一架由核苷酸搭成的梯子。四种核苷酸分别写作A、T、G、C，一条链上的每个字母，在对面那条链上都有一个固定的搭档，A配T，G配C。梯子的横档靠相对微弱、可以拆开的化学键连在一起，所以双螺旋能像拉链一样打开又合上。酶要读它、复制它，必须真的伸出手去碰它、改它。萨塞克斯大学的分子生物学家佩妮·耶戈说：‘DNA has all that clever structure to it, to enable it to come apart and replicate’；‘a consequence of [that structure] is that it’s sensitive to damage, and unlike proteins or RNA, it actually matters if it gets damaged’。纪念斯隆-凯特琳癌症中心的玛丽亚·亚辛说：‘DNA is a working molecule’；‘so just by its nature, DNA is going to be subject to chemical forces that will modify it’。",
-      "针对不同程度的损伤，细胞有不同的修法。如果只是某一个碱基出了问题，酶会把这个坏掉的分子从链上取下来，换上一个完好的，这叫碱基切除修复。如果紫外线或者致癌化学物质让相邻的两个碱基粘在一起，DNA骨架鼓起一块，酶就会剪掉这一小段，再照着对面那条互补链把缺口补上，这叫核苷酸切除修复。",
-      "最严重的一种是双链断裂。两条链同时断开，基因组被切成两截，两边的信息都可能丢失。这时细胞会启动一整套损伤应答，由五百多种蛋白质组成的网络先赶去稳住断口，同时暂时叫停DNA复制和RNA转录，免得细胞照着错误的代码干活。实在危险时，细胞宁可选择自我毁灭，也不愿把严重的突变传下去。不过大多数断裂还是能修好，靠的是两条主要路径。一条叫非同源末端连接，简单直接，人体细胞用得更多：把断口清理干净、修齐，然后接回去。代价是会永久丢掉一些核苷酸，也可能因此产生突变。另一条叫同源重组，精确得多，但只在细胞分裂的那个短暂窗口里可用。那时DNA已经复制完毕，细胞还没分开，细胞核里每条染色体都有两个一模一样的副本，也就是姐妹染色单体。如果断裂正好发生在这段时间，丢失的代码可以从没损坏的那一份里照抄回来。耶戈形容说：‘One is beautiful in its simplicity’；‘the other one is just as beautiful or elegant in its complexity’。",
-      "同源重组的精确程度高到科学家直接把它拿来用。1994年，亚辛的团队在小鼠基因组里故意制造了一处双链断裂，同时送进一段带着新基因的DNA，两端的序列专门设计成能引导细胞用同源重组把它缝进去。结果新基因确实被装进了断裂发生的位置。原文明确指出：‘In 1994, Maria Jasin’s team first showed that intentionally introducing a double-strand break could compel DNA to repair the injury with an introduced gene sequence’；‘Indeed, the new gene was added to the existing DNA sequence right where the strand had been broken’。基因编辑之所以行得通，并不是因为人类凭空造出了一把剪刀，而是因为细胞本来就有识别损伤、剪掉坏处、再补上新代码的本事。今天用来研究基因功能、尝试治疗遗传病的编辑技术，都建立在这套天然机制之上。",
-      "回到那本菜谱。溅上的汤汁可以擦掉，撕破的纸页可以粘回去，有时候一抹污渍遮住了某个奇怪的配料，反而让这道菜变得更好。四亿年来，生命就是靠这套修补机制，把同一份说明书一代代传了下来。"
-    ],
-    "topics": [
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-      "originalTitle": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-      "publishedAt": "Mon, 23 Nov 2026 15:27:11 +0000",
-      "retrievedAt": "2026-11-24T05:26:33.409Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-24T05:26:29.260Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "DNA's Repair Crew Makes Gene Editing Possible",
-      "intro": "Today we look at why DNA needs constant repair and how those natural repair tools make gene editing possible.",
-      "paragraphs": [
-        "Imagine a cookbook that is always open in a busy kitchen. It gets splattered, and sometimes a page tears. DNA is a little like that. It holds the instructions for life, but it is not locked away. Cells must open and use it all the time. That makes DNA vulnerable to damage from cell chemistry, sunlight, X-rays, alcohol, and pesticides.",
-        "Molecular biologist Björn Schumacher estimates that some cells suffer up to 100,000 DNA damage events each day. He calls damage the default. A small injury can change a base in the DNA code. Worse, a double-strand break can cut the DNA molecule in two. Such damage can make cells malfunction, die, or become cancerous.",
-        "Cells fight back with repair systems that recognize and replace faulty DNA. Schumacher says stable genetic information cannot exist without DNA repair. For a single damaged base, enzymes remove the bad piece and put in a healthy one. For bulky distortions, enzymes cut out a larger chunk and use the opposite strand as a template. These processes are called base excision repair and nucleotide excision repair.",
-        "A double-strand break is the most serious injury. It can cause a dangerous loss of information. The cell sends in a network of more than 500 proteins. They stabilize the broken ends and pause DNA copying and reading. Cells can repair most breaks in two main ways. One is simpler and more common in human cells, though it may lose a few nucleotides. The other is more accurate and uses an identical sister copy during cell division.",
-        "The accurate pathway is called homologous recombination. In 1994, Maria Jasin's team tested it in mice. They made a deliberate double-strand break and supplied a new gene. The cell stitched the gene into the broken spot. That showed scientists could use natural repair for gene editing. Today, gene editing still depends on the elegant repair systems that keep life going."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-24T05:32:00.789Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-24/2026-11-24-the-incredible-elegant-dna-repair-system-makes-g.webp",
-      "alt": "摊开的旧书与修补工具，纸张质感冷灰插图",
-      "caption": "一边使用，一边修补。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-24-1c7b84",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "小城肇庆接连办大赛，如何算好“办赛账”",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-24",
-    "intro": "一个周末里，高台跳水世界杯、三项国家级轮滑赛和国足比赛接连上演，肇庆把“办赛账”算到了赛场之外。",
-    "paragraphs": [
-      "11月21日至22日，世界泳联高台跳水世界杯在肇庆举行，来自17个国家和地区的运动员凌空腾跃、挑战极限；同一周末，近2000名轮滑运动员在此角逐三项国家级轮滑赛；几天前，中国男足也是在这里对阵马来西亚和巴林队。接下来，肇庆马拉松、亚洲柔道公开赛还将陆续开赛……诸多高水平体育赛事，接连落地位于粤港澳大湾区西北角的肇庆。这座三线小城，怎么算好这笔“办赛账”？",
-      "近年来，借承办省运会、十五运会等重大赛事之机，肇庆加大场馆建设与改造力度，一批高标准场馆相继投用。其中，2018年竣工的肇庆新区体育中心专业足球场不设田径跑道，成为广东首座专业足球场。专业场地叠加适宜气候，肇庆进入国家队视野。2025年1月，中国女足把年度首期集训放在肇庆；今年1月，中国男足新帅邵佳一上任后的首训也来到这里。截至目前，这片场地先后承接5批次国家队集训。11月的肇庆国际足球邀请赛上，有解说员评价——球迷离球场很近，气氛火爆。",
-      "赛事落幕，场馆不闲。越来越多改造升级后的场馆向市民开放。如今年9月起，位于中心城区的市体育中心体育馆、体育场启动常态化免费、低收费开放。肇庆市文广旅体局副局长刘慧表示，高水平赛事的建设投入，正转化为市民触手可及的健身福利。",
-      "另外，当地在“赛事+”上持续发力，每逢大型赛事开赛前，肇庆多部门联动景区、酒店、餐饮、交通等经营主体推出专属优惠，让观众凭一张票根游一座城。以肇庆国际足球邀请赛为例，球迷凭赛事票根可享七星岩、鼎湖山首道门票5折优惠，以及全市合作酒店专属折扣、特色餐饮礼遇等。对许多省外观众来说，肇庆也许本非旅游首选地，高水平比赛成了他们认识这里的窗口。安徽的张先生表示：“趁着秋假带孩子专程来看国足比赛，顺道打卡山水风光。”湖南球迷丁女士说：“对七星岩印象最深的是一大片落羽杉林，感觉很美。”广东省城市篮球联赛（“粤BA”）、城市足球超级联赛（“粤超”）肇庆队主场比赛期间，当地开通高铁站至赛场的接驳专线，方便周边城市球迷“一下高铁，直奔赛场”，并推出凭赛事票根免费乘坐城区公交、指定时段五折打车等优惠。观众拿着低至8.8元的门票，衔接各类票根优惠，进景区、进街区、进商圈，因赛而来、为景而留。数据显示，截至10月31日，“粤BA”“粤超”联赛期间，通过免票政策进入星湖景区的游客超20万人次，并有效带动景区二次消费。",
-      "“高端赛事引领、特色赛事支撑、基层赛事筑底”，三级赛事体系，让当地市民既能在家门口欣赏高水平比赛，也能参与群众赛事。而随着篮球场、羽毛球场、网球场、匹克球场、五人制足球场等各类公共健身场地陆续投用，“15分钟健身圈”逐渐成形，越来越多人在家门口动起来。",
-      "体育的带动不止于赛场。贵州“村超”全国赛上，来自肇庆的草根球队高要金利诚峻队2025年、2026年两度夺得总冠军。主教练黄友彬说，政府、热心企业和球迷都很支持球队，是一座城、一条心做一件事。“好五金，金利造”随球衣广告曝光，区域五金产业品牌知名度更响亮。当地还与贵州榕江探索“东部制造+西部品牌”合作，开发联名五金工具和体育装备，把赛事关注度引向产业端。在肇庆高新区，一条“制造企业办赛事、赛事反哺制造”的路径也逐步打通。落户在此的广东库旺运动用品有限公司专注生产轮滑鞋等产品，围绕主业，企业携手当地升级轮滑场馆，承办国际级和国家级轮滑赛事，并签约建设国际轮滑中心，重点布局轮滑球训练与赛事承办。赛事带来的关注度，让更多群众关注轮滑、参与轮滑，促进装备销售增长，赛场热度回流制造端。以竞技扬名、以健身惠民、以赛事营城。这座岭南小城正在擦亮“粤港澳大湾区运动之城”的新名片。"
-    ],
-    "topics": [
-      "城市与公共",
-      "体育"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "新华体育",
-      "region": "mainland",
-      "url": "https://www.news.cn/sports/20261124/8d13063891ae4dc1922cc2e3bbd66214/c.html",
-      "originalTitle": "大赛接连落地 小城肇庆如何算好“办赛账”",
-      "publishedAt": "2026-11-24T09:24:44+08:00",
-      "retrievedAt": "2026-11-24T05:28:52.790Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-24T05:28:48.176Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-24/2026-11-24-1c7b84.webp",
-      "alt": "抽象城市街区与体育场几何轮廓插图",
-      "caption": "赛场之外，另有一本账。",
-      "kind": "editorial"
     }
   }
 ]
