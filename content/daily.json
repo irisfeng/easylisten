@@ -1,5 +1,169 @@
 [
   {
+    "slug": "2026-12-17-a-newfound-compound-may-fight-a-deadly-brain-eat",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "深海细菌中的新化合物，在实验室里显示对抗脑食阿米巴感染的潜力",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-17",
+    "intro": "一种来自深海细菌的新化合物，在实验室培养皿中保护人类细胞的效果好于目前治疗脑食阿米巴感染的主要药物，但这仅是初步的体外实验结果。",
+    "paragraphs": [
+      "这项研究由 Science News Explores 报道。研究人员在实验室培养皿中，把一种来自深海细菌的新化合物与脑食阿米巴和人类细胞放在一起测试。实验中，该化合物保护人类细胞的效果好于当前治疗该感染的领先药物。相关结果于10月26日发表在《Marine Drugs》杂志上。",
+      "脑食阿米巴的学名是 _Naegleria fowleri_。它生活在温暖淡水中，游泳时若受污染的水进入鼻腔，可能造成感染；用含阿米巴的水冲洗鼻窦也可能导致感染。_N. fowleri_ 会经鼻腔进入大脑，破坏脑组织。这种感染罕见，美国每年确诊少于10例。但‘它非常悲惨，因为它主要影响儿童’，加州大学圣地亚哥分校微生物学家 Anjan Debnath 表示。大多数感染发生在10至14岁男孩中，可能因年轻人更常在阿米巴滋生的温暖湖泊和池塘中游泳。感染极为凶险：超过97%的感染者在18天内死亡，多数人在感染后约五天死亡，即使接受目前最有效的治疗药物两性霉素B，情况亦然。",
+      "新化合物的发现源于海洋化学家 William Fenical 的深海考察。他在加州拉霍亚斯克里普斯海洋研究所工作，18年多来收集了17500株深海细菌。Debnath 团队随后对这些细菌进行筛选，发现其中一株细菌含有科学界此前未知的化合物，命名为 rutamycin B。在培养皿实验中，rutamycin B 在四小时内将感染增长减少一半以上；而两性霉素B需约四倍时间才能达到同等抑制效果。rutamycin B 似乎攻击为阿米巴提供能量的酶，从而阻断其增殖与扩散能力。",
+      "不过，研究者强调这仅是实验室阶段的结果。Debnath 指出，许多针对 _N. fowleri_ 的潜在疗法在动物实验中失败。主要担忧之一是该化合物是否可能对人体产生伤害。印度班加罗尔 RV 大学微生物学家 Arindam Mitra 指出，在培养皿中研究人体组织时，难以全面评估药物的全部效应；目前也不清楚 rutamycin B 与其他常用于感染患者的药物联用时的相互作用。与此同时，Mitira 提出，提高公众意识——例如避免在温暖淡水中游泳——仍是重要防护手段。‘在隧道尽头，你或许能看到一丝光，但你必须带着那束光前行。’"
+    ],
+    "topics": [
+      "生命与演化",
+      "健康与医学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+      "originalTitle": "A newfound compound may fight a deadly brain-eating amoeba",
+      "publishedAt": "Tue, 15 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-16T21:27:56.276Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-16T21:27:55.445Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "A New Compound Takes On a Brain-Eating Amoeba",
+      "intro": "Scientists have found a compound from deep-sea bacteria that, in lab tests, fought a deadly brain-eating amoeba better than the current treatment.",
+      "paragraphs": [
+        "There is a tiny microbe with a scary nickname: the brain-eating amoeba. It kills nearly everyone it infects within a matter of days. A newfound compound may one day give patients better odds. It comes from deep-sea bacteria. In lab dishes, it protected human cells better than the leading treatment for the amoeba.",
+        "The amoeba's scientific name is Naegleria fowleri. It lives in warm freshwater. Swimmers can get infected when contaminated water gets up their nose. People also get infections from rinsing their sinuses with amoeba-tainted water. N. fowleri travels through the nose to the brain, where it destroys tissue.",
+        "N. fowleri infections are rare. The United States sees fewer than 10 confirmed cases per year. Yet it's very tragic because it mainly affects children. Most brain-eating amoeba infections occur in boys ages 10 to 14. That’s probably because young people are more likely to swim in warm lakes and ponds where the amoeba thrives. More than 97 percent of people who are infected with N. fowleri die within 18 days. Most die around five days after infection. That’s the case even when they get amphotericin B, the best known treatment.",
+        "The new compound is called rutamycin B. A marine chemist named William Fenical collected 17,500 strains of deep-sea bacteria over more than 18 years. Anjan Debnath’s team then screened those bacteria for promising compounds. Researchers shared the findings October 26 in Marine Drugs. In lab dishes, rutamycin B cut the infection’s growth by more than half within four hours. It took amphotericin B about four times as long to slow the infection that much. Rutamycin B appears to attack the enzyme that gives the amoeba its fuel. This halts the amoeba’s ability to multiply and spread in the brain.",
+        "Debnath says the results are promising. But many potential treatments for N. fowleri fail once they are tested in animals. One major concern is whether the compound might harm the human body in some way. The full effects of a drug aren’t easy to see when studying tissue in the lab, notes Arindam Mitra. It’s also unknown how rutamycin B would mix with the other drugs often given to infected patients. For now, experts say people should be aware of the risk of not swimming in warm freshwater. Still, rutamycin B is fodder for hope. As Mitra says, 'you can see a light, maybe, but you have to carry that light.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-16T21:33:37.504Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 27,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-17-the-gaia-telescope-has-produced-a-two-billion-st",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "盖亚望远镜发布迄今最详细的银河系三维星图，涵盖约二十亿颗恒星",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-17",
+    "intro": "欧洲空间局的盖亚空间望远镜已完成使命，其第四次数据发布（DR4）生成了迄今最详细的银河系三维星图，包含约二十亿颗恒星的位置信息，并新发现23个休眠黑洞及数千颗潜在系外行星。",
+    "paragraphs": [
+      "欧洲空间局的‘恒星调查员’望远镜盖亚，刚刚发布了迄今所见最详细的银河系地图，由约二十亿颗恒星在三维空间中的位置构成。盖亚任务已于2025年结束，但仍有大量数据待校准。",
+      "这次发布的新数据代表盖亚11年运行期间全部观测量的一半，总计400太字节信息，涵盖1.5万亿次观测。该数据集被称为DR4（第四次数据发布）。",
+      "随数据发布的还有两张震撼图像：一张是全彩银河系全景图，包含大麦哲伦云和小麦哲伦云（画面右下方的亮斑）；横贯图像中央的是银河系盘面——银河系绝大多数恒星所在区域，中心因恒星密集而更明亮；暗区则反映星际气体与尘埃遮挡了更遥远恒星的光。另一张是‘正向俯视’图，模拟从银河系外部远距离观测的整体形态，直径约十万光年。两张图均呈现超过二十亿颗恒星。",
+      "除提升恒星定位精度外，新数据还揭示23个此前未被识别的‘休眠’黑洞（不吸积周围物质），其中包括目前已知质量最大的一个（37倍太阳质量）和距离地球最近的一个（约650光年）。",
+      "数据中还识别出数千颗潜在系外行星，有助于天文学家理解行星系统的运动、演化规律，以及不同恒星系统在结构上的差异。欧洲空间局科学主任卡萝尔·蒙德尔在声明中表示：‘今天，我们正在实现欧空局及其成员国数十年前构想盖亚时所立下的愿景。这一数据发布将对天文学产生深远影响。’",
+      "目前DR4数据仍在被深入分析；待其全部内涵被充分解读后，盖亚最终完整数据集GR5（即全部观测的带注释总汇）将正式发布。"
+    ],
+    "topics": [
+      "航天与宇宙"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Nautilus",
+      "region": "international",
+      "url": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688/",
+      "originalTitle": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
+      "publishedAt": "Wed, 16 Dec 2026 21:00:00 +0000",
+      "retrievedAt": "2026-12-16T21:28:38.781Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-16T21:28:37.871Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-17/2026-12-17-the-gaia-telescope-has-produced-a-two-billion-st.webp",
+      "alt": "纸面上的银河系三维星图模型，由灰蓝色光点和细线构成。",
+      "caption": "一张以星点与细线构成的银河系三维星图。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-17-1200-800",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "匹克球在中国加速流行，规则和人才成为下一步关键",
+    "category": "culture",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-17",
+    "intro": "今年，匹克球在中国明显升温，赛事、参与人数、消费和制造一起增长；但要从“火”走向“稳”，还要补上规则、人才和制度的基础。",
+    "paragraphs": [
+      "一项运动真正流行，不能只看多少人尝鲜，还要看比赛、场馆和产业链能不能撑住。新华社的报道说，匹克球今年在中国加速流行，已经具备群众基础、赛事供给、消费拉动和制造配套四条‘腿’；但能不能走得远，要看规则、人才和制度这三块‘软基建’能否跟上‘快增长’。",
+      "火的程度先看数字。中国网球协会副秘书长孙文兵介绍，整个2026赛季，中国网球协会官方平台记录的匹克球赛事约1200场，参与人次约30万。另据不完全统计，今年有河南、广西、北京等十个省（区、市）将匹克球列为省级运动会群众项目，第二届全国全民健身大赛也把匹克球列为总决赛规定项目。国家体育总局网球运动管理中心主任白喜林介绍，目前中国经常参与匹克球运动的人数已达800万。国际高水平赛事也办到了中国球迷家门口：PPA亚洲职业匹克球巡回赛今年先后落地澳门、北京、深圳、香港；其中香港大满贯作为全年收官站举行，职业组奖金高达110万美元（约合737万元人民币）。",
+      "它也在连接人和生意。在河南淇县，2026年乡村匹克球联赛历时近两个月，各村利用广场和闲置空地组织趣味赛、擂台赛，乡镇开展片区交流；5月，美国俄勒冈友好匹克球代表团到访江西上犹，曾亲历中美‘乒乓外交’的朱迪·霍夫罗斯特第11次来到中国，她说：‘看到他们彼此微笑，互相理解，一起享受比赛的快乐，这让人心里暖暖的。’消费和制造跟着增长。7月，抖音电商《2026抖音电商轻户外生活消费趋势报告》显示，近四个月平台匹克球销售额同比增长229%，增速高于桨板、皮划艇和充气艇等其他轻户外运动品类。据当地媒体报道，广东东莞已集聚近200家匹克球上下游配套企业，形成从原材料、模具成型、表面工艺到包装物流的产业链；河南给力体育用品有限公司自2024年起全面转型匹克球装备的研发与生产，如今已成长为全国匹克球锦标赛赞助商、河南省匹克球项目运营单位，产品远销欧美及东南亚。",
+      "赛事本身也在找自己的样子。中国匹克球巡回赛（CPC）组委会介绍，今年CPC系列赛事走过百余座城市，参与人次突破20万。面对密集赛事，CPC组委会秘书长宋鸿飞表示，今年的CPC在深化体旅融合、赋能城市推广上深入钻研，通过‘一城一品’增强分站赛的辨识度：井冈山站把红色文化、体育竞技与生态旅游相融合；贵阳站开幕式融入《傩舞苗疆》等民族舞蹈；12月在北京延庆举办的总决赛主题为‘不到长城非好汉，顶峰相见’，组委会为参赛选手定制‘好汉帖’，赛期凭证可免费游览八达岭长城。记者观察到，当前CPC赛事赞助商仍以运动器材品牌为主，但高级别赛事正在吸引不同领域的商业品牌，金融、汽车、快消等行业的参与让赞助结构得以扩展。匹克球专用场地供给仍然有限，但多家场馆反映，一些新建场馆不再以网球场、羽毛球场附带少量匹克球场地的模式为主，匹克球专用场馆占比逐步提升。走高端运营路线的场馆已脱离单纯线上定时出租场地的初级模式，转向为会员用户提供课程、教练与场地等方面的专属服务。李宁作为国内头部运动品牌之一，持续推进匹克球产品工艺与材料迭代，并通过签约运动员、赞助CPC赛事增加曝光。以优拉（JOOLA）为例，2026JOOLA匹克球明星表演赛和2026JOOLA横琴匹克球冠军赛，先后在国家网球中心钻石球场和横琴国际网球中心举行。该品牌如今在中国已有100余家合作及冠名场馆，并通过赞助高校球队、开设线下体验店等方式进入校园和零售场景。",
+      "快增长也带来问题。孙文兵表示，当前匹克球项目发展的‘质’还落后于‘量’，规模快速扩张与规范化供给不足之间的矛盾比较突出。今年初，中国网球协会修订完善匹克球项目管理制度，先后印发相关文件，对赛事积分排名、教练员等级培养和裁判员等级认证管理作出统一规范。据介绍，教练梯队已从2025年的初步建立，转向制度化运行和基层覆盖。全国裁判员总数达到近6300人，该数字在2024年只有约400人。目前，全国已有10个省份成立省级匹克球协会，市级匹克球协会也有200多家。中国网球协会今年在分支机构改革中单设匹克球委员会，负责牵头赛事体系建设、人才培养、标准认证、宣传普及和国际交流，履行规划、协调、服务、管理职能。9月，协会发布首批匹克球器材认证企业名录，认证产品可用于协会各类赛事活动，目前获证企业已达15家。‘认证是服务，不是壁垒。’孙文兵说，在指标设置上，协会既对标项目特点和国际通行要求，又充分考虑国内企业的实际水平，给成长留出空间。协会还对申请企业加强辅导，帮助其达到规定标准。面向2027年，孙文兵表示，协会将继续完善匹克球委员会运行机制，推进教练员培养‘考办分离’，补齐低级别赛事监管短板、规范赛事计划管理、打通校园赛事链条、降低办赛门槛，完善赛事金字塔和后备人才选拔衔接，继续举办高水平国际赛事，常态化开展中美交流活动，积极推动CPC赛事走向国际。"
+    ],
+    "topics": [
+      "匹克球",
+      "体育产业",
+      "赛事经济"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "新华体育",
+      "region": "mainland",
+      "url": "https://www.news.cn/sports/20261216/6bb05a96d9dd4640a525edb21af9452e/c.html",
+      "originalTitle": "大看台｜1200场赛事、800万人“入坑”：匹克球够火，但还不够稳",
+      "publishedAt": "2026-12-16T15:46:09+08:00",
+      "retrievedAt": "2026-12-16T21:30:36.548Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-16T21:30:35.423Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-17/2026-12-17-1200-800.webp",
+      "alt": "纸面上的匹克球场局部，球拍与带孔球静置一角。",
+      "caption": "球拍与球静置在纸面球场的一角。",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-16-58b26c",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "广西这些小学把走廊和田埂变成运动场，孩子不用再等一块大操场",
@@ -3258,171 +3422,6 @@
         "reviewedAt": "2026-11-26T04:31:04.810Z",
         "reviewer": "qwen-plus",
         "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-11-26-how-data-centers-are-driving-a-us-natural-gas-bo",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "AI 数据中心太耗电，美国天然气电厂越建越多",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-26",
-    "intro": "为了给 AI 供电，美国正在新建大量天然气电厂，有些数据中心甚至打算自己建电厂。",
-    "paragraphs": [
-      "先看一个具体的例子。Meta 要在美国路易斯安那州建一座大型数据中心，它的规模扩大了，用电需求也跟着涨。当地电力公司原本计划为它配套建三座天然气发电厂，现在这个数字变成了十座。",
-      "要理解这件事，得先知道美国电网怎么接纳新电厂。想接入电网的电厂，要先进入一份排队名单，等着被批准接入。过去这些年，名单上排得最多的是风电和太阳能电站，因为今天要新建发电能力，它们通常是最便宜的选择。但有些地方变了，变化最明显的是 PJM。它是美国最大的电网运营商，覆盖从伊利诺伊州到华盛顿特区、横跨13个州的部分地区。",
-      "今年八月，PJM 宣布，在这一轮改革后的并网流程中，它一共接受了715个项目，总容量超过200吉瓦。其中接近一半的容量来自天然气电厂。普渡大学机械工程助理教授、能源建模研究者凯文·基尔舍做过一项分析：如果名单上的项目全部建成，PJM 电网里化石燃料的占比会从61%升到67%。天然气本来就是美国最大的电力来源，现在它几乎成了满足暴涨用电需求的默认答案。",
-      "需求从哪里来？很大一部分来自 AI。这种影响已经出现在科技公司自己的排放记录里。Meta 刚发布的2026年可持续发展报告显示，它的排放比上一年增加了45%，涨幅高于谷歌的18%、亚马逊的16%和微软的25%。报告还提到，公司正在‘reevaluating’其2030年实现净零排放的目标。同一份报告里还有一句话值得注意：当电网无法在需要的时间内送出电力时，公司会考虑别的办法，包括建设自己的现场发电设施。",
-      "这正是另一个正在壮大的趋势：数据中心开发商等不及排队，干脆自己建电厂。大型工业设施自备电源并不新鲜，化工厂常常在厂区内建天然气设施来发电和供热，矿山往往地处偏远，也需要离网电源。但数据中心想要的是快。目前美国已经提出了100多个这类离网发电设施，总容量115吉瓦——这比整个加利福尼亚州的用电峰值还要多出一倍以上。其中绝大多数，是2025年初以后才提出的。",
-      "当然还有别的路。风电和太阳能本身不贵，配上电池可以更稳定；还有一种做法叫‘demand flexibility’——在用电高峰时限制从电网取电。但至少到目前为止，证据还在不断累积：美国的 AI 热潮，基本等同于一场天然气热潮。"
-    ],
-    "topics": [
-      "AI 与计算",
-      "气候与能源"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "MIT Technology Review",
-      "region": "international",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "originalTitle": "How data centers are driving a US natural-gas boom",
-      "publishedAt": "Wed, 25 Nov 2026 17:00:00 +0000",
-      "retrievedAt": "2026-11-26T04:32:18.931Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-26T04:32:17.087Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-26/2026-11-26-how-data-centers-are-driving-a-us-natural-gas-bo.webp",
-      "alt": "抽象机柜与电厂烟囱并置、细线相连的冷灰插图",
-      "caption": "算力扩张背后，是新的天然气电厂。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-25-d9f825",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "没有卫星的年代，陈述彭靠想象自己飞在天上，一笔一笔画出中国地形",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-25",
-    "intro": "在没有卫星、没有高空照片的年代，一位地理学家靠想象自己飞在天上，一笔一笔画出了整个中国的地形。",
-    "paragraphs": [
-      "1954年，一本特殊的地图集《中国地形鸟瞰图》在中华书局出版。翻开这本地图集，映入眼帘的不是传统地图上密密麻麻的等高线，而是一幅幅仿佛从高空俯瞰大地的立体画面。山脉、河谷、平原和高原，以直观的方式呈现在纸上。这些逼真、形象的立体地图，全部由一位地理学家手绘而成。在那个年代，还没有人造卫星，他是靠着把自己想象成一只鸟，在脑海中俯瞰山河，再把平面地形资料一点点转化为具有透视感的立体画面。这位地理学家，就是陈述彭。",
-      "这项创作的念头，早在1947年便已萌生。当时，陈述彭因患肾结核刚刚接受右肾切除手术，身体虚弱，经济也十分拮据。可就在这一年，他开始构思绘制一套中国鸟瞰地图。由于连购买毛笔和绘图纸张的钱都没有，他写信向地图学家曾世英求助。曾世英被他的构思打动，资助了8000元作为启动经费。陈述彭仅用一个星期就画出了一幅图。此后，他又坚持多年，终于完成《中国地形鸟瞰图》。",
-      "这本图集出版后，却引起了不小的争议。一些持传统地图观念的同行认为，这种鸟瞰地图违背了惯常的读图习惯，甚至质疑它的科学性。直到1957年人造卫星上天，卫星图像逐渐普及，人们才开始重新理解这种从高空视角认识地球的方式。1998年，美国地理学会授予陈述彭奥·米勒地图科学金质奖章，以表彰他在人造卫星出现之前对鸟瞰地图的开创性探索。不过，手绘鸟瞰图也有它的局限，因为它难以准确表达地形的数量特征和比例关系。如何让地图既看得清地貌，又能准确反映地理信息，成为陈述彭此后持续思考的问题。",
-      "1963年，国家科委向陈述彭提出了一项实际任务：能否利用航空照片，对海南热带资源开发与农业生产基本条件进行考察，调查橡胶林场与公社农田之间的用地矛盾？为此，陈述彭率领多学科科研小组三下海南，开展航空像片系列制图实验。但实验首先遇到了资料难题。当时的航空照片属于军用绝密资料，海南又处于海防前线，要把这些照片带到考察现场用于科研，并不容易。经过多方协调，陈述彭才争取到航空像片，带领团队开展工作。此后，科研人员在海南进行了为期三个月的野外考察。他们将航空照片判读与实地调查结合起来，分析地貌、土壤、植被和土地利用状况，最终编制出微地貌、坡度组合、土壤土质、植被、土地利用和农用地形等六种专题地图。这项实验探索出航空像片系列制图的方法，也为当地农业规划、橡胶种植和热带雨林保护提供了依据。",
-      "1972年，经周恩来总理批示，“陈述彭与朱震达、刘瑞玉组成代表团，参加在墨西哥召开的‘人类与科学’大会。”在会上，他了解到国外遥感技术迅速发展。回国后，1975年，他率先引进美国陆地卫星影像，用于编制全国影像地图。随后，他开始推动遥感技术在实际问题中的应用。1978—1985年，在陈述彭的倡导和组织推动下，全国多家科研院所、高校和有关部门共同开展了云南腾冲遥感综合试验、天津城市环境遥感监测和四川二滩水电站遥感试验。这三次试验被称为中国遥感应用的“三大战役”，推动了遥感技术在资源调查、环境监测和能源开发等领域的应用。1980年，他参与筹建的中国科学院遥感应用研究所正式成立。1984年，他出任资源与环境信息系统国家重点实验室筹建组组长；实验室成立后又担任第一届学术委员会主任，把研究视野拓展到地球信息科学和数字地球。",
-      "陈述彭（1920年2月28日—2008年11月25日），中国共产党优秀党员，中国科学院学部委员（院士），地理学家，地图学家，遥感地学专家。他长期从事地图学、遥感应用和地理信息系统研究，是中国现代地图学、遥感应用和地球信息科学的重要开拓者，带领我国遥感和地理信息系统研究跻身于世界先进行列。"
-    ],
-    "topics": [
-      "历史",
-      "艺术与设计"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/575299.shtm",
-      "originalTitle": "陈述彭：没有卫星的时代，用画笔“俯瞰”中国",
-      "publishedAt": "2026-11-25 08:50",
-      "retrievedAt": "2026-11-25T04:59:59.446Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T04:59:55.390Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Chen Shuopeng: Drawing China from the Sky—Before Satellites Existed",
-      "intro": "Before satellites, one Chinese scientist used only a brush and his imagination to show what Earth looks like from above.",
-      "paragraphs": [
-        "In 1954, a special atlas called 'Bird’s-Eye View of China’s Terrain' was published by Zhonghua Book Company. It did not use dense contour lines like traditional maps. Instead, it showed mountains, valleys, plains, and plateaus as if viewed from high above.",
-        "The geographer behind it was Chen Shuopeng. In that era, there were no artificial satellites. He imagined himself as a bird flying over China. Then he transformed flat topographic data into perspective-rich, lifelike drawings by hand.",
-        "He first conceived this idea in 1947. At that time, he had just undergone right kidney removal due to renal tuberculosis. He was physically weak and financially strained. He could not afford brushes or drawing paper. He wrote to cartographer Zeng Shiyin for help. Zeng was moved and provided 8,000 yuan as startup funding. Chen completed his first drawing in just one week.",
-        "After publication, the atlas sparked controversy. Some peers holding traditional map views believed the bird’s-eye maps violated conventional reading habits and even questioned their scientific validity. Not until 1957—when artificial satellites were launched and satellite imagery became widespread—did people begin to reappreciate this aerial perspective. In 1998, the American Geographical Society awarded Chen the O. M. Miller Gold Medal for Cartographic Science, honoring his pioneering work on bird’s-eye maps before satellites existed.",
-        "Chen recognized the limitations of hand-drawn bird’s-eye maps: they could not accurately express quantitative terrain features or scale relationships. How to make maps both visually clear and scientifically precise became his ongoing concern. In 1963, the State Science and Technology Commission assigned him a practical task: to assess land-use conflicts between rubber plantations and communes in Hainan using aerial photographs. He led a multidisciplinary team on three field trips to Hainan.",
-        "In 1975, he introduced U.S. Landsat satellite imagery to produce China’s national satellite image map. From 1978 to 1985, under Chen’s advocacy and organization, major remote-sensing experiments were conducted in Tengchong (Yunnan), Tianjin, and Ertan (Sichuan). These were called China’s 'Three Major Campaigns' in remote-sensing application. In 1980, he helped found the Institute of Remote Sensing Applications, Chinese Academy of Sciences. In 1984, he became founding head of the State Key Laboratory of Resources and Environmental Information Systems."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T05:06:50.224Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-25/2026-11-25-d9f825.webp",
-      "alt": "冷灰纸面上层叠的手绘等高线地形图，旁有铅笔与描图纸。",
-      "caption": "一笔一笔，把大地画成线。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-25-meet-the-first-new-living-cat-species-described",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "科学家确认百年来第一种新猫科物种，体重约两公斤",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-25",
-    "intro": "一种体重约两公斤、毛皮带斑的小型猫科动物，被确认是此前从未被科学描述过的物种，也是百年来第一例。",
-    "paragraphs": [
-      "爱猫的听众可以留意一下：猫科动物的家族树上，刚刚多出了一根新枝。科学家给这种动物起的学名是 Leopardus tilcayo。它体型细长，毛皮上布满斑点，尾巴上有一圈一圈的环纹。体重只有两公斤左右（约4.4磅），和一只四个月大的家猫差不多重。它是在玻利维亚被发现的，看起来原产于安第斯山脉中部的永加斯森林。",
-      "这项研究发表在十月五日的《Current Biology》（《当代生物学》）上。这是科学家第一次为这种猫命名并正式描述。它也由此成为一百多年来，科学家记录到的第一种新的、仍然生活在野外的猫科物种。上一次出现这样的情况，还是一九二三年描述的乌拉圭潘帕斯猫（Leopardus fasciatus）。对这么小的一种动物来说，它引起的动静可不小，消息很快登上了世界各地媒体的标题。研究团队成员、比利时安特卫普大学的进化生物学家莱斯克罗阿特说：‘我完全没有想到会引来这么大范围的关注。’",
-      "有意思的是，研究团队一开始并没有打算发现新猫。他们想弄清楚的是：虎猫到底有几种。虎猫生活在美洲热带，个子小，彼此长得非常像。于是团队分析了豹猫属（Leopardus）38个物种的遗传信息。他们原本预计虎猫可能是两个种，最多四个种。分析结果却指向五个种，其中一个，在科学记录里从来没有被描述过——就是 L. tilcayo。",
-      "关于这种新猫，目前的数据只来自两个个体。其中一只是雌性，曾在玻利维亚的一处保护区短暂接受过伤病治疗，后来被放回野外。另一只是雄性，至今还住在那个保护区里，名叫Tigrino，大约十岁。他曾经作为家养宠物生活过一年，之后被转到保护区。研究者的同事保拉·诺加莱斯-阿斯卡伦斯在那里见到了Tigrino。她发现，这只猫和当地本该出现的猫长得不太一样。她长期从事猫科动物保护工作，也是国家地理学会探险家，于是给Tigrino做了基因检测，随后把数据分享给了研究团队。",
-      "这项研究提醒人们：即使是被研究得很透的动物，比如猫，也可能藏着还没被认出来的多样性。莱斯克罗阿特说：‘我不确定下一个新物种是不是还要再等一百年。’不过团队也承认，目前他们手上并没有其他奇怪的小猫在等待确认。"
-    ],
-    "topics": [
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/new-living-cat-species",
-      "originalTitle": "Meet the first new living cat species described in more than a century",
-      "publishedAt": "Tue, 24 Nov 2026 11:30:00 +0000",
-      "retrievedAt": "2026-11-25T05:00:52.951Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-25T05:00:45.672Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
         "correctionCount": 8,
         "attempts": 1
       }
