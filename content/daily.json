@@ -1,5 +1,277 @@
 [
   {
+    "slug": "2026-12-22-87c88c",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "我国建成世界最大规模强流质子超导直线加速器",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-22",
+    "intro": "中国科学院近代物理研究所宣布，加速器驱动嬗变研究装置（CiADS）的超导直线加速器在4K液氦低温下实现真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。",
+    "paragraphs": [
+      "想象一条很长的金属管道：里面要抽到几乎一滴气体都不剩，还要一直冷到接近宇宙中最冷的地方。把粒子放进这样的管道里加速，是很多前沿研究要做的事。近日，我国一台这样的装置在这两件事上同时过关了。",
+      "中国科学院近代物理研究所近日发布消息：该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置（CiADS），其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。本次贯通中，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标。",
+      "几个词先解释一下，这是理解这条消息的背景知识。“直线”说的是粒子沿着一条直线跑，不在环形轨道里转；“质子”是氢原子核；“强流”指束流强度大，单位时间里能送上很多粒子；“超导”是指某些材料在极低温下电阻消失，用它们做加速结构可以更稳定、更省电。因此，这台装置的关键条件是“冷”和“密封”。4K中的K是开尔文单位，4K只比绝对零度高约4度。",
+      "从时间上看，这条隧道里的第一台低温加速单元是2025年11月进入的。到现在，团队已经完成5种类型、32套低温模组的集成安装，并实现全线低温真空贯通。能做到这一步，靠的是一系列技术攻关，包括超导腔体在线恢复、低温自准直、智能化集成等。研究所介绍说，团队还实现4至5条产线并行高效运作，月均稳定交付3台高质量低温模组。",
+      "这次贯通不只关乎一台机器。它也是中国科学院近代物理研究所牵头建立的超导加速器行业标准化技术体系在工业应用上的高质量落地，使其高可靠性、稳定性得到全面验证。",
+      "需要说清楚的是，真空全线贯通意味着加速器的“通路”打通了，并不等于粒子已经在里面跑起来。下一步，直线加速器团队将按照建设节点稳步推进系统联调、载束测试等工作，确保加速器驱动嬗变研究装置高质量建成运行，助力中国在先进核能领域抢占科技制高点。",
+      "一条通道先被抽空、被冻住，然后才轮到粒子登场。真正检验这条通道的，是接下来的载束测试。"
+    ],
+    "topics": [
+      "航天与宇宙",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576616.shtm",
+      "originalTitle": "我国建成世界最大规模强流质子超导直线加速器",
+      "publishedAt": "2026-12-20 12:57",
+      "retrievedAt": "2026-12-21T21:24:59.418Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:24:58.775Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 7,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "China Builds World's Largest High-Current Proton Superconducting Linear Accelerator",
+      "intro": "China has built the world's largest high-current proton superconducting linear accelerator.",
+      "paragraphs": [
+        "The news comes from the Institute of Modern Physics of the Chinese Academy of Sciences. The machine is part of the Accelerator-driven Advanced Nuclear Energy System (CiADS), a national major science and technology infrastructure. Its superconducting linear accelerator recently achieved full vacuum connection under 4K liquid helium cooling.",
+        "All superconducting accelerating units, beam pipes, supporting pump sets, and measurement devices were precisely connected. The whole system reached ultra-high vacuum and low-temperature operating specifications. This is described in the source as 'a landmark achievement' and 'another landmark result of China's independent innovation in large-scale superconducting accelerator development.'",
+        "The linear accelerator team advanced standardization of superconducting accelerator technology. They overcame key technical challenges including online recovery of superconducting cavities, low-temperature self-alignment, and intelligent integration. As a result, 4 to 5 production lines now operate in parallel, with an average stable output of three high-quality cryogenic modules per month.",
+        "The first cryogenic accelerating unit entered the tunnel in November 2025. Since then, 32 cryogenic modules of five types have been successfully integrated and installed. Full low-temperature vacuum connection across the entire line has now been achieved. This milestone validates the industrial application of the institute-led superconducting accelerator standardization system and confirms its high reliability and stability.",
+        "Next, the team will advance system commissioning and beam testing according to construction milestones. Their goal is to ensure CiADS is completed and operated at high quality, supporting China’s efforts to gain a leading position in advanced nuclear energy technology."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:30:04.511Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-22/2026-12-22-87c88c.webp",
+      "alt": "冷灰色调的抽象加速器管道与环形磁体，沿纵深延伸。",
+      "caption": "一条被抽象化的超导直线加速器通道。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-22-math-s-biggest-mystery-appears-solved-with-some",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "困扰数学界近 170 年的黎曼猜想，似乎有了一份由 AI 协助完成的证明",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-22",
+    "intro": "一份新公布的证明，如果经得起检验，将解开数学史上最著名的未解难题之一：黎曼猜想。",
+    "paragraphs": [
+      "这件事听上去有点难以置信：一个困扰了数学家近 170 年的问题，可能已经被解开了。11 月 20 日，在人工智能公司 Anthropic 工作的数学家莱文特·阿尔珀格公布了这份证明。他说，自己是和公司的 AI 工具 Claude 来回协作，才把它做出来的。到了第二天，其他数学家已经确认这份证明成立。不过他们也承认，证明里有些内容，他们还没有完全看懂。数学家肯·小野说，这事的意义可能怎么形容都不为过，数学史上大概没有哪项定理能和它相比。",
+      "要明白它为什么重要，得先看素数。素数是只能被 1 和它自己整除的整数，比如 2、3、5、7、11。这样的数有无穷多个。乍一看，它们在数轴上像是随手撒下的，位置很随机。可数学家一直怀疑，里面藏着某种规律。1859 年，数学家伯恩哈德·黎曼提出了一个假说，对素数怎样分布给出了具体的规则。此后近 170 年，没有人能证明它成立。而数学里很多命题，都要靠黎曼猜想成立才能站得住。所以小野说，这相当于整个数学界发生了一场地震。",
+      "不过，这份证明可不是 AI 自己做的。西北大学的数学家布丽娜·克拉提醒说，Claude 学的是几千位人类数学家的成果，而阿尔珀格本人也是数学家，他并不是按下按钮就等着结果。在六周时间里，他和 Claude 不断来回配合。Claude 是一个能自己调用外部工具做事情的人工智能程序，它用一套叫 Lean 的软件检查自己的工作。Lean 会把数学论证转成代码，验证其中的逻辑是否成立。Claude 还可以使用 Mathlib，那是一个已经用 Lean 语言整理好的数学论证库。Lean 验证了这份证明是正确的。阿尔珀格还说，他不但解决了黎曼猜想本身，还解决了一个更一般的版本，叫做广义黎曼猜想。管理 Lean 和 Mathlib 的团队也发表声明，说他们对这份证明有充分信心。",
+      "现在，世界各地的数学家还在想办法，把这份证明翻译成人类能看懂的形式。小野说，让他惊讶的是，这份证明牵涉到太多不同的数学领域，他没法想象一个人怎么把这些想法全都装进脑子里。阿尔珀格自己也说，在接近终点线的时候，Claude 远远超过了他。",
+      "过去一年，人工智能一直在稳步攻克数学里的重大难题，黎曼猜想是其中最大的一个。但 AI 在数学上的这种天才，能不能用在更开放的问题上，还不清楚。在生物学、商业和机器人学里，大多数想法都得到现实世界里接受检验，研究者没法只靠数学来“证明”它们的价值。认知科学家加里·马库斯就是一位怀疑者。他说，AI 最有用的场合，是我们有自动办法检查它说的是不是真的。数学里可以这样办，但在开放的世界里，一般做不到。",
+      "也有一些数学家不太欢迎 AI 进入自己的领域。他们认为，这类技术产出的证明，不如从人类洞察里长出来的证明有价值。克拉曾经批评过人工智能程序基本独自解决数学问题的情况，但她认为阿尔珀格的做法不一样：这个证明背后，有人可以负责。她只希望，人们不要把 AI 的参与，看成人类在数学里工作的终结。她说，我觉得这是一个开始，它打开的问题，比它回答的问题更多。"
+    ],
+    "topics": [
+      "物质与数学",
+      "脑与认知"
+    ],
+    "ageBands": [
+      "10-12"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Science News Explores",
+      "region": "international",
+      "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "originalTitle": "Math’s biggest mystery appears solved — with some help from AI",
+      "publishedAt": "Fri, 18 Dec 2026 11:30:00 +0000",
+      "retrievedAt": "2026-12-21T21:25:41.501Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:25:39.733Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-22/2026-12-22-math-s-biggest-mystery-appears-solved-with-some.webp",
+      "alt": "纸面上的抽象数学曲面与网格曲线，冷灰色调。",
+      "caption": "数学猜想被抽象成纸面上的曲线与网格。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-22-41d09f",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-22",
+    "intro": "明长城西端起点上的关城，靠的不只是城墙，还靠一个挺聪明的选址判断。",
+    "paragraphs": [
+      "冬天的河西走廊，风从黑山与祁连山之间的峡谷穿过。嘉峪关关城的城砖在阳光下泛着冷峻的光。记者跟随“何以中国·长城脊梁”网络主题宣传活动采访团走进嘉峪关关城与嘉峪关长城博物馆。这里是明长城西端起点，一座已经站立六百年的雄关。",
+      "站在嘉峪关关城东闸门外，嘉峪关关城景区讲解员支芯指着远处的城楼告诉记者：“长城能在这里站住六百年，靠的从来不是蛮力，是智慧。”",
+      "这份智慧首先要从选址说起。嘉峪关建在河西走廊最窄处，南有祁连山、北有黑山，两山之间仅15公里，关城居中锁住咽喉。",
+      "南北两翼长城分别伸向讨赖河与黑山，像两条胳膊把最窄处全部拦截，外侧再挖宽9.8米的防护设施。",
+      "一条走廊、两座山、十五公里的宽度，就这样被关城、两翼的长城和外侧那道沟，一层一层收拢起来。今天的人走进嘉峪关关城和长城博物馆，触摸的与其说是一堆砖石，不如说是一个六百年前算得很准的判断。"
+    ],
+    "topics": [
+      "历史",
+      "艺术与设计"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
+      "originalTitle": "何以中国·长城脊梁丨嘉峪关的守护与新生",
+      "publishedAt": "Mon, 21 Dec 2026 23:19:45 +0800",
+      "retrievedAt": "2026-12-21T21:26:19.348Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:26:16.056Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-22-82b892",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "苏丹战事升级，联合国警告无人机袭击正在扩大平民伤亡",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-22",
+    "intro": "联合国官员在安理会通报苏丹局势时表示，战事持续蔓延，无人机袭击加剧对平民和关键基础设施的破坏，数百万民众面临饥饿与流离失所。",
+    "paragraphs": [
+      "苏丹战斗已蔓延至广大地区。青尼罗州、科尔多凡地区和达尔富尔局势尤其令人担忧，冲突进一步升级可能造成更多平民伤亡和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
+      "无人机改变了战争的作战方式，使交战各方能够在远离战场的地方发动袭击。今年1月至10月，联合国人权事务高级专员办事处记录了2230多名平民遇害，其中超过1630人死于无人机袭击。袭击目标包括集市、学校、医院、清真寺、水源以及电力和燃料设施。国际人道主义法禁止针对平民和平民目标的袭击，也禁止攻击对平民生存不可或缺的设施。交战各方必须停止滥用无人机，保护平民和关键基础设施。",
+      "基马尼对苏丹东部边境沿线日益加剧的紧张局势表示关切，警告任何军事升级都可能对地区和平与安全造成严重后果。他呼吁有关国家保持克制，尊重苏丹主权、独立、统一和领土完整。秘书长苏丹问题个人特使哈维斯托正与冲突各方接触，推动停止敌对行动和保护平民。双方已根据其倡议成立释放和交换被拘留者委员会。联合国将与红十字国际委员会协调，支持有关工作。此外，联合国继续通过由联合国、非洲联盟、政府间发展组织、阿拉伯国家联盟和欧洲联盟组成的“五方机制”推动苏丹政治利益相关方磋商。近期磋商中，各方就实施人道主义停火、成立包容性政治对话筹备委员会等问题确定了一些共识领域，但重要分歧依然存在。",
+      "苏丹人民正面临更加危险的人道主义局面。战斗和无人机袭击造成平民伤亡，迫使更多家庭逃离家园。据报，今年至少有14名援助人员在疑似无人机袭击中丧生，另有11人受伤。过去两年，苏丹各地共有17辆世界粮食计划署运送食品的卡车遭袭，造成8名司机死亡。人道主义工作者及其资产必须得到尊重和保护。国际移民组织估计，今年以来，青尼罗州和森纳尔州已有超过25万人流离失所。地面交火和无人机袭击也严重阻碍援助进入青尼罗州南部和西科尔多凡州。",
+      "苏丹有超过1900万人面临严重粮食不安全，一些地区仍面临饥荒风险。干旱、资金短缺和燃料价格上涨进一步加剧了危机。今年已有近1500万人在苏丹获得至少一种形式的人道主义援助。阿德雷过境点仍是达尔富尔救援行动的重要通道，但安全局势、后勤和行政障碍以及资金短缺，继续限制援助行动。目前，苏丹“人道主义需求和响应计划”最高优先级资金仅获得略超过一半，为支持苏丹七个邻国制定的“区域难民响应计划”资金到位比例还不到三分之一。",
+      "亚希亚呼吁安理会采取行动，确保国际人道主义法得到遵守，制止针对平民和人道主义工作者的袭击，阻止武器特别是无人机继续流入苏丹，并确保人道主义援助安全、畅通地送达有需要的人。基马尼强调，苏丹人民迫切希望和平与重建。冲突各方及其支持者必须改变方向，致力于通过谈判达成解决方案。他呼吁安理会充分发挥影响力，保护平民和关键基础设施，为结束冲突创造条件。"
+    ],
+    "topics": [
+      "全球时事",
+      "气候与能源"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "联合国新闻中文",
+      "region": "international",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+      "originalTitle": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "retrievedAt": "2026-12-21T21:27:08.226Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:27:04.463Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Sudan's War Escalates as the UN Warns of a Deepening Crisis",
+      "intro": "United Nations officials told the Security Council on Monday that Sudan's war is spreading. Millions of people need help.",
+      "paragraphs": [
+        "Assistant Secretary-General for Africa Kimani said fighting has spread across wide areas. Blue Nile State, Kordofan region, and Darfur are especially concerning. Further escalation could cause more civilian casualties and displacement. Drones have changed how the war is fought. They allow attacks from far away. From January to October, the UN Human Rights Office recorded over 2,230 civilian deaths. More than 1,630 died in drone strikes. Targets included markets, schools, hospitals, mosques, water sources, and power and fuel facilities. International humanitarian law bans attacks on civilians. It also bans attacks on objects vital to civilian survival. Warring parties must stop misusing drones. They must protect civilians and critical infrastructure.",
+        "Kimani expressed concern about rising tensions along Sudan’s eastern border. He warned that any military escalation could seriously harm regional peace and security. He urged relevant countries to exercise restraint. They must respect Sudan’s sovereignty, independence, unity, and territorial integrity. Negotiations are urgent. Secretary-General’s Personal Envoy for Sudan Haavisto is engaging with warring parties. His goal is to halt hostilities and protect civilians. Both sides have established a committee for the release and exchange of detainees. The UN will coordinate with the International Committee of the Red Cross. The UN also works through the 'Five-Party Mechanism'. It includes the UN, African Union, IGAD, Arab League, and European Union. This mechanism supports consultations among Sudanese political stakeholders. Recent talks found some agreement. They agreed on a humanitarian ceasefire. They also agreed to form an inclusive political dialogue preparatory committee. But major differences remain.",
+        "Assistant Secretary-General Yahya spoke for Under-Secretary-General Fletcher. She said the humanitarian situation in Sudan is becoming more dangerous. Fighting and drone attacks are causing civilian casualties. They are forcing more families to flee. At least 14 aid workers were killed in suspected drone strikes this year. Another 11 were injured. Over the past two years, 17 World Food Programme food trucks were attacked. Eight drivers died. Humanitarian workers and their assets must be respected and protected. The International Organization for Migration estimates over 250,000 people were displaced from Blue Nile and Sennar states this year. Ground fighting and drone strikes severely hinder aid access. Aid cannot reach southern Blue Nile and West Kordofan easily. More than 19 million people in Sudan face severe food insecurity. Some areas remain at risk of famine. Drought, funding shortages, and rising fuel prices are worsening the crisis.",
+        "Yahya said nearly 15 million people in Sudan received at least one form of humanitarian assistance this year. The Adre crossing remains a key route for Darfur relief operations. Yet security conditions limit aid delivery. Logistical and administrative obstacles limit aid delivery. Funding shortfalls limit aid delivery. Only slightly over half of the top-priority funding for Sudan’s Humanitarian Needs and Response Plan has been secured. Less than one-third of the funding for the Regional Refugee Response Plan has been met. That plan supports Sudan’s seven neighboring countries.",
+        "Yahya urged the Security Council to act. It must ensure compliance with international humanitarian law. It must halt attacks on civilians and humanitarian workers. It must prevent weapons — especially drones — from flowing into Sudan. It must guarantee safe and unimpeded humanitarian access. She called for increased humanitarian funding. She called for intensified political and diplomatic efforts. These efforts must end hostilities and ease regional tensions. Kimani stressed that the people of Sudan urgently want peace and reconstruction. Warring parties and their supporters must change course. They must commit to a negotiated solution. He urged the Security Council to use its influence. It must protect civilians and critical infrastructure. It must create conditions for ending the conflict."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:31:21.506Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
+    "slug": "2026-12-22-ai-c4d8c5",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "AI 正在改变游戏，我们在清华和开发者们聊了聊",
+    "category": "tech",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-22",
+    "intro": "一场校园开放麦，让游戏从业者把 AI 在游戏里的用法讲给清华学生听。",
+    "paragraphs": [
+      "进入2026年，AI已深度融入人们的工作与生活。对游戏从业者而言，AI既推动了产业层面的变革与技术升级，也在工作方法层面颠覆了许多既有认知。",
+      "11月24日至25日，腾讯互娱“游鹅选鹅校园行”走进清华大学。在游鹅选鹅“游戏AI开放麦”现场，我们和清华学子一起，听腾讯互娱的技术负责人介绍了 AI 在游戏资产制作、游戏引擎和智能 NPC 开发中的具体应用，以及相关岗位对人才能力的要求。",
+      "活动期间，我们还与三位来自腾讯互娱的技术负责人进行了深入交流，他们是：曾子骄，腾讯互娱Motus AI动画大模型团队负责人、算法专家；廖诗飏，腾讯互娱魔方AI负责人；刘中远，腾讯互娱光子造化工坊技术负责人。",
+      "这些交流被做成了一期节目，发布于 Gadio Early Access。参与者包括白广大、刘中远、廖诗飏和曾子骄。原文指出：无论你是玩家、开发者，还是希望进入游戏行业的求职者，只要你对“游戏+AI”感兴趣，都不妨听听大厂从业者分享的一线视角、实践思路与真实体验。",
+      "一个可以顺着往下追问的问题是：AI 已经进入游戏制作的哪些环节，这些环节里又有哪些仍需要人的判断。想听细节的人，可以去听这期节目本身。"
+    ],
+    "topics": [
+      "AI 与计算",
+      "游戏"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "机核 GCores",
+      "region": "mainland",
+      "url": "https://www.gcores.com/radios/223723",
+      "originalTitle": "AI 正在改变游戏，我们在清华和开发者们聊了聊",
+      "publishedAt": "Mon, 21 Dec 2026 23:00:00 +0800",
+      "retrievedAt": "2026-12-21T21:29:33.105Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-21T21:29:32.285Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-17-a-newfound-compound-may-fight-a-deadly-brain-eat",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "深海细菌中的新化合物，在实验室里显示对抗脑食阿米巴感染的潜力",
@@ -3175,256 +3447,6 @@
       "alt": "书页形状与抽象节点连线构成的冷灰色编辑插图",
       "caption": "当答案变得容易，问题更重要。",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-27-the-next-generation-of-bionic-hands-is-here-and",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "首位使用者把能感知握力的仿生手带回家独立使用",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-27",
-    "intro": "一只接进神经的仿生手，让一位失去左手的人重新感知握力；而他是第一个把它带回家独立使用的人。",
-    "paragraphs": [
-      "阿维·戴维森现在能用左手拿起一颗葡萄、一枚鸡蛋，也能握住亲人的手。可他没有左手。他装着一只实验性的仿生手，这只手通过手术连到他前臂上部的神经里，让他重新感觉到压力——握得有多重，他能知道。在犹他大学主持的这项临床试验里，他是第九位把这种装置植入手臂的人，也是第一位把它带回家、自己独立使用的人。",
-      "2009年，戴维森16岁。为了拍到最好的日落，他爬上一根电线杆，爬到大约35英尺高。往下爬的时候他脚下一滑，伸手去抓一根电线，触电之后摔到地上。他全身37%的面积二度和三度烧伤，背部大约50处骨折，八根肋骨断了，脊髓也断了。大约十天后，他抓电线的那只手——也是他惯用的那只——出现坏疽，只能截肢。他在昏迷中度过了大约一个月，醒来后被告知：你瘫痪了，不会再走路，另外，你的左手我们取掉了。他后来说，16岁遇上这种事，多少有点不方便。",
-      "如今他33岁，做的是创伤治疗师的工作。这些年他试过好几只假手。受伤一年半后拿到的第一只，是个简单的钩子，能把东西夹起来；它不算高级，但他说，那只钩子给了他一种重新变完整的心理感觉。后来的假手更先进，有的能靠肌肉动作控制单根手指。按他的医保，大约每五年可以换一次，也有他自己掏钱买的，第三只就是在eBay上买的。他说，想想自己买了一只二手的手，挺好笑。一次在超市里，他偶然遇到一位科学家，由此认识了犹他大学的研究团队。这个团队从2013年起就在做一项试验：把装置接进残肢的神经，让截肢者控制仿生的手。团队负责人杰克·乔治说，戴维森是理想的人选。",
-      "要进试验，先得过评估。身体条件要撑得住手术；团队还扫描了他的大脑，确认他脑中仍然保留着对左手的心理表征，这说明他有可能驱动一只仿生的手；手臂里的神经也得确认还能工作。治疗师还评估了他参加试验的动机。乔治说，参与者没有报酬，也留不下这台设备，还要经历两次手术，一次装进去，一次取出来。戴维森愿意参加，是因为他想帮到别人。这只手属于‘LUKE’仿生臂，名字取自《星球大战》里的卢克·天行者，他失去手臂后装上了一只像真手的假肢。这条仿生臂在2000年代研发出来，2014年首次进入试验，同年获得美国食品药品监督管理局（FDA）批准。而戴维森参加的试验重点不在手臂本身，而在一种把它接进人的神经系统的新方式。",
-      "今年1月下旬，他从佛罗里达飞到犹他做手术。外科医生暴露出他手臂里的三条神经，每条神经里植入一块含100根针的电极阵列。神经是软的，硬把针推过去没什么用，团队改用一种压缩空气枪，把针阵以极快的速度射进神经。肌肉周围还另外植入了24个电极。这些阵列的导线从皮肤里伸出来。术后第二天，他就要求上机器。训练要打通两个方向：一个方向是把神经里的电活动翻译成手、手腕和手指的动作，研究人员一边听他手臂里几百个电连接点的信号，一边让他想着做各种动作；另一个方向是把电极对上感觉，要慢得多，团队逐个刺激每个连接点，问他有没有感觉、感觉到什么，再把信号调大看变化，乔治说这大概要三天。",
-      "7月10日起，他开始在家用这只手。刚开始写自己的名字要好几分钟，现在是几秒钟。他说，比起最初，现在能做到的事情大得多了。他想要能自己做饭，作业治疗师莉安·塞金格就陪他练拿稳东西、拿刀切菜、端盘子端碗。他成功打了一个鸡蛋，还做成了一份煎蛋卷。塞金格说，用这类技术，几乎像学一门新的语言。他一周大约戴六天，白天换一两次电池，晚上取下来，整只手重约五磅。",
-      "这并不全是顺利的部分。他说有时手会疼，这可能是幻肢痛，一些失去肢体的人会有这种症状；他还说自己手腕有劳损感。研究者想弄清楚的，正是这些日常里的细节：这只手在什么时候真的帮上忙，在什么地方会失败，以及它长期下来对他的状态、大脑和神经系统意味着什么。"
-    ],
-    "topics": [
-      "仿生手",
-      "神经接口",
-      "触觉反馈",
-      "医疗科技"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "MIT Technology Review",
-      "region": "international",
-      "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "originalTitle": "The next generation of bionic hands is here—and they can feel",
-      "publishedAt": "Thu, 26 Nov 2026 09:59:00 +0000",
-      "retrievedAt": "2026-11-27T04:28:48.536Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-27T04:28:31.974Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 7,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-27-ai-e0baec",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "AI参与人才招聘，边界在哪里？",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-27",
-    "intro": "本条未生成听稿：原文正文未能取得，只有标题与页面导航，无法据实转述。",
-    "paragraphs": [
-      "抓取到的原文只包含中新网页面导航和标题《AI参与人才招聘，边界在哪里？》。页面标注来源为工人日报，作者陈海峰，发布时间2026年11月26日。正文部分为空，没有可核验的事实、数字、案例或引语。",
-      "轻听有一条不能放宽的门槛：听稿里的事实、数字、因果和引语都必须能在原文中找到。只凭一个标题，任何关于AI怎么筛简历、算法依据什么打分、会不会带来偏见、法律如何规定的具体说法，都只能靠推测补写，那就不再是转述，是在制造内容。",
-      "所以这条候选按流程淘汰，转由候补接替，也不拿模糊摘要充数。建议重新抓取一次能直达的原文全文；只有标题页、付费墙或残缺摘要时，不进入改写。"
-    ],
-    "topics": [
-      "教育",
-      "AI 与计算"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网教育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-26/10738129.shtml",
-      "originalTitle": "AI参与人才招聘，边界在哪里？",
-      "publishedAt": "Thu, 26 Nov 2026 16:11:22 +0800",
-      "retrievedAt": "2026-11-27T04:33:05.331Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-27T04:33:03.664Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 3,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-26-e56dbd",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "十万年前的华南，同时生活着两支不同的古人类",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-26",
-    "intro": "广西两处洞穴出土的4枚牙齿化石说明，十万年前的岭南不只住着丹尼索瓦人的亲缘种群，还有一支此前从未被识别过的古人类。",
-    "paragraphs": [
-      "先想象这样一个画面：十万年前的广西，气候温暖，雨水充足，山上长满树木。就在这样的地方，可能同时生活着两支完全不同的古人类。这属于一项研究结论：中国科学院古脊椎动物与古人类研究所联合广西文物保护与考古研究所等多家单位，在广西两处洞穴取得重要古人类化石研究新发现，相关成果于11月26日在国际学术期刊《自然》发表。",
-      "寻找答案的地方在广西的两处洞穴：一处是南宁隆安的穿山洞，一处是柳州鹿寨的龙船洞。从2015年开始，科研团队在广西多地开展考古调查，在这两处洞穴发现4枚古人类牙齿化石。测年结果显示，它们距今至少10.1万年和10.5万年到4.3万年。",
-      "龙船洞出土的古人类牙齿，外形和阿尔泰地区发现的丹尼索瓦人牙齿高度接近，蛋白标记也和我国多地丹尼索瓦人样本匹配。这意味着，丹尼索瓦人曾经分布到岭南亚热带区域，刷新了我们对丹尼索瓦人适应能力、活动范围的认知。",
-      "穿山洞的古人类化石更加特别。它的蛋白序列带有东亚晚期直立人独有的变异位点，同时保留着非常古老的祖先型基因标记，和丹尼索瓦人、尼安德特人、现代人都不一样。牙齿特征既有原始特征，又出现比直立人更进步的特点，属于镶嵌演化。系统发育分析证实，它是独立于丹尼索瓦人的全新古人类谱系，距今至少10.1万年。",
-      "研究人员推测，这支神秘古人类支系有两种可能：或是长期在岭南本地演化、适应湿热环境形成的特有种群；或是曾经广泛分布在东亚，后来随着环境变化，迁移到岭南地区，一直存活到中晚更新世。它和直立人之间的亲缘关系，还需要更多化石和分子证据去厘清。",
-      "这次的研究发现，打破了过去‘东亚古老人类基本都是丹尼索瓦人’的看法，说明在十几万年前的华南地区，同时生存着多种古人类。这一发现弥补了东亚中晚更新世古人类化石稀少的短板，为梳理亚洲古人类演化历史迈出了重要一步。"
-    ],
-    "topics": [
-      "生命与演化",
-      "考古与古人类"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/11/575332.shtm",
-      "originalTitle": "研究新发现：十万年前华南地区存在多种古人类",
-      "publishedAt": "2026-11-26 07:44",
-      "retrievedAt": "2026-11-26T04:25:19.702Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-26T04:25:16.316Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-26/2026-11-26-e56dbd.webp",
-      "alt": "洞穴岩壁剖面中嵌着四枚牙齿化石轮廓的抽象插图",
-      "caption": "洞穴深处的四枚牙齿，指向两支古人类。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-26-bbcc1f",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "我国南方发现未知古人类支系",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-26",
-    "intro": "中国科学家在广西两处洞穴的4颗古人类牙齿上，既首次确认丹尼索瓦亲缘种群在岭南的存在，也发现一支此前未知的古老型人类支系。",
-    "paragraphs": [
-      "几十万到几万年前的华南，可能生活着不止一种古人类，丹尼索瓦人或许只是其中之一。11月26日，国际学术期刊《自然》在线发表我国科学家的最新研究成果：他们在广西南宁隆安穿山洞和柳州鹿寨龙船洞两处洞穴遗址发现4颗古人类牙齿。",
-      "丹尼索瓦人是与尼安德特人‘沾亲’的一支神秘古人类，过去化石极少，主要靠DNA和蛋白质‘验明正身’。这些年，东亚不少中更新世古老型人类化石被认为可能都属于丹尼索瓦人支系，人类家谱似乎越理越清。但新发现提醒我们：事情没这么简单。",
-      "龙船洞古人类的牙齿形态与阿尔泰丹尼索瓦人高度相似，蛋白数据也与丹尼索瓦人极为相似。这将丹尼索瓦人的活动范围进一步扩展到了岭南地区，年代距今至少10.5万年—4.3万年。这是首次在岭南地区确认丹尼索瓦亲缘种群的存在。",
-      "穿山洞古人类的牙齿形态既与已知的东亚人属成员不符，也没有明确的丹尼索瓦人特征；蛋白序列上却带有周口店、和县、孙家洞等约40万年前晚期直立人的特异性位点，同时又保留了一些与先驱人及大型猿类共享的祖先型位点。系统发育分析显示，它构成尼安德特人、丹尼索瓦人和现代人共同祖先的姐妹群。论文共同第一作者、中国科学院古脊椎动物与古人类研究所研究员邢松解释：‘换句话说，它可能是人类家谱上的一根“独立分叉”，属于一支不同于丹尼索瓦人的古老型人类谱系。’",
-      "科研人员推测，这支未知古人类可能是适应岭南特殊环境后形成的群体，也可能是曾在东亚更大范围分布、后来退到岭南避难并存活下来的支系。其生活时代距今至少10.1万年，与丹尼索瓦人存在时间重叠。",
-      "论文通讯作者、中国科学院古脊椎动物与古人类研究所研究员付巧妹表示，这一发现打破了东亚中更新世古老型人类大概率皆属丹尼索瓦人支系的趋简认识，表明华南可能是古老型人类的地理避难所与演化熔炉，为理解东亚古人类种群结构、区域变异和可能的基因交流提供了重要基准。"
-    ],
-    "topics": [
-      "生命与演化",
-      "考古与古人类"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科技日报",
-      "region": "mainland",
-      "url": "https://www.stdaily.com/web/gdxw/2026-11/26/content_619287.html",
-      "originalTitle": "我国南方发现未知古人类支系",
-      "publishedAt": "2026-11-26",
-      "retrievedAt": "2026-11-26T04:26:22.127Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-26T04:26:09.653Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "A New Branch on the Human Family Tree",
-      "intro": "Four ancient teeth from southern China point to a Denisovan-related group and a previously unknown human lineage, a new Nature study says.",
-      "paragraphs": [
-        "Scientists found four ancient human teeth in two cave sites in Guangxi. The study was published online in Nature on November 26, 2026. Science and Technology Daily reported the findings.",
-        "The teeth came from Chuanshan Cave in Long'an County, Nanning City, and Longchuan Cave in Luzhai County, Liuzhou City. Longchuan Cave teeth resemble Altai Denisovans in shape and protein sequence. This is the first confirmation of a Denisovan-related population in the Lingnan region. Their age is at least 105,000 to 43,000 years ago.",
-        "Denisovans are a mysterious archaic human group related to Neanderthals. Fossil evidence for them is extremely scarce. Identification has relied largely on DNA and protein analysis. Many Middle Pleistocene archaic human fossils in East Asia were thought to belong to the Denisovan lineage. This discovery shows the picture is more complex.",
-        "Chuanshan Cave teeth do not match known East Asian Homo species or Denisovans in morphology. Their ancient proteins carry specific sites found in late Homo erectus fossils from Zhoukoudian, Hexian, and Sunjiadong. Those fossils date to about 400,000 years ago. The proteins also retain ancestral sites shared with Homo antecessor and great apes. Phylogenetic analysis places this group as a sister lineage to the common ancestor of Neanderthals, Denisovans, and modern humans. Co-first author Xing Song said: 'It may be an independent branch on the human family tree.'",
-        "This unknown human lineage lived at least 101,000 years ago. Its time overlaps with that of Denisovans. Researchers suggest it may have adapted to the unique environment of Lingnan. Or it may have once ranged more widely across East Asia and later retreated southward. Corresponding author Fu Qiaomei stated that the finding challenges the simplified view that most Middle Pleistocene archaic humans in East Asia belonged to the Denisovan lineage. South China may have served as both a geographic refuge and an evolutionary melting pot. It offers a key benchmark for understanding population structure, regional variation, and possible gene flow."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-26T04:36:06.390Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-11-26-ai-podcast",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "县城妈妈给AI标注数据，这份工作还能做多久",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-26",
-    "intro": "AI产业把最基础的数据标注工作外包到中西部县城，让留在家里照顾孩子的妈妈有了收入；但当AI越来越强，这份工作也可能不再需要她们。",
-    "paragraphs": [
-      "说到人工智能，人们想到的往往是工程师、服务器和大公司。但在中国AI产业扩张的早期，部分基础的数据标注工作，曾被有意识地转移到中西部欠发达地区的县城。做这份工作的，很多是因家庭照顾责任而难以外出工作的‘宝妈’。",
-      "先说说这是份什么工作。AI要学会认出一张照片里有什么，要学会判断一句话是善意还是辱骂，背后都得有人先把成千上万条材料一条条看过、标好。这类工作叫数据标注，技术门槛不算高，但需要坐得住、看得细。",
-      "端传媒的报道提到，对数据公司来说，被家庭责任留在本地的女性曾是一群理想的工人。对这些县城女性来说，这份收入较高、看起来也更体面的工作，是否真的能改善她们的处境？而外包数据标注给中国中西部县城女性，曾带有扶贫项目的性质。",
-      "于是问题就来了：这样一份工作，真的改善了她们的处境吗？报道用‘就业赋能’来形容这件事，但它没有下结论。多了一份收入之后，她们的生活究竟在哪些地方变了，又有哪些地方没有变，正是记者想去弄清楚的部分。",
-      "更麻烦的是时间。随着AI模型愈来愈强，越来越多数据标注工作可能被自动化取代。报道指出：产业需求的潮水正在退去。对数据公司来说，被家庭责任留在本地的女性曾是一群理想的工人；但当AI变得更强，它没有继续停留在县城。",
-      "一个地方多出来的就业机会，如果只是产业浪潮顺路带来的，浪潮退去时，也很容易被一起带走。所以真正值得追问的，不只是AI能做什么，还有它把工作放在哪里，又从谁的手里拿走。"
-    ],
-    "topics": [
-      "经济与商业",
-      "数字生活"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "端传媒",
-      "region": "international",
-      "url": "https://theinitium.com/20261125-initium-audio-mom-dataworker-in-china/",
-      "originalTitle": "AI數據標注，能否為縣城「寶媽」帶來「就業賦能」？｜端聞 Podcast",
-      "publishedAt": "Wed, 25 Nov 2026 12:30:00 GMT",
-      "retrievedAt": "2026-11-26T04:31:08.453Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-26T04:31:04.810Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
     }
   }
 ]
