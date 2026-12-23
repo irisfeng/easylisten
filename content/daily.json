@@ -1,5 +1,238 @@
 [
   {
+    "slug": "2026-12-24-the-year-mathematics-changed-forever",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "2026年，数学界最密集的一波突破几乎都来自人工智能",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-24",
+    "intro": "2026 年，数学界经历了最密集的一波突破，而它们几乎都来自人工智能。",
+    "paragraphs": [
+      "先讲一件事。2025 年 10 月 6 日，Quanta 发布视频报道了数学家 Hong Wang 和 Joshua Zahl 的成果：他们证明了三维空间中的挂谷猜想，一个困扰了几代数学家的难题。文章作者称，这是她多年来报道过的最令她兴奋的数学发现。该证明在 Hong Wang 获得 2026 年菲尔兹奖的过程中起了重要作用。整整一年后的同一天（2026 年 10 月 6 日），OpenAI 公布了由人工智能模型生成的 722 篇数学论文，其中一篇是四维挂谷猜想的证明。但在 Quanta 2026 年‘年度最大数学突破’视频中，它甚至未被提及。",
+      "这里要先说清楚：猜想，就是数学家提出、但尚未被证明的命题。2026 年 9 月，作者开始制作年度视频时，局面已变成每周都在剧变。匈牙利数学家 Paul Erdős 提出的问题接连被人工智能解决，其中包括他八十年前提出的单位距离猜想。OpenAI 还宣布解决了纳维-斯托克斯方程——七大千禧年难题之一。作者写道：‘若这一年就此结束，它已堪称数学史上最非凡的一年。’",
+      "11 月 20 日，数学家 Levent Alpöge 宣布，他与 Anthropic 公司的 Claude 合作，声称证明了黎曼猜想——另一个千禧年难题，数学家已研究 167 年。作者的任务是在一个月内解释一个连数学家仍在努力理解的证明。",
+      "作者共完成 30 次访谈，受访数学家情绪极为复杂：有人表现出‘孩童般的兴奋’，因终于看到毕生难解问题的答案；也有人流露困惑、焦虑，甚至悲伤——这些情绪常共存于同一人身上。佐治亚理工学院数学家 Galyna Livshyts 曾在讲授本科分析课时，因一个证明的美而落泪，并自问：‘一百年后，或五十年后，还会有人在意这个吗？’作者由此意识到：这一年，数学界可能失去的远不止是时间。",
+      "视频发布前一周，OpenAI 公布了一份自称的 abc 猜想证明；视频上线几小时后，该公司又宣布声称解决了 Birch 和 Swinnerton-Dyer 猜想——第三个在短短三个多月内‘倒下’的千禧年难题。作者写道：‘若它晚几周出现，本稳进 2027 年视频——除非我们正身处这样一个世界：前一年的最大成果，在下一年几乎不值一提。’"
+    ],
+    "topics": [
+      "物质与数学"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Quanta Magazine",
+      "region": "international",
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "originalTitle": "The Year Mathematics Changed Forever",
+      "publishedAt": "Wed, 23 Dec 2026 15:18:59 +0000",
+      "retrievedAt": "2026-12-23T21:25:22.361Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:25:19.871Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 30,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "The Year Mathematics Changed Forever",
+      "intro": "A look at how a flood of AI-powered proofs reshaped mathematics in a single year. And how it changed how mathematicians feel about their work.",
+      "paragraphs": [
+        "In October 2025, Quanta Magazine published a video titled 'A Once-in-a-Century Proof: The Kakeya Conjecture.' Hong Wang and Joshua Zahl proved the Kakeya conjecture in three dimensions. That problem had stumped generations of mathematicians.",
+        "One year later, on October 6, 2026, OpenAI released 722 math papers produced by an AI model. Among them was a proof of the Kakeya conjecture in four dimensions. In Quanta's 2026 'Biggest Breakthroughs in Mathematics' video, it does not merit a mention.",
+        "Emily Buder started producing Quanta's 2026 math video in September. A succession of problems posed by Paul Erdős had fallen to AI. This included his 80-year-old unit distance conjecture. OpenAI had just announced a solution to the Navier-Stokes equation. That is one of the seven Millennium Prize Problems.",
+        "On November 20, 2026, Levent Alpöge announced that he and Anthropic's Claude had proved the Riemann hypothesis. That is another Millennium Prize Problem. Mathematicians had worked on it for 167 years.",
+        "Buder interviewed 30 mathematicians. She heard childlike excitement. They were excited about answers they never expected to see in their lifetimes. She also heard bewilderment, anxiety, and grief. Often these feelings lived in the same person. She heard much about 'beauty.' Galyna Livshyts of Georgia Tech broke into tears teaching analysis. She was moved by the beauty of a proof. She asked herself if anyone would care about it in 50 or 100 years.",
+        "A week before publishing the 2026 'Biggest Breakthroughs in Mathematics' video, OpenAI released a purported proof of the abc conjecture. Hours after the video posted, OpenAI announced a solution to the Birch and Swinnerton-Dyer conjecture. That was the third Millennium Prize Problem solved in a little over three months."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:35:16.602Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-24/2026-12-24-the-year-mathematics-changed-forever.webp",
+      "alt": "纸张上的抽象几何线条与神经网络节点相连",
+      "caption": "数学与人工智能交汇的抽象图景",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-24-why-we-can-t-get-enough-of-dystopian-stories",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "我们为什么爱看反乌托邦故事",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-24",
+    "intro": "从《黑镜》到《沙丘》，讲述‘世界变糟’的故事为什么这么受欢迎？一位文学研究者给出的答案，可能和你想的不太一样。",
+    "paragraphs": [
+      "打开电视或视频网站，你会发现一个现象：最吸引人的故事，常常发生在最糟糕的世界里。剧集有《人生切割术》《黑镜》，还有新出的《银翼杀手2099》；电影有《沙丘》和《饥饿游戏》；连今年的布克奖，也颁给了M·约翰·哈里森的小说《一切的终结》。从这些例子看，21世纪最受关注的一批文化作品，都属于‘反乌托邦’，也就是想象未来变得更坏的故事。",
+      "可是，我们本来已经在担心人工智能、气候变化，还有下一场大流行。为什么休息的时候，还要主动去看一个更糟的世界？英国温彻斯特大学英美文学高级讲师马特·莱加特在接受《对话周刊》播客采访时说，他不完全同意‘因为我们的时代特别糟，所以大家才爱看反乌托邦’这个解释。他提醒说，人类经历过比今天更糟的年代；但今天有一个不同之处：我们处在一个‘高度媒介化’的时代，坏消息几乎就在指尖上，随时能刷到。看多了，世界会显得比它本来更像反乌托邦。",
+      "回看历史，反乌托邦小说其实一直在记录当时社会的焦虑。工业革命带来的技术剧变，推动了科幻小说的出现；极权主义的兴起，催生了奥威尔的《一九八四》；冷战时期，又出现了一批关于世界末日的故事。换句话说，每一代人都在用一个‘未来的坏世界’，说出自己对当下的担心。",
+      "人们常常称赞反乌托邦作家‘预言’了未来，但莱加特认为这是一种误解。他说，这些作品本质上是对未来的警告。如果奥威尔知道自己‘猜对’了那么多，他会非常惊恐，因为他写这些的目的，正是为了阻止那些事情真的发生。",
+      "那么，看了几十年糟糕的未来，我们是不是已经看腻了？莱加特说，我们其实进入了一个‘反乌托邦疲劳’的阶段。你躲不开它：电视上有，电影里有，小说里有，然后新闻里也有。他还认为，我们对人性本身正变得越来越悲观。于是他提出一个建议：别再把‘更好的社会’当成天真的幻想，而应该把乌托邦当作一种思想实验——邀请我们重新审视自己生活的世界。",
+      "在一个越来越难想象美好未来的世界里，莱加特说，我们需要的是乌托邦思考和写作的回归。"
+    ],
+    "topics": [
+      "心理与情绪",
+      "流行与网络文化"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "The Conversation",
+      "region": "international",
+      "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+      "originalTitle": "Why we can’t get enough of dystopian stories",
+      "publishedAt": "2026-12-23T16:05:31Z",
+      "retrievedAt": "2026-12-23T21:28:30.742Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:28:29.714Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-24/2026-12-24-why-we-can-t-get-enough-of-dystopian-stories.webp",
+      "alt": "旧书上方悬浮着灰暗城市剪影",
+      "caption": "反乌托邦叙事中的城市想象",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-24-5-440ef5",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "林巧稚：一生未育，接生5万婴儿，愿做一辈子值班医生",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-24",
+    "intro": "1983年4月22日，林巧稚在病床上弥留之际，仍喊着‘产钳、产钳……’；她一生未曾婚育，却亲手迎接了5万多个新生命。",
+    "paragraphs": [
+      "1983年4月22日，一位老人躺在病床上，已经到了生命的最后时刻。弥留之际，她仿佛又回到了紧张的手术台前，突然急切地喊道：‘快拿来！产钳、产钳……’护士拿来一个东西塞在她手里，几分钟后，她的脸上露出了平静安详的微笑，‘又是一个胖娃娃，一晚上接生了3个，真好！’这是她临终前留下的最后一句话。这位老人一生未曾婚育，却亲手迎接了5万多个新生命。她曾说，自己愿意做一辈子的值班医生。她，就是林巧稚。",
+      "1921年，20岁的林巧稚考入北京协和医学院。八年后，她以优异成绩毕业，成为北京协和医学院第一位毕业后留院工作的中国女医生。在当时，妇产科还不是一个受到广泛重视的领域，女性的生育健康也面临着诸多挑战。林巧稚却选择了这个专业，希望用医学知识帮助更多女性平安度过分娩难关。",
+      "新中国成立前的一个夜晚，风雨交加。忙碌了一天的林巧稚刚刚就寝，门外突然传来急促的叩门声。一名中年男子冒雨赶来求诊，说家中有人难产，情况十分危急。林巧稚不顾劳累，拎起出诊包便冲进了雨中。她赶到一座狭小的四合院里，只见一间低矮的小屋里躺着一个辗转呻吟的产妇。‘大夫，这是第三胎了，前两个都是这样“走”的啊！’产妇的丈夫悲戚地向林大夫诉说着。林巧稚立即给产妇做了检查：胎位不正、盆腔狭窄、宫缩无力，而且胎膜已经破裂，羊水外溢。她一边进行紧急处理，一边安慰惊慌失措的家人：‘不用害怕，孩子能生下来。’经过一番紧张的救治，孩子终于平安降生了。一家人激动得不知说什么好。林巧稚这才注意到，这户人家家境十分困难。她没有收取诊费，反而从包里拿出几张钞票放在桌上，并对家人说：‘钱不多，留下给她买点吃的，有事再来叫我，不要耽误。’这样的事情，在她行医生涯中并不少见。她常年在出诊包里备着钱，遇到贫困患者，除了尽力救治，还会想办法接济。",
+      "对林巧稚来说，救治一位产妇，并不意味着医生的责任就此结束。新生命降生之后，如何让孩子真正活下来，同样是她牵挂的事情。1962年春天，一封来自内蒙古的求助信送到了林巧稚手中。‘我是怀了第五胎的人了，前四胎都没活成，其中的后三胎，都是出生后发黄夭折的。求你伸出热情的手，千方百计地救救我这腹中的婴儿……’这位孕妇在信中恳求道。林巧稚判断，这很可能是新生儿溶血症。但当时，这种病的患者还没有被治愈的先例。面对这个棘手的病例，她没有轻易拒绝，而是查阅国内外资料，召集专家讨论，反复研究治疗方案，最终决定接诊。",
+      "孩子出生后，果然出现了黄疸。起初只是脸部发黄，随后黄疸逐渐蔓延，不到3个小时，全身皮肤都变得蜡黄。林巧稚和同事们决定采用脐静脉换血的办法。她先把听诊器放在自己手心捂热，再轻轻贴到婴儿胸前，仔细观察孩子的情况，同时用手势示意医护人员控制抽血和输血的速度。第一次换血后，孩子的肤色逐渐由黄转红。但林巧稚没有放松警惕。她判断还需要继续治疗，随后又安排了两次换血。三天后，第三次换血顺利完成。整整七天，林巧稚始终牵挂着这个孩子。最终，婴儿身上的黄疸明显消退，病情逐渐稳定。这一病例成为新中国首例成功救治的新生儿溶血症病例。为了感谢林巧稚和医护团队，孩子的父母给他取名‘协和’。",
+      "‘我就是离不开病人，一天见不着我的病人就心烦意乱。’林巧稚几十年如一日，始终坚持在临床第一线，直到病重住院前夕，她还坚持每周看一次门诊。生命的最后时刻，林巧稚仿佛又回到了那个熟悉的产房。半个多世纪里，她曾无数次守候在产床旁，迎接新生命的到来。对于林巧稚而言，医生的职责从来不只是一份职业，而是一生都放不下的牵挂。如今，她走了，但她曾迎接过的那些生命，仍在继续成长。"
+    ],
+    "topics": [
+      "妇产科医生",
+      "医学史",
+      "人物"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576758.shtm",
+      "originalTitle": "一生未育接生5万婴儿，她愿做一辈子值班医生",
+      "publishedAt": "2026-12-23 09:12",
+      "retrievedAt": "2026-12-23T21:30:27.296Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:30:26.305Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "The Doctor Who Delivered 50,000 Babies",
+      "intro": "A Chinese doctor named Lin Qiaozhi spent her life helping mothers and newborns, as reported by Science Net.",
+      "paragraphs": [
+        "Lin Qiaozhi died on April 22, 1983. Near the end, she imagined she was back in the delivery room. She called out for forceps. Then she smiled and said, 'Another fat baby — I delivered three tonight!' She never married or had children. She delivered more than 50,000 babies. She said she wanted to be a duty doctor for her whole life.",
+        "In 1921, Lin Qiaozhi entered Peking Union Medical College. Eight years later, she graduated with excellent results. She became the first Chinese woman doctor to stay at the college after graduation. At that time, obstetrics was not widely valued. Lin chose this field to help women safely through childbirth.",
+        "Before 1949, on a stormy night, a man knocked urgently at her door. His wife was in difficult labor at home. Lin grabbed her medical bag and rushed into the rain. In a small courtyard house, she found the mother in pain. The baby was in abnormal position. The mother had a narrow pelvis, weak contractions, and ruptured membranes. Lin treated her and told the family, 'Don’t be afraid — the baby can be born.' The baby was born safely. Lin saw the family was poor. She did not charge them. She left money on the table and said, 'Buy some food. Call me again if needed.'",
+        "In spring 1962, a letter came from Inner Mongolia. A woman wrote: 'I am pregnant with my fifth child. The last three died after turning yellow.' Lin judged it was likely newborn hemolytic disease. At that time, no patient with this disease had been cured in China. Lin reviewed literature and discussed with experts. She decided to take the case. After birth, the baby’s skin turned yellow — first on the face, then all over within three hours. Lin warmed her stethoscope in her hand before placing it on the baby’s chest. Her team performed umbilical vein exchange transfusion. They did three exchanges. For seven days, Lin watched closely. The jaundice faded. This became New China’s first successful treatment of newborn hemolytic disease. The parents named the baby 'Xiehe'.",
+        "Lin said, 'I just cannot leave my patients. If I don’t see them for one day, I feel restless.' She kept seeing patients weekly until she was hospitalized. Her last words were about delivering babies. She is gone now, but the lives she welcomed are still growing."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:34:04.220Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 15,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-24-18-5cbbc2",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "李健称寻找《再别康桥》曲作者十八年，对方后来看到其演唱会视频",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-24",
+    "intro": "李健在演唱会上说，自己找了《再别康桥》的曲作者十八年；不久之后，对方在网上看到了这段视频。",
+    "paragraphs": [
+      "最近，歌手李健在宁波开了一场演唱会。唱完《再别康桥》之后，他在台上说了一段和这首歌有关的话。他说，这首歌自己早在2008年就翻唱过，多年来一直未能联系上曲作者黄山，希望通过此次演出让对方看到，并主动提出支付相应版权费用。",
+      "这段话被人拍下来传到网上。曲作者黄山看到视频以后，主动联系了李健一方。据黄山回应，李健方已经与其取得联系。",
+      "这件事里容易被忽略的一点是，付费是李健自己主动提出来的。翻唱别人的歌，不是把旋律再唱一遍这么简单。一首歌有写词的人，有写曲的人，演唱者要用这两样东西，需要先得到许可，再支付相应的费用。",
+      "作为背景，一首歌的署名栏里，词作者和曲作者都是具体的人。人们在播放器里、在演唱会上听到的，往往是唱歌的声音；但那段旋律不是凭空出现的，它出自某个人的工作。所以当一位歌手要唱别人写的歌，面对的不只是音符，还有一个有名字的人，以及这个人应当被尊重的权利。",
+      "真正难的地方，是找不到人。愿意付费，也得先找到能收这笔钱的人。这件事里的十八年，就卡在这一点上：一方一直在找，另一方此前并不知道有人在找自己。最后把两边连起来的，是网上流传的一段视频。黄山看到了它，才知道有一位歌手在找自己。",
+      "对听歌的人来说，这个故事留下一个很小的动作。下次听一首歌时，看一眼播放器里的歌曲信息，找一找词曲作者那两栏，把名字念一遍。一段旋律能被记住十八年，是件了不起的事；而写它的人，也应该被找到。"
+    ],
+    "topics": [
+      "音乐版权",
+      "翻唱授权",
+      "李健"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753830.shtml",
+      "originalTitle": "唱了18年才找到曲作者 律师解读李健翻唱《再别康桥》是否合法",
+      "publishedAt": "Wed, 23 Dec 2026 23:18:57 +0800",
+      "retrievedAt": "2026-12-23T21:32:10.541Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-23T21:32:08.719Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-23-50f4ae",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "汕头马拉松赛道串起英歌舞、工夫茶和鱼丸蚝烙",
@@ -3171,257 +3404,6 @@
       "src": "/editorial/2026-12-05/2026-12-05-cd96ac.webp",
       "alt": "冷灰色调下，线装古籍与修复工具的抽象剪影。",
       "caption": "先问诊，再动手，古书修复的耐心。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-05-why-did-big-pharmaceutical-companies-abandon-ant",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "大药厂为什么退出了抗生素研发",
-    "category": "living",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-05",
-    "intro": "抗生素曾经让医生觉得没有什么做不到，可今天全球最大的十八家制药公司里，有十五家已经完全退出了这个领域。",
-    "paragraphs": [
-      "上世纪三十年代，医生刘易斯·托马斯在波士顿见过这样一幕：病人已经奄奄一息，几乎肯定救不回来，用上药之后，几个小时里脸色就开始好转，第二天人已基本恢复正常。他后来在书里写，那一代医生觉得自己赶上了一个全新的世界，仿佛没有什么是不可能做到的。让他们如此震惊的，是刚刚出现的抗生素。美国的数据也能看出这道转折：1900到1937年间，传染病死亡率平均每年下降2.8%；而从1938到1952年，这个速度变成了每年8.2%。抗生素不是唯一的功臣，在它出现之前死亡率就已经在下降，但它出现之后，下降曲线明显变得更陡。",
-      "可抗生素和别的药不一样。阿司匹林今天止痛的效果，和1897年刚合成出来时差不多，药没变；被抗生素杀死的细菌却在不断进化出防御手段，变成越来越难对付的耐药菌株。医院里常见的耐甲氧西林金黄色葡萄球菌（MRSA）就是例子：它1960年代在英国首次被发现，今天医院获得的葡萄球菌感染中约40%是这种耐药菌，而本世纪初这个比例还超过50%。作者把这比作一场‘红皇后竞赛’——必须不停奔跑，才能留在原地。世界卫生组织的数据显示：2023年，全球六分之一的实验室确诊细菌感染对治疗它的抗生素耐药；2018到2023年，在监测的病原体与抗生素组合中，超过40%耐药性上升，平均每年上升5–15%。世卫组织估计，2021年全球有470万例死亡与抗生素耐药相关；到2035年，仅治疗耐药细菌感染的费用预计每年就达4120亿美元，另有每年4430亿美元的生产力损失。",
-      "一边是如此紧迫的需求，另一边却是大公司的集体离场。药物科学家唐纳德·基尔施在《药物猎手》里指出：1950年代每家大型制药公司都设有抗生素研究部门；到1990年，‘许多最大的美国制药公司已将抗生素研究边缘化，或干脆砍掉’。1999年，罗氏退出抗生素发现；到2002年，百时美施贵宝、雅培、礼来、安万特、惠氏都终止或大幅缩减了抗生素项目；辉瑞是最后几家坚持者之一，也在2011年关闭了主要的抗生素研究中心。今天，十八家最大的制药公司里有十五家完全放弃了抗生素市场。皮尤中心2021年的报告指出：在约38家有抗生素处于临床开发的公司中，只有两家进入全球销售额前五十名；在研产品中超过95%由小公司承担，而这些公司中超过70%属于‘预营收’（pre-revenue），即尚未有任何自主研发、商业化并上市的产品。",
-      "抗生素并不是一开始就这么难找。让青霉素真正变成药物的，不只是弗莱明1928年的偶然发现，更是一条可以重复的搜索路线，它出自罗格斯大学的微生物学家塞尔曼·瓦克斯曼。他研究土壤里的一类细菌，叫放线菌（actinomycetes）。1940年听说青霉素进展时，他说：‘这些英国人发现了霉菌能做什么。我知道放线菌能做得更好。’1943年，他的团队找到两株放线菌，一株来自土壤样本，一株来自鸡的喉咙，它们产生的物质能杀死结核、鼠疫、兔热病等多种细菌，这就是链霉素，他因此获得1952年诺贝尔生理学或医学奖。链霉素更重要的价值是提供了一张蓝图：收集土壤样本，培养里面的细菌，看哪一种能产出抗菌物质。此后的许多抗生素，都是沿着这条路找出来的。",
-      "但这条路越走越窄。作者认为，大公司退出背后有三个互相加强的原因。第一是科学上的：随着时间推移，发现新的、有希望的抗生素候选变得越来越难。第二是经济上的：就算找到了，它的潜在市场往往很小或不确定，尤其与其他类别药物相比。第三是监管上的：美国食品药品监督管理局（FDA）对临床试验设计等环节的要求更严格，让本来就不算吸引人的抗生素前景变得更不划算。三者叠加，把大公司一步步推离了这个领域。",
-      "值得留意的是，退出并不等于人类不再需要新抗生素。今天还在做这件事的，大多是还没有任何产品上市的小型生物技术公司。皮尤报告明确指出：‘超过95%的在研产品由小公司承担，而非曾主导该领域的大型制药公司’，且‘超过70%的公司被视为预营收状态’。这不是某一家公司的短视，而是科学难度、市场回报和监管成本共同塑造的结果。下一次拿到一盒抗生素时，也许可以多想一层：是什么让一门曾经让医生觉得无所不能的科学，变成了生意上最难算的一笔账。"
-    ],
-    "topics": [
-      "抗生素研发",
-      "制药产业激励",
-      "耐药性"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Construction Physics",
-      "region": "international",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "originalTitle": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
-      "publishedAt": "Fri, 04 Dec 2026 13:02:09 GMT",
-      "retrievedAt": "2026-12-05T03:51:23.093Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:51:21.432Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 39,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Why Big Drug Companies Left Antibiotics Behind",
-      "intro": "A Construction Physics article asks why big drug companies walked away from antibiotics, even as resistant infections rise.",
-      "paragraphs": [
-        "Antibiotics are one of the most important medical discoveries of the 20th century. Thanks to drugs like penicillin, streptomycin, and tetracycline, deaths from infection dropped dramatically. Diseases like tuberculosis — once untreatable — became treatable. Between 1938 and 1952, infectious disease mortality declined by 8.2% per year on average, up from 2.8% per year from 1900 to 1937.",
-        "Bacteria evolve defenses against antibiotics, giving rise to resistant strains that become harder to treat. MRSA — methicillin-resistant Staphylococcus aureus — was first observed in Britain in the 1960s. Today, about 40% of hospital-acquired staph infections are MRSA. The WHO says the world faces an antimicrobial R&D crisis, with few new medicines in the pipeline. Between 2018 and 2023, antibiotic resistance rose in over 40% of monitored pathogen-antibiotic combinations. WHO estimates antibiotic resistance was linked to 4.7 million deaths globally in 2021.",
-        "Most large pharmaceutical companies abandoned antibiotic research. In the 1950s, every major pharmaceutical company had an antibiotics research unit. By 1990, many of the largest American companies had marginalized or dropped antibiotic research. Roche pulled out in 1999. By 2002, Bristol-Myers Squibb, Abbott Laboratories, Eli Lilly, Aventis, and Wyeth had all terminated or severely downsized their programs. Pfizer shut down its main antibiotic research center in 2011. Today, fifteen of the eighteen largest pharmaceutical companies have abandoned the antibiotic market entirely.",
-        "Most new antibiotic development now happens at small biotech firms, not large pharmaceutical companies. A 2021 Pew brief notes that of the 38 or so companies with antibiotics in clinical development, only two rank among the top 50 pharmaceutical companies by sales. Over 95% of products in development are being studied by small companies. More than 70% of those companies are pre-revenue — meaning they have no previously developed, commercialized, and marketed product on the market.",
-        "The article identifies three mutually reinforcing reasons. First, the science became harder: it became increasingly difficult to discover promising new antibiotic candidates. Second, the economics weakened: even if a new antibiotic was found, its market was often small or uncertain — especially compared to other drug categories. Third, regulation grew stricter: more stringent FDA rules for clinical trial design made antibiotic development even less attractive.",
-        "The golden age of antibiotics began before penicillin. Salvarsan (1910) and sulfonamides (1930s) came first. But streptomycin — discovered in 1943 by Selman Waksman’s team from soil actinomycetes — became the blueprint. It killed bacteria causing tuberculosis, bubonic plague, and tularemia. Waksman won the 1952 Nobel Prize in Medicine. His method — collect soil, culture actinomycetes, screen for antimicrobial agents — launched the ‘Waksman platform’ and led to aureomycin and others. Today, the challenge is not just scientific discovery — it’s making antibiotic development economically sustainable."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:58:52.198Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 27,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-04-kaboom-how-to-study-the-science-of-explosions",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "工厂、糖厂、货船爆炸背后：科学家仍在研究爆炸的物理",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-04",
-    "intro": "一场工厂爆炸、一间糖厂、一艘运化肥的货船——它们看上去毫不相干，背后却是同一件事：能量被憋住了，然后突然冲出来；而科学家正想弄清楚，这股能量什么时候会熄灭，什么时候会轰然炸开。",
-    "paragraphs": [
-      "2025年10月11日早上，美国田纳西州希克曼县的一家工厂发生爆炸。这家工厂生产的是用于雪崩控制、采矿和军事行动的爆炸装置。当天早上7点45分左右，主厂房炸开，接着是一连串爆炸。事后统计，这一系列爆炸共消耗了超过10.4吨炸药，原来的大厂房被炸成了一个大坑。冲击波还损坏了另外九栋建筑，其中两栋在800米之外。有16人在爆炸中死亡，还有更多人受伤。至于那个早上到底哪里出了问题，至今没有定论。",
-      "让人意外的是，爆炸不一定需要明显的炸药。2008年，美国佐治亚州一家糖厂爆炸，14人遇难，造成爆炸的竟是空气里浓密的糖粉尘。整块的糖自己不会爆炸，可磨成细粉混进空气，再被点着，就很危险了。2015年台湾台北一场派对上，人们撒出的彩色粉尘被高温灯光点燃，数百人被烧伤，15人死亡。1947年，美国得克萨斯城一艘运化肥的货船爆炸，连1600公里外的丹佛都感到地面在震，附近的船也跟着炸了，得克萨斯城当地房屋、建筑和汽车被毁，共581人遇难。",
-      "这些看似不相干的事故，其实有共同点：能量被憋住了，无处可去。爆炸就是能量的突然释放，物理上叫动能。一颗鞭炮，是火花点燃了燃料，燃料迅速燃烧；把喷雾罐丢进火里，罐里的东西受热膨胀，最后把罐子撑破；蒸汽管过热又没有泄压阀，也会炸开；一颗垂死的恒星内部压力积得太多，就会变成超新星。憋住能量的，可能是一个铁罐，也可能是把原子连在一起的化学键。",
-      "爆炸和普通的火，区别在速度和压力。火在烧燃料时，热量和能量慢慢散到周围；爆炸则快得多，能量释放得太急，形成一道高压的波，穿过气体、液体或固体，把前面的东西摧毁。田纳西那次爆炸后，32公里外都有人说感觉到了这道波。如果这道波跑得比声音还快，声速大约是每秒343米，它就叫做冲击波，会发出又响又脆的声音。科学家还按火焰传播的速度给爆炸分类：比声音慢的叫爆燃，比声音快的叫爆轰。台北派对的粉尘火是爆燃，田纳西工厂那次是爆轰。",
-      "研究爆炸，不只是为了防它。得克萨斯农工大学的爆轰科学家伊莱恩·奥兰说，得先知道是什么引起了爆炸，才能想办法阻止它。但反过来，只要能控制住，爆炸释放的能量也能派上用场：火箭和高速飞机靠它起飞，滑雪场用它主动引发小雪崩，避免形成大雪崩，矿山用它把矿石从地下炸出来。密苏里科技大学的凯瑟琳·约翰逊说，人们通常觉得爆炸只会把东西弄坏，可高压高温也能造出新东西——金、银、铂这类贵金属的形成需要很高的能量，地球上很多这样的金属，可能很久以前就在宇宙的剧烈爆炸中诞生。",
-      "难就难在控制。奥兰说，爆炸背后的物理定律其实很简单，可整个过程复杂得让人头疼：同样一个火花，在这种材料里可能自己就灭了，换一种情形，就是一声巨响。科学家现在还在研究，燃料或者环境的细小变化，怎么会决定一场反应是无声无息地熄灭，还是一路炸到底。奥兰说：‘爆炸会把旧的东西一扫而空，然后一切重新开始。’"
-    ],
-    "topics": [
-      "物质与数学",
-      "脑与认知"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/explosion-science",
-      "originalTitle": "KABOOM! How to study the science of explosions",
-      "publishedAt": "Thu, 03 Dec 2026 11:30:00 +0000",
-      "retrievedAt": "2026-12-03T21:41:29.720Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-03T21:41:24.636Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Science of Explosions",
-      "intro": "Explosions can destroy buildings, but scientists also study them to make useful energy safer and more controlled.",
-      "paragraphs": [
-        "On October 11, 2025, a cool fall morning in Hickman County, Tenn., turned into a disaster. At about 7:45 a.m., the main plant of Accurate Energetic Systems exploded. That company builds explosive devices for avalanche control, mining, and military operations. A series of detonations used more than 10.4 metric tons (23,000 pounds) of explosives. A crater replaced what had been a large building. The blast launched a shock wave that damaged nine other buildings, including two that were 800 meters (a half mile) away. Tragically, 16 people died. More were injured.",
-        "Explosions do not always need obvious explosives. In 2008, thick airborne sugar dust ignited at a sugar refinery in Georgia and killed 14 people. Solid sugar, on its own, will not explode. But when finely ground and mixed with air, it can. In 2015, hot lights triggered an explosion of colored dust at a dance party in Taipei, Taiwan. Hundreds of partygoers were burned; 15 died. In 1947, a cargo ship carrying fertilizer exploded in Texas City. The blast was so powerful it shook the ground in Denver, Colo., nearly 1,600 kilometers (1,000 miles) away. It triggered nearby ships to explode, and shock waves destroyed homes, buildings, and cars in Texas City. In all, 581 people died.",
-        "Such uncontrolled and accidental blasts are dangerous. Unfortunately, they’re also common, says Elaine Oran. That’s one reason researchers study explosions. 'We need to know what’s causing them in order to stop them,' she says. Oran is a detonation scientist at Texas A&M University. But blasts also can prove useful. When something explodes, it releases a lot of energy. If a deliberate explosion can be controlled, its energy can be harnessed. In some instances, 'We need rapid releases of energy.' They power spaceships or planes that go very fast. Explosions also are used to control avalanches in the mountains. In mining, they help release valuable minerals from the ground. High pressure and energy can forge new materials. Catherine Johnson is a mining and explosives engineer at the Missouri University of Science and Technology. Precious metals such as gold, silver, and platinum require high energy to form. Many of these materials on Earth likely formed in space long ago as part of powerful cosmic explosions. 'That’s often the way new things happen,' says Oran. 'An explosion gets rid of everything old, and you start over again.'",
-        "An explosion releases a huge, sudden burst of kinetic energy. This can happen in many ways. In a firecracker, a spark ignites fuel that quickly combusts. If you throw an aerosol can into a fire, its contents heat up and expand until the container bursts. Without a release valve, a steam pipe that overheats can explode. A dying star goes supernova when too much pressure builds up inside it. What all these have in common is energy that can’t be contained — whether by a physical object or the bonds that hold atoms together. High speed and pressure set an explosion apart from a fire. A fire releases heat and energy that dissipate into the surroundings as it burns fuel. An explosive blast moves faster and releases energy so quickly that it forms a destructive wave of high pressure. That pressure can move through gases, liquids or solids. 'It destroys what’s in front of it,' says Oran.",
-        "There are many ways to trigger an explosion. A mechanical blast happens when pressure builds so high inside a closed space that it breaks the container. A chemical reaction may ignite fuel or create a sharp change in pressure. Nitroglycerin, for example, is so unstable that it can explode if dropped. As the reaction moves through the explosive material, it produces hot, expanding gases and high pressure that can’t escape fast enough. Flame speed describes how quickly a flame moves through something. If it moves slower than sound, it’s a deflagration. If the flame’s speed is faster than sound, the blast is called a detonation. The dance party fire in Taiwan was a deflagration. The Tennessee explosion was a detonation. A nuclear blast arises when atomic nuclei split apart or quickly smash together. Such weapons are horrifically powerful and destructive. Scientists are now exploring how various types of explosions may spark and spread in different types of materials — and how big blasts may differ from small ones. They’re probing how small changes to the fuel or the setting may impact whether a reaction fizzles or builds to full detonation. In each case, says Oran, they’re asking 'deep questions based on simple physical principles.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-03T21:46:17.533Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-04-f70d72",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "中国科大实现固态钍核光钟双谱线闭环运行",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-04",
-    "intro": "中国科学技术大学陈宇翱、张志强、潘建伟等团队在掺钍氟化钙晶体中，利用148纳米连续激光探测钍-229核跃迁，首次在同一套系统上实现b、c两条核跃迁谱线的闭环锁定，连续运行30小时；在1万秒平均时间下频率不稳定度达1.2×10⁻¹³。",
-    "paragraphs": [
-      "我们平时看时间，靠的是钟摆、石英，或者原子钟里原子的振动。现在，科学家把计时的‘摆锤’又往里推了一层，推到了原子核。中国科学技术大学陈宇翱、张志强、潘建伟等组成的团队，实现固态钍-229核光钟闭环运行，连续运行30小时；该工作贯通了从钟激光研制、核跃迁激发到闭环运行的完整技术链条。",
-      "我们熟悉的原子钟，用的是原子外层电子在两个能级之间跳动的频率。核光钟把计时基准换成了原子核内部的跃迁。与目前主流电子跃迁光钟相比，核光钟理论上有望达到更高的准确度与稳定度。同时，核跃迁频率对精细结构常数等基本物理常数的变化更为敏感，使核光钟在暗物质探测、标准模型检验等基础物理研究中具有重要潜力。此外，基于掺钍晶体的固态核光钟有望在保持较高准确度的同时，进一步提高系统集成度、缩小体积，具有广阔的应用前景。",
-      "难的地方在于，怎么用激光稳定地读出原子核的跃迁，再让整套系统自己把自己锁住。团队将一台1187纳米红外激光器锁定于超稳光学腔，经三级倍频产生148.4纳米真空紫外连续光；光束在掺钍氟化钙晶体中的光程仅为1.8毫米。研究人员扫描激光频率并记录透射光子数。晶体中钍核的局部环境不同，因此呈现出不同的吸收谱线。团队分辨出D中心的四条四极分裂谱线和O中心的一条较宽谱线，并选取其中最强、最窄的b线作为频率基准。",
-      "随后，团队使用同一套装置锁定c线，并分别测得核钟锁定于b、c两条谱线时的输出频率。为独立检验闭环运行时的频率稳定度，团队在反馈环路之外，使用以氢钟为频率参考的光学频率梳测量核钟的输出频率，结果与根据光子计数统计涨落估算的结果一致。该工作在1万秒平均时间下，频率不稳定度达到1.2×10⁻¹³。11月30日，相关成果发表于《物理评论快报》。",
-      "除中国科大团队外，欧洲维也纳工业大学团队和清华大学丁世谦团队此前均基于核跃迁b线已实现闭环运行。中国科大团队工作的关键进展在于先后实现b、c两条谱线的闭环锁定，表明同一套核光钟系统能够在两条不同的核跃迁谱线上运行。晶体内部电场会使钍核原本单一的跃迁分裂为若干相邻谱线。两条谱线对温度变化的响应显著不同：温度升高时，b线频率略有上升，c线频率则明显下降，且c线频率变化幅度约为b线的十倍。",
-      "核钟可靠运行要求锁定频率准确位于谱线中心，且锁定方法本身不引入频偏。团队在两条温度响应相反的谱线上均验证了这一要求，验证结果均符合上述要求。双谱线锁定不仅增加了可选工作点，更为核钟原位感知晶体温度并补偿热频移提供了新途径。"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575711.shtm",
-      "originalTitle": "中国科大取得核光钟研制的重要突破",
-      "publishedAt": "2026-12-02 15:58",
-      "retrievedAt": "2026-12-03T21:42:35.414Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-03T21:42:32.016Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "A Big Step Toward Nuclear Clocks",
-      "intro": "Chinese researchers have taken an important step toward a new kind of clock based on the atomic nucleus.",
-      "paragraphs": [
-        "Scientists at the University of Science and Technology of China have achieved an important breakthrough in nuclear optical clock development. They realized closed-loop operation of a solid-state thorium-229 nuclear clock on two nuclear transition lines. The work was published in Physical Review Letters on November 30.",
-        "Nuclear optical clocks are based on transitions inside the atomic nucleus. Unlike current optical clocks that rely on electron transitions, nuclear clocks could achieve higher accuracy and stability. Their frequencies are also more sensitive to changes in fundamental constants, making them promising for dark matter detection and tests of the Standard Model.",
-        "The team used a calcium fluoride crystal doped with thorium-229 nuclei. They locked an 1187-nanometer infrared laser to an ultra-stable optical cavity, then generated 148.4-nanometer vacuum-ultraviolet light via three-stage frequency doubling. The light traveled only 1.8 millimeters through the crystal. The system ran in closed loop for 30 hours.",
-        "Thorium nuclei in the crystal occupy different local sites. This leads to multiple absorption lines. The team resolved four quadrupole-split lines from the D center and one broader line from the O center. They selected the strongest and narrowest line — labeled b — as the frequency reference. Then they locked the same setup to another line — labeled c.",
-        "Earlier teams — including those from Vienna University of Technology and Tsinghua University — had achieved closed-loop operation on the b line alone. The USTC team’s key advance is achieving closed-loop operation on both b and c lines using the same system. Temperature changes affect the two lines oppositely: when temperature rises, the b-line frequency increases slightly, while the c-line frequency decreases significantly — about ten times more than b.",
-        "The clock achieved a frequency instability of 1.2 × 10⁻¹³ at 10,000 seconds of averaging time. The 148-nanometer all-solid-state ultra-stable laser system and the closed-loop locking system were both developed independently by the team. This work completes the full technical chain — from laser development and nuclear excitation to closed-loop operation."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-03T21:45:29.977Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-04/2026-12-04-f70d72.webp",
-      "alt": "冷灰纸面上半透明晶体方块，内部有细密光纹与冷蓝光点",
-      "caption": "晶体中的核跃迁，被稳稳锁住。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-11-30-bbd82f",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "火星上的五星红旗，为什么用卷轴的方式展开",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-11-30",
-    "intro": "在第十二届全国科普讲解大赛上，黑龙江省科学技术厅代表队的冯浩凯讲了一个细节：那面跨越亿万公里抵达火星的五星红旗，是借鉴传统卷轴的结构自主舒展的。",
-    "paragraphs": [
-      "一面国旗在火星上展开，看上去像一个仪式，其实是一道工程题。在第十二届全国科普讲解大赛上，黑龙江省科学技术厅代表队的冯浩凯讲的正是这道题：五星红旗跨越亿万公里到达火星之后，怎样在火星表面自主舒展？据科技日报报道，答案藏在一个很老的结构里——卷轴。",
-      "科研团队借鉴传统卷轴的结构，创新设计国旗锁紧释放结构。“锁紧”是收着，“释放”是打开。可以把它想成一幅卷起来的画：旅途中必须收得紧紧的，不能松，也不能碰坏；到了地方，再靠这套结构自己展开。报道用“自主舒展”来形容国旗在火星表面的状态——没有人能上去扶一把，也没有人能在旁边拉一下，展开这件事只能由结构自己完成。",
-      "报道提到，轻量化设计、严酷火星环境等一道道难关，都被科研人员逐一攻克。这两个方向为什么难，不难体会：旗子要跟着探测器走完亿万公里，远距离运输中，重量从来是件大事；而火星表面的温度、气压、沙尘和地面差别很大，材料得在这样的条件下依然可靠。这两个要求还常常互相牵扯：想让材料更抗造，往往就更厚重；想减轻重量，强度又要重新想办法。结构和材料，就这样被放在一起反复掂量。",
-      "所以这面国旗的意义，不只是好看。它把一个国家的符号送到了另一个星球，而支撑这个符号的，是卷轴、锁紧、释放这些非常朴素的东西。老办法并没有过时，只是被换到一个更难的地方去用。"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "工程与制造"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科技日报",
-      "region": "mainland",
-      "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621440.html",
-      "originalTitle": "黑龙江省科学技术厅代表队冯浩凯：火星上升国旗，背后藏着哪些巧思？",
-      "publishedAt": "2026-11-30",
-      "retrievedAt": "2026-11-30T02:47:58.450Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-11-30T02:47:57.166Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-11-30/2026-11-30-bbd82f.webp",
-      "alt": "冷灰纸面上卷轴展开红色织物的抽象结构",
-      "caption": "卷轴式展开，让旗帜在火星自主舒展。",
       "kind": "editorial"
     }
   }
