@@ -1,5 +1,281 @@
 [
   {
+    "slug": "2026-12-25-7f2996",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "张弥曼：一个说话软软的人，敢做最硬的事",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-25",
+    "intro": "90岁的古生物学家张弥曼，声音像越剧一样轻柔，却用整整两年时间，一层层磨掉一块2.8厘米的鱼化石，画了540多张图，推翻了教科书里关于‘鱼怎么上岸’的结论。",
+    "paragraphs": [
+      "你呼吸一次，大约3秒钟。而从最早的鱼尝试用鼻腔和肺呼吸空气，到你刚刚完成的这一次呼吸，中间隔着4亿多年。其间没有一行文字，没有一个见证者。要回答‘人怎么学会呼吸’，得先回答‘鱼怎么上了岸’。",
+      "20世纪上半叶，教科书里的说法是，属于肉鳍鱼类的总鳍鱼类长着内鼻孔，可以不靠鳃直接呼吸空气，因此它是四足动物的祖先。这一判断主要来自瑞典学派著名创始人之一埃里克·雅尔维克。1960年前后，张弥曼得到了一块距今4.1亿年的早期肉鳍鱼类杨氏鱼化石。那时没有计算机断层扫描（CT），她只能用瑞典学派发明的‘连续磨片法+蜡模复原’：利用连续磨片机，每层只磨掉50微米（即1毫米的1/20），再在显微镜下精确绘制截面结构；共磨540多层，画图耗时5000多个小时；最终堆叠蜡片建成放大立体头骨模型——发现杨氏鱼没有内鼻孔。",
+      "这个发现意味着，曾被全世界视为‘登陆先锋’的古鱼，根本不具备上岸资格。一条被写进教科书的演化路径，被张弥曼推翻了。她的导师雅尔维克最明白这一发现的冲击，后来对她说：‘That is enough.’（够了，别太过分了）；又曾指着化石说：‘This is a damned fish.’（这是一条恶魔鱼）。张弥曼反复比对导师所依据的标本，发现其内鼻孔所在部分保存都不完整。她说：‘我没有办法同意他（雅尔维克）的意见。’1982年，她发表论文《中国西南部云南省早泥盆世总鳍鱼类杨氏鱼的头颅》，古生物学界第一次见到没有内鼻孔的杨氏鱼。",
+      "张弥曼说话轻、慢，一句一句，清清楚楚；她的留苏同学兼好友、中国科学院院士汪品先评价她：‘话不多，分量却重。’她敢在飞机上签下本该逐级报批的国际合作协议；反对‘挂名’合作，坚持‘没有实际贡献，名字就不该在论文上面’；不按资历排位，而是支持有能力的年轻人——后来成为中国科学院院士的周忠和、朱敏、徐星，都是她托举起来的。",
+      "生病住院前，张弥曼每天按时‘到岗’，一周5天工作日加周六，仍觉时间不够用。她最放心不下的是《中国古脊椎动物志》鱼类部分，这项工作需梳理5亿年来鱼类演化资料，门类杂、材料多、难发表、不出名，年轻人不愿做。她说：‘全国能做古脊椎动物学系统研究的机构只有古脊椎所一家，如果我们这一代人不做完，这套书恐怕再也做不完了。’她给自己起的笔名叫‘尚能西’，出自苏轼《浣溪沙·游蕲水清泉寺》：‘谁道人生无再少？门前流水尚能西。’",
+      "如今，由于她的一系列研究成果，肉鳍鱼类起源研究的中心从欧美转移到了云南曲靖；一颗小行星、几种古生物、一个国际奖项，以她的名字命名。2018年，她获颁‘世界杰出女科学家奖’。她在巴黎联合国教科文组织总部领奖后下台时忘了拿奖杯。回国后被问及此事，她说：‘因为我老了啊，老了爱忘事，所以就忘了拿啊。’——她说的是事实。"
+    ],
+    "topics": [
+      "生命与演化",
+      "历史"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576815.shtm",
+      "originalTitle": "张弥曼：一个说话软软的人，敢做最硬的事",
+      "publishedAt": "2026-12-24 08:10",
+      "retrievedAt": "2026-12-24T21:26:38.664Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:26:37.273Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-25/2026-12-25-7f2996.webp",
+      "alt": "一块打磨中的鱼化石，旁边有磨针和素描纸。",
+      "caption": "一层层磨去岩石，露出远古的骨骼。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-25-5655f8",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "漆黑無光的深海，入夜後的生物大合唱究竟代表什麼？",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-25",
+    "intro": "中研院團隊在日本南鳥島外海、水深5,552公尺的海底記錄將近一年的海洋聲景，發現每天日落之後會出現兩種有規律的「黃昏合唱」，很可能就是提供給深海生物晝夜更迭的聲音線索。",
+    "paragraphs": [
+      "太陽落到海面以下，黑暗從海水上層一直延伸到海底。在日本南鳥島外海、水深5,552公尺的海底（拓洋第五海山東側），有一種聲音每天入夜後準時出現。不是鯨歌，也不是船聲，而是一群尚未確認身份的海洋生物組成的合唱。中研院生物多樣性研究中心林子皓副研究員與合作團隊，把錄音設備放置於此，記錄將近一年的海洋聲景，發現入夜後會出現兩種有規律的「生物合唱」，很可能就是提供給深海生物晝夜更迭的線索。",
+      "在這麼深的海底錄音，最大的挑戰是水壓。五千五百五十二公尺深的水壓，是地表大氣壓力的五百多倍，相當於每平方公分承受五百多公斤的重量。團隊使用耐壓6,000公尺等級的icListen HF水下麥克風與Gordon錄音機，搭載於耐壓8,000公尺的著陸平台「江戶之子1號」上；設備於2020年3月13日投放，2021年3月6日回收，全程每四小時錄音兩分鐘，每天累計12分鐘，總共蒐集到4,260分鐘的聲景。",
+      "錄音中混雜著船隻噪音、颱風噪音、環境聲及各種未知聲音。團隊把錄音切成一個個片段，逐段做傅立葉轉換，生成長期頻譜圖；再運用團隊2017年共同開發的機器學習演算法PC-NMF進行聲源分離，自動識別隨時間規律變化的頻率成分。結果發現兩種「黃昏合唱」：第一型頻率為1450～2100 Hz，幾乎只出現在晚上8點（UTC+10），主要發生於12月至隔年6月；第二型頻率為450～650 Hz，在晚上8點與午夜12點均有出現，主要發生於5月至9月；5月與6月兩種合唱會同時出現。",
+      "是誰在唱？研究團隊推測，第一型合唱較可能來自燈籠魚科（Myctophidae）魚類。這類魚棲息於200～1000公尺深的「深海散射層」，具有晝夜垂直遷徙習性：白天待在較深的水層避開掠食者，入夜才往上游到較靠近海面的水域活動、覓食。澳洲研究曾發現當地燈籠魚捕獲量多時，魚類合唱聲音也較大，推測該類魚是聲音來源；南鳥島第一型合唱的時序與頻譜特徵與之相似，因此列為候選名單。第二型合唱則尚未找到可比對的線索。不同月份出現的模式，林子皓比喻如同陸地上有的花春天開、有的花夏天開，反映海裡生物活動也有旺季或淡季；是否對應繁殖季，還需要更多資料比對和研究。",
+      "這些合唱有什麼意義？研究者提出合理推想：在無光深海，聲音可能承擔傳遞「天黑了」這一訊號的功能。若散射層生物能感知光線變化而入夜活躍，並發出可傳播至海底的合唱，則對於能感知聲音的底棲動物來說，或許就像「晚上了嗎？樓上又開始 Happy 了」。但這些現在都是推論，還需要更多底棲動物的行為或生理資料，才能檢驗牠們是否透過合唱得知晝夜規律。團隊亦錄得海豚社交溝通的哨音（whistles）以及齒鯨類用來回聲定位的喀噠聲（clicks），聲音持續到凌晨；並推測鯨豚可能藉由黃昏合唱來追蹤魚群動向。",
+      "這項研究還有重要現實意義。隨著越來越多國家和商業公司規劃開採深海礦藏，人為噪音很可能改變廣大區域的深海聲景。一旦黃昏合唱被採礦噪音掩蓋，是否會像城市裡的人工光害那樣干擾生物作息？例如，原先仰賴黃昏合唱調整時間節律的底棲生物，就會面臨嚴峻的生存挑戰。林子皓團隊希望藉由這次的研究成果，記錄海洋原始狀態的「基線資料」，讓開發後能有數據可以比對人為活動對自然聲景的影響；同時也希望「聲景評估」可以被看見，納入未來深海開發評估的指標。"
+    ],
+    "topics": [
+      "生命与演化",
+      "海洋与气候"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中研院研之有物",
+      "region": "international",
+      "url": "https://research.sinica.edu.tw/deep-sea-soundscape-evening-chorus-tzu-hao-lin/",
+      "originalTitle": "漆黑無光的深海，入夜後的生物大合唱究竟代表什麼？",
+      "publishedAt": "Tue, 22 Dec 2026 03:51:20 +0000",
+      "retrievedAt": "2026-12-24T21:28:15.744Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:28:14.554Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "The Evening Chorus on the Deep Seafloor",
+      "intro": "Thousands of meters down, where sunlight never reaches, the seafloor has its own daily soundtrack. And scientists think they may have found its evening alarm clock.",
+      "paragraphs": [
+        "Picture the seafloor, more than five thousand meters below the surface. Sunlight never gets there. It is dark all day and dark all night. Yet the place is far from silent. Every evening, a chorus begins. Lin Tzu-Hao, a researcher at Academia Sinica's Biodiversity Research Center, listens in.",
+        "Recording down there is hard, and water pressure is the main reason. At five thousand five hundred meters, the pressure is over five hundred times what we feel at the surface. That is more than five hundred kilograms pressing on every square centimeter. So the team uses tough ceramic underwater microphones. Sound waves squeeze the ceramic slightly, and that squeeze becomes a tiny electrical signal. The team tests equipment in a pressure chamber first. Lin says several sets were crushed before they ever reached the sea.",
+        "The recording package sinks freely to the seafloor. Batteries are limited, and nobody can swap them down there. So the recorder saves power. Every four hours, it records for just two minutes. That adds up to about twelve minutes a day. It ran from March 13, 2020 to March 6, 2021 and collected 4,260 minutes of sound. When the mission ends, a sound signal tells the package to drop its weights and float back up.",
+        "Back on land, the team turned sound into pictures called spectrograms. A math tool called a Fourier transform splits messy audio into simple waves at different frequencies. Then they used a machine learning method called PC-NMF. It hunts for patterns that repeat over time, without needing a library of labeled sounds. Two choruses showed up. The first sits between 1,450 and 2,100 hertz and mostly appears around 8 p.m. (UTC+10). It shows up mainly from December to June. The second is lower, between 450 and 650 hertz. It appears at 8 p.m. and at midnight (UTC+10), mainly from May to September. In May and June, both sing together.",
+        "So who is singing? Nobody knows yet. Recordings of ocean animals are surprisingly scarce. For the first chorus, the best guess is lanternfish. These fish rise toward the surface at night to feed, and sink deeper during the day. In Australia, researchers noticed the chorus got louder when lanternfish catches were high. The second chorus has no clear match yet. Lin says these are guesses, not answers.",
+        "Why would a chorus matter? Sound may carry hints of day and night to animals living in total darkness. Lin compares it to a quiet classroom. If you hear the playground suddenly get loud, you know recess has started. Whistles and clicks from dolphins and toothed whales were recorded too, lasting until early morning. Lin wonders if they use the chorus to track fish. Next, the team wants to play the chorus to seafloor animals and shift the timing. If the animals shift their schedule too, then sound may be setting their clocks. There is one worry, though. Plans for deep-sea mining could bring noise. If loud machines drown out the chorus, animals that depend on it could be in trouble. That is why the team wants to record the ocean's original baseline soundscape first."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:34:14.283Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-25/2026-12-25-5655f8.webp",
+      "alt": "深海海底向上扩散的声波与小鱼剪影。",
+      "caption": "深海入夜后，声音也有自己的节律。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-25-6389f2",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-25",
+    "intro": "冬天清晨6点50分，重庆丰都县高家镇的第一班“希望专线”到站，10多个孩子排队上车。12岁的秦轩以前上放学要走两个多小时。",
+    "paragraphs": [
+      "冬天的重庆天亮得慢。清晨6点50分，丰都县高家镇还罩着雾，阳光没上山脊，车灯先从雾里照过来——当天的第一班“希望专线”到站了。10多个孩子背着书包，排队上车。",
+      "12岁的秦轩也在这趟车上。他是桂花学校六年级学生，家住长江对岸，到学校直线距离约5公里。没开通希望专线之前，他上放学要走两个多小时。",
+      "这条上学路并不普通。从标题里的“车船接力”可以看出，山里的孩子要过长江、要走山路，路上不止一段，需要车和船接力。直线距离只有5公里左右，可孩子实际走的路绕得多；过去两个多小时的步行，就是这段距离在山里真实的样子。",
+      "如果只算时间，节省下来的两个多小时只是数学题。但对一个六年级的孩子来说，这部分时间原本要在冬天的雾里、在往返的路上度过，现在，他可以在专车上坐着，和同村的伙伴一起到学校。",
+      "清晨那束从雾里照过来的车灯，接走的不只是10多个书包。它把“上学”这件事从一场每天都要走很久的路，变成了一段有人接、有车等的行程。"
+    ],
+    "topics": [
+      "城市与公共",
+      "教育"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753996.shtml",
+      "originalTitle": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
+      "publishedAt": "Thu, 24 Dec 2026 11:05:19 +0800",
+      "retrievedAt": "2026-12-24T21:28:40.693Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:28:38.756Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-25-taliban-just-ousted-female-polio-vaccinators-one",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "阿富汗不再允许女性做脊灰疫苗接种员，一位年轻接种员的讲述",
+    "category": "living",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-25",
+    "intro": "一位入行时二十岁的阿富汗女性做了两年脊灰疫苗接种员；2026年11月，她被通知不能再去工作，她说自己哭了整整好几天。",
+    "paragraphs": [
+      "在阿富汗北部，一位入行时二十岁的女性做了两年脊灰疫苗接种员。2026年11月，主管通知她不能再去工作了。她说，听到消息后，她哭了整整好几天。她说：‘我们被剥夺了上学的机会，被挡在公共生活之外，现在连这份工作也被拿走了。’她只同意让NPR使用姓名首字母ZH，因为担心批评这项禁令会给自己带来麻烦。",
+      "这份工作来得并不容易。ZH在十一年级时被迫离开高中，离毕业只差一年。她曾准备大学入学考试，希望进入医学院；2023年，塔利班禁止女性上大学。她还参加过当地抗议，希望学校重新对女孩开放，但她说：‘为什么关闭我们的学校？我们也是人，也生活在社会中，也有权利。’结果她们被塔利班人员用巡逻车带走，关押在警察局从早上到傍晚，直到村里长者出面谈判才获释，但学校仍未重开。后来她学了裁缝，靠在家做的零工贴补家用。2024年，她得知脊灰疫苗接种行动在招人，报名成了接种员。这是当时阿富汗仍然对女性开放的少数工作之一。",
+      "她和两名同事组成一队：一人拿着片区地图，一人负责向居民宣传和沟通，她负责给孩子喂口服疫苗。行动开始前，她们先去分配的片区做‘微计划’，查看人口，登记新来的家庭。行动开始后，她们早上7点出门，下午4点收工，一条巷子一条巷子、一扇门一扇门地走，给新生儿到5岁的孩子接种；走完还要回头复查，看有没有漏掉的孩子。行动结束后，上级会来评估这个片区，确认没有孩子被落下。她说，从外面看这工作似乎简单，其实责任很重：漏掉一个孩子，整个队伍要被追责，而那个孩子可能因此得上脊灰——这种病没有治愈的办法，也没有 remedy。",
+      "2026年11月，新的接种行动开始前，她们先去做调查。回来以后，主管告诉她，女性不能再做接种工作，让她回家；如果家里有男性，可以由他来做这份工作。塔利班没有就此发布正式公告，但NPR采访的卫生官员确认，全国各地像她这样的女性接种员都被要求离开。这些官员要求匿名，因为阿富汗新刑法把批评政府列为犯罪。",
+      "一位卫生官员说，女性曾占接种员总数的约35%。同一时期，阿富汗的脊灰病例在回升：2026年迄今记录了50例，上一年是21例，是全球记录最多的。多数病例出现在南部，那里的女性本来就已经很难参与接种。在保守的阿富汗社会，许多家庭不允许非近亲（mahram）的男性进家门，偏远农村尤其如此；男性白天多在外做体力劳动，女性一般不能出门，也不愿被其他男性看见。ZH说，她工作的片区住着从偏远村庄迁来的人，社区很封闭，正因为她们是女性，才容易和这些家庭建立信任。男性接替之后，她说，这项任务几乎变得不可能完成。",
+      "世界卫生组织在给NPR的声明中说：‘女性卫生工作者在接触男性卫生工作者无法进入的家庭、与母亲和照护者沟通、建立对疫苗的信任方面，作用尤其重要。’世卫组织正在探索减少对接种行动干扰的办法。另一位卫生官员提醒，外国援助的削减让情况更糟。ZH认为，禁止女性学医不只是不让一部分人受教育，而是对整个医疗系统的一次重击：许多女性不能找男医生做检查和治疗，女医生、护士和助产士减少，偏远地区的缺口最大。她说：‘一个社会把一半人口从人才中排除出去，也就是在限制自己的未来。’她呼吁当局重新考虑这项决定。"
+    ],
+    "topics": [
+      "健康与医学",
+      "心理与情绪"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "NPR Health",
+      "region": "international",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "originalTitle": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "publishedAt": "Thu, 24 Dec 2026 05:00:00 -0500",
+      "retrievedAt": "2026-12-24T21:29:41.573Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:29:38.818Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "A Polio Worker Loses Her Job in Afghanistan",
+      "intro": "A young Afghan woman who spent two years vaccinating children against polio suddenly lost her job in November.",
+      "paragraphs": [
+        "At age 20, ZH got a job as a polio vaccinator in northern Afghanistan. She asked NPR to use only her initials because she fears repercussions from the Taliban. She earned a living and had a reason to step out of the home she shared with her parents. Two years later, she lost that position. In November, the Taliban banned women from working as vaccinators.",
+        "This was not her first setback. In grade 11, she prepared for the university entrance exam with the hope of enrolling in medical school. In 2023, the Taliban banned women from studying at the university. 'I never imagined that my dreams would be destroyed,' she said. She then pursued vocational courses and odd jobs from home. In 2024, she joined the World Health Organization-backed polio vaccination campaign.",
+        "She vaccinated children from newborns to 5-year-olds in remote districts of Kunduz Province. She worked with two colleagues: one held the map, the other served as an advocate/mobilizer. They went door to door and revisited neighborhoods to check for missed children. The work was extremely demanding. If a child missed the vaccination, the team was held accountable — and the child could contract polio, a disease for which there is no cure.",
+        "Health officials familiar with the matter confirmed that female vaccinators across the country were being asked to leave. They asked not to be identified because the new criminal code categorizes speaking ill about the government as a crime. Afghanistan is witnessing a resurgence in polio cases, with the highest number recorded globally. 'There were 50 polio cases recorded so far in 2026,' one official said, up from 21 cases the year before. Women made up about 35% of vaccinators. The World Health Organization said the change has serious implications both for the women affected and for program delivery. It said female health workers play a particularly important role in reaching households that male health workers may not access.",
+        "ZH said she felt deeply saddened and hopeless. 'I wept for days, because there was nothing I could do.' She said women had already been denied education and public life — now this job was taken too. In many conservative families, men who are not mahram (close male relatives) are not allowed to enter homes to vaccinate children. She warned this will make it harder to reach children and could raise polio cases. She also warned that barring women from studying medicine is a serious blow to Afghanistan's entire healthcare system. She urged authorities to reconsider women's participation in the vaccination program and the entire healthcare sector."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:33:30.676Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-25-866756",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "流失海外的文物，正在被追索回家",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-25",
+    "intro": "中新网一篇纪实报道，记录的是新时代追索返还流失文物的工作——那些离开故土的文物，如何被盼回来。",
+    "paragraphs": [
+      "有一类东西，看着不大，却装着很大的分量。报道开头就说，文物承载灿烂文明，传承历史文化，维系民族精神。",
+      "可回望近代，许多珍贵的文物被迫远离故土、颠沛海外。",
+      "报道把新时代追索返还流失文物的工作，称作一项需要“纪实”的工程。追索，是去找、去要、去谈；返还，是让它们真正回到故土。这项工作不是今天做明天就结束，它更像是长跑：要有依据，要有对话，要有耐心，也要有人一直记着这件事。报道用了“祖国对它们的期盼”这样的说法。",
+      "这件事值得听，还因为它悄悄改变了我们对“文物”的理解。当一件文物离开故土，它流失的不只是一件器物，还有一段本该和它一起被讲述的历史。",
+      "下次你在博物馆里站着看一件老物件，可以想一想一个问题：它为什么会在这里？有的答案是它一直都在；有的答案是，它是被找回来的。"
+    ],
+    "topics": [
+      "流失文物",
+      "文物追索返还",
+      "文化遗产"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754201.shtml",
+      "originalTitle": "新时代追索返还流失文物工作纪实",
+      "publishedAt": "Thu, 24 Dec 2026 19:27:23 +0800",
+      "retrievedAt": "2026-12-24T21:30:13.294Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-24T21:30:12.046Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-24-the-year-mathematics-changed-forever",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "2026年，数学界最密集的一波突破几乎都来自人工智能",
@@ -3124,286 +3400,6 @@
       "src": "/editorial/2026-12-06/2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br.webp",
       "alt": "抽象蝎子轮廓与细密刚毛，上方有柔和气流弧线",
       "caption": "从刚毛到气流：一种安静的感知",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-06-b7eafb",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "吴新智：和主流观点唱反调，寻找人类起源真相",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-06",
-    "intro": "一位中国古人类学家，从化石里读出了和主流不一样的答案，然后用近四十年去检验它。",
-    "paragraphs": [
-      "人类究竟起源于哪里？是从非洲走出的早期现代人逐渐扩散到世界各地，还是世界不同地区的古人类都曾为现代人的形成作出贡献？20世纪80年代以来，现代人起源的问题成为古人类学界研究与争论的焦点。当时国际学术界的主流观点是“非洲起源说”，这种观点主张所有现代人都是由从非洲走出的智人进化而来，他们在不同地区均替代了本土的古老型人类而成为霸主。但基于对中国古人类化石的研究，一位中国学者提出了不同的线索。他，就是吴新智。",
-      "吴新智最初选择的并不是古人类学。因为母亲体弱多病，他从小便希望将来能够学医。1951年，在大连医学院进修期间，他选择了解剖学，并由此结识了著名人类学家吴汝康。在吴汝康的指导下，吴新智逐渐接触到人体形态与人类演化研究，并对这个领域产生了浓厚兴趣。1957年，吴新智考入中国科学院古脊椎动物与古人类研究所，师从吴汝康，正式走上古人类学研究之路。此后的很长一段时间里，他把精力放在中国古人类化石上。面对一件件出土的头骨、牙齿和其他骨骼材料，他反复进行测量、比较，试图从不同年代、不同地区的化石中，找到中国古人类体质形态演变的线索。他参与发现和研究郧西、淅川直立人化石及丁村智人化石，深入研究大荔人等中国古人类化石。",
-      "这些看似细微的形态差异，逐渐指向一个更大的问题：中国古人类与今天生活在这片土地上的人群之间，是否存在演化上的联系？1976年，吴新智与张银运在一次学术讨论会上提交《中国古人类研究报告》，提出中国不同地区、不同时期的古人类化石具有一些共同的形态特征，显示出一定的连续性。1978年，两人正式发表相关研究成果。这项研究，为吴新智后来参与现代人起源问题的国际讨论奠定了基础。",
-      "1984年，吴新智与美国学者M. H. Wolpoff、澳大利亚学者A. G. Thorne共同提出现代人起源的“多地区进化说”，认为现代人由世界不同地区的古人类在长期演化和基因交流中逐渐形成，而非单纯由走出非洲的人群取代其他地区的古人类而来。1998年，吴新智正式提出中国人类进化的“连续进化附带杂交”假说，认为中国古人类的演化以本土连续性为主，同时伴有与其他地区古人类的基因交流。这一假说成为“多地区进化说”的重要组成部分。这一观点提出后，在国际古人类学界引发了持续争论。",
-      "但吴新智并不满足于已有的化石证据。随着分子生物学的发展，DNA研究逐渐成为探索人类起源的重要手段。为了更全面地了解不同学派的研究成果，已经年过七旬的吴新智开始从头学习生物学知识，尝试从新的证据中寻找支持和检验自己观点的依据。他说：“我是为搞清我们中国人是从哪来而学的。”",
-      "2013年，吴新智获得人类学终身成就奖“金琮奖”。颁奖者金力教授，正是他在学术观点上的“对手”之一。这或许是对一位科学家最好的致敬：我不同意你的观点，但我尊重你追求真相的严谨与勇气。所有的科学研究都是在争论中推进的，不同观点者相互支持、相互促进，有利于探索科学奥秘和真相。吴新智（1928年6月2日—2021年12月4日），中国科学院院士，古人类学家。正如他所说：“我们只是在接近真相，什么时候抵达，谁也不知道。”对于一位研究人类起源的科学家而言，也许重要的从来不只是找到一个答案，而是始终愿意用新的证据，重新认识我们自己。"
-    ],
-    "topics": [
-      "历史",
-      "人类起源"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575790.shtm",
-      "originalTitle": "吴新智：和主流观点唱反调，寻找人类起源真相",
-      "publishedAt": "2026-12-04 08:09",
-      "retrievedAt": "2026-12-06T02:30:28.330Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T02:30:25.158Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-06-how-the-world-wiped-out-smallpox-for-under-two-b",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "消灭天花花了不到二十亿美元，却差点没能发生",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-06",
-    "intro": "一场几乎所有人都认为不可能成功的全球行动，最后只花掉相当于修十几英里高速公路的钱，而它离失败只差一点点。",
-    "paragraphs": [
-      "大多数人直到天花真的要消失的前几年，还不相信这件事能够做到。可它做到了：按今天的钱算，全球消灭天花总共花了不到两亿美元，大约相当于修十几英里美国州际公路的造价。方法也朴素得出奇。消灭天花的队伍管自己叫“根除者”，他们不追求给所有人接种，而是围着病人画一个圈，把病人接触过的人和病人身边的人一起接种，用一圈免疫力把病毒围死。他们还让孩子报告身边有症状的人，用现金奖励去寻找最后剩下的病例，并不断发明更便宜、更容易铺开的办法。故事的结局人人都知道，但它当年差一点就没能发生。",
-      "二战结束后的十年，医学界几乎相信没有什么做不到。战时研究带来了抗生素的黄金年代：青霉素让细菌感染大幅减少，链霉素成为第一种有效的结核病药物，最早的脊髓灰质炎疫苗也问世了。杀虫剂则让疟疾在美国、欧洲、东亚和许多岛国被清除。弗雷德·索珀被称为‘Arch Eradicationist’（字面意为‘首席根除者’），他在1950年代主导消灭城市黄热病，也把天花赶出了西半球几乎每一个国家。但这些成果得来不易，守住更难。1950年代喷气式客机让长途旅行猛增，旅行隔离越来越难执行，花很多年才清掉的病，可以在几个小时之内被重新带回来。于是人们开始想做更大的事：在全球范围根除疾病，由刚成立不久的世界卫生组织来协调。1952年，世卫组织和联合国儿童基金会发起消灭雅司病的行动；1955年又发起消灭疟疾的行动。雅司病的全球病例减少了大约95%，疟疾在几十个国家被清除。相比之下，天花几乎排不上议程。1953年，世卫组织即将离任的总干事提议用五年时间消灭天花，多数国家的代表表示反对，理由是那只是一个区域性问题，而且一旦行动失败，会损害世卫组织的公信力。",
-      "今天回头看，这个反差有点奇怪：疟疾还在，天花却没了。原因不完全是科学。疟疾根除靠的是喷洒杀虫剂，简单直接；而要够到穷国里足够多的人接种天花疫苗，就得面对更复杂的文化和政治障碍，还得大举投入当地的公共卫生基础设施。有人担心这会滑向社会主义式的再分配。所以疟疾计划更讨人喜欢，尤其讨美国喜欢——1949年苏联阵营退出世卫组织之后，美国在其中的影响力相当大。十年后苏联回归世卫组织，最先做的事之一，就是把消灭天花重新提上桌面。1958年，苏联卫生部副部长维克托·日丹诺夫提出方案。他指出，苏联在天花已经消灭之后仍然继续给人群接种，就是为了防止从邻国输入；美国也一样，每年花大约一亿五千万美元用于常规接种和输入防控，相当于今天的十亿美元左右。与其各自防守，不如由世卫组织牵头，把剩下还有天花流行的国家，主要在非洲和亚洲，接种完，十年之内一劳永逸地根除它。更何况，一种冻干天花疫苗刚刚被开发出来，能在炎热气候下保存好几年，而苏联可以按工业规模供应。他们最终为这场行动提供了超过十亿剂疫苗。",
-      "决议一致通过，却没有附带经费。时任世卫组织总干事马尔科利诺·坎道仍然怀疑天花根本不可能被根除，美国的注意力也还在疟疾上。此后八年，天花计划几乎是空转：世卫组织每年在疟疾根除上花约一千三百万美元，在天花上只有几十万美元；疟疾有五百多名专职人员，天花只有一名全职医学官员和几位兼职顾问。每一个计划都要熬过预算之争、外交优先顺序的变化、战争和领导层更替，不只是世卫组织的，还有每一个参与国的。最后活下来的只有天花计划。1963年，美国发现疟疾根除计划超支，干脆完全撤掉了资金，那个计划实际上就此瓦解。",
-      "天花的生机，来自一条绕远的路。1964年，西非开始了一场消除麻疹的行动，推手是当时的上沃尔特（今布基纳法索）卫生部长，钱来自美国新成立的援外机构。问题是这场行动没有长期方案：一支队伍在一个地区接种完就离开，等他们走后，新出生的孩子已经足够多，疫情又可以重新暴发。麻疹传播极快，不持续维持高接种率就很难压住。就在这支队伍陷入困境的时候，流行病学家唐纳德·亨德森登场了，天花的命运也从这里开始转弯。天花最终确实被消灭了，代价不到两亿美元。可回头看，真正难住的从来不是疫苗，也不是钱，而是在预算、政治和怀疑里把一件事做到底。它离失败，只差那么一点点。"
-    ],
-    "topics": [
-      "历史",
-      "全球时事"
-    ],
-    "ageBands": [
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Works in Progress",
-      "region": "international",
-      "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
-      "originalTitle": "How the world wiped out smallpox for under two billion dollars",
-      "publishedAt": "Fri, 04 Dec 2026 14:02:35 GMT",
-      "retrievedAt": "2026-12-06T02:32:06.229Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T02:32:04.356Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "Smallpox: An Improbable Victory for Under Two Billion Dollars",
-      "intro": "A Works in Progress article explains how the world erased smallpox despite long odds.",
-      "paragraphs": [
-        "For years, most people did not believe smallpox could be eradicated until a few years before it happened. Attempts to eradicate other diseases were costly and less effective than hoped. Budgets were tight. The United States wasn’t interested. The infrastructure needed to reach people in the poorest and most remote places seemed unimaginable. The final campaign cost under two billion dollars in today’s money. That is roughly the cost of building a dozen miles of American interstate highway.",
-        "Eradicators used a strategy called ring vaccination. They did not try to vaccinate everyone. They vaccinated those who had been in contact with an infected person. They also vaccinated others surrounding them. This built a ring of immunity to stop the infection spreading. They asked children to report people with symptoms. They offered cash rewards to find the last remaining cases. They continually invented cheaper and more scalable techniques.",
-        "In the decade after World War II, medicine seemed full of possibility. Wartime research had ushered in a golden age of antibiotics. Penicillin slashed bacterial infections. It became a one-shot cure for diseases like syphilis and yaws. Streptomycin became the first effective treatment for tuberculosis. The first polio vaccine was introduced. Some of the first chemotherapies were introduced. Insecticides helped eliminate malaria across the United States, Europe, East Asia, and many island nations. The newly formed World Health Organization launched global campaigns against yaws in 1952 and malaria in 1955. The yaws campaign reduced global cases by around 95 percent. Malaria was eliminated across dozens of countries. Smallpox was barely on the agenda.",
-        "In 1953, the WHO’s outgoing director general proposed a five-year smallpox eradication program. Most countries’ delegates pushed back. They argued it was a regional problem. They feared a failed campaign would damage the WHO’s credibility. Later, the Soviet Union returned to the WHO. They revived the idea of smallpox eradication. Viktor Zhdanov, the Soviet deputy health minister, laid out his proposal in 1958. The Soviet Union continued to vaccinate its population against smallpox. It had already eliminated smallpox. It did this to prevent reintroduction from neighboring countries. A freeze-dried version of the smallpox vaccine had recently been developed. It could last years in hot climates. The Soviet Union could offer it in industrial quantities.",
-        "The resolution passed unanimously. But it came without the necessary funding. Marcolino Candau, then the WHO’s director general, remained skeptical. He doubted smallpox eradication was possible at all. The United States was still focused on malaria. For the next eight years, the smallpox program ran on almost nothing. The WHO spent roughly $13 million annually on malaria eradication. It spent only a few hundred thousand dollars on smallpox. Malaria had over five hundred dedicated staff. Smallpox had just one full-time medical officer and a few part-time consultants. The malaria eradication program effectively collapsed in 1963. The United States saw it running over budget. It withdrew its funding entirely.",
-        "Smallpox found a lifeline in a roundabout way. It came from a measles elimination campaign in West Africa. That campaign began in 1964. It was lobbied for by the health minister of Upper Volta. Upper Volta is now Burkina Faso. It was funded by USAID. The measles program had no long-term plan. By the time teams finished vaccinating one area and moved on, enough new children had been born. A new outbreak could occur. Measles spread very quickly. Without continuously maintaining high levels of vaccination, it was hard to contain."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T02:36:22.390Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-06/2026-12-06-how-the-world-wiped-out-smallpox-for-under-two-b.webp",
-      "alt": "细线勾勒的环形与交错弧线组成的抽象图案",
-      "caption": "围合与协作的抽象轮廓",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-05-b08538",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "郭永怀答应给女儿买的棉鞋没买成，天上多了一颗以他命名的星",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-05",
-    "intro": "1968年冬天，一位父亲答应给在草原插队的女儿买一双棉鞋，却没能等到兑现的那一天。他叫郭永怀。",
-    "paragraphs": [
-      "1968年11月3日，正在青海核试验基地攻坚的郭永怀，在写给女儿的家书中写道：‘布鞋暂没有，你是否画个脚样寄来，待有了货一定买。这里有一种翻皮棉鞋，本想代你买一双，因为尺寸没有，没敢买。’那一年，郭永怀将17岁的女儿郭芹送到了呼伦贝尔插队，在最低温度可达零下40℃的寒冬里，女儿却没有一双过冬的棉鞋，因此写信向父亲求助。收到信后，郭永怀特意到科研基地的小卖部寻找鞋子，却因为不知道女儿的鞋码，最终没能买成，但这件事他却一直记挂在心上。",
-      "11月15日，他又给妻子李佩写了一张纸条：‘我准备把工作安排妥当之后回京一趟，估计在20号之后。鞋过西宁时买，鞋号码似乎不统一，临时判断一下，大点也不要紧。’他还想着，等回京途中经过西宁，再为女儿把鞋买好。然而，谁也没有想到，这个再寻常不过的父亲承诺，最终却再也没有机会兑现。",
-      "1968年10月，59岁的郭永怀赴青海核试验基地，为我国第一颗热核导弹发射试验做准备。在海拔3000多米的高原上，他和同事们一起，在极端困难的条件下坚持工作。他原本计划在11月20日之后返回北京，却因基地的工作迟迟未能安排妥当，一再推迟行程。12月4日，他在试验中取得了关键突破，捕捉到了一个重要的线索。为了尽快将数据带回北京汇报，他顾不上休息，匆匆收拾行囊，将文件层层包裹装入公文包，连夜从青海赶往兰州，准备换乘飞机回京。",
-      "尽管中央为了保护科学家，特意叮嘱尽量不要乘坐夜航飞机，但郭永怀为了节省时间，经常选择乘飞机，他说夜航打个盹就到了，第二天可以照常工作。12月5日19时15分，郭永怀乘坐的飞机飞抵北京空域，降落过程中突发故障坠毁，不幸罹难。在郭永怀遇难22天后，我国第一颗热核导弹试验成功，氢弹的武器化得以实现。同年12月25日，郭永怀被中央授予‘烈士’称号。",
-      "早在1956年，当时已经是美国康奈尔大学终身教授的郭永怀，在美国放开中国留学生离境禁令后，便着手执行几年前就已做出的决定：放弃国外优越的科研条件和生活待遇，回到朝思暮想的祖国。此前，为了回国，他拒绝签署美国方面的保密协议，也没有申请加入美国国籍。临行前，担心美国方面以他掌握涉密资料为由阻挠，他在欢送宴上，将自己多年积累的研究手稿付之一炬。面对妻子的惋惜，郭永怀却说：‘没关系，知识都在科学家的脑袋中，他们拿不走。’1956年9月，郭永怀携妻女踏上归国之路。回国后，郭永怀把研究方向从熟悉的航空工程拓展到国家急需的科研领域。他参与了我国近代力学事业的规划和建设，带领科研人员开展相关研究，培养了一批年轻人才。1960年，我国原子弹研制进入关键阶段，郭永怀受命担任第二机械工业部第九研究院副院长，负责组织核武器研制中的力学研究，为原子弹的设计和试验提供支持。此后，他又投身导弹和人造卫星的研制，为我国国防科技事业的发展作出了重要贡献。",
-      "由于长期从事绝密工作，和家人聚少离多，郭永怀女儿年幼过生日时向他要礼物，他只好满怀歉意地指着天上的星星说，以后天上会多一颗星星，那就是爸爸送你的礼物。1970年4月24日，‘东方红一号’卫星成功发射。他的女儿终于收到了这份迟来的生日礼物。2018年7月，国际小行星中心又将编号为212796号的小行星正式命名为‘郭永怀星’。当年父亲指给女儿看的那片星空，如今又多了一颗以他名字命名的星星。那个曾经为了祖国事业奔波、无暇陪伴家人的父亲，终于以另一种方式，将对家人的牵挂和对祖国的热爱，永远留在了星空之中。"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "历史"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575857.shtm",
-      "originalTitle": "郭永怀：他欠女儿一双棉鞋，却送给她一颗星星",
-      "publishedAt": "2026-12-05 09:26",
-      "retrievedAt": "2026-12-05T03:46:46.412Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:46:34.319Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Father Who Gave His Daughter a Star",
-      "intro": "A father at a secret base could not buy his daughter winter boots. So he promised her a star instead.",
-      "paragraphs": [
-        "In November 1968, Guo Yonghuai was working at a nuclear test base in Qinghai. His 17-year-old daughter Guo Qin had been sent to Hulunbuir. Winter temperatures there can fall to minus 40 degrees. She had no cotton shoes for winter. So she wrote to her father for help. On November 3, he wrote back. He said cloth shoes were not available. He asked her to draw the shape of her foot and send it. He had seen lined cotton shoes at the base shop. But he did not know her shoe size. So he did not dare to buy them.",
-        "He did not forget the shoes. On November 15, he wrote a note to his wife Li Pei. He said he would return to Beijing after November 20. He planned to buy the shoes in Xining on the way. Shoe sizes seemed inconsistent. He would judge the size on the spot. A little too big would not matter. It was an ordinary promise from a father. He never had the chance to keep it.",
-        "In October 1968, Guo Yonghuai went to the Qinghai nuclear test base. He was 59 years old. He went to prepare for China's first thermonuclear missile test. The base was at over 3,000 meters above sea level. He and his colleagues worked there in extremely difficult conditions. He originally planned to return to Beijing after November 20. His work kept delaying the trip. On December 4, he made a key breakthrough. He captured an important clue. To report the data to Beijing, he wrapped the documents. He packed them into his briefcase. He left Qinghai that night. He went to Lanzhou. He planned to take a flight to Beijing.",
-        "Central leaders had advised scientists not to take night flights. They wanted to protect the scientists. Guo Yonghuai often chose night flights anyway. He said a nap on a night flight meant he could work as usual the next day. On December 5 at 19:15, his plane reached Beijing airspace. During descent, it suffered a failure. It crashed. Guo Yonghuai died in the crash. Twenty-two days later, China's first thermonuclear missile test succeeded. That success meant hydrogen bomb weaponization was achieved. On December 25, Guo Yonghuai was awarded the title of martyr by the Central Government. In 1999, he was posthumously awarded the Two Bombs, One Satellite Meritorious Medal. He is the only scientist among the honorees who was also named a martyr.",
-        "In 1956, Guo Yonghuai was a tenured professor at Cornell University in the United States. After the U.S. lifted restrictions on Chinese students leaving, he carried out a decision he had made years earlier. He gave up his excellent research conditions and life in America. He returned to his beloved homeland. He refused to sign a U.S. confidentiality agreement. He did not apply for U.S. citizenship. Before leaving, he burned his research manuscripts at his farewell dinner. His wife expressed regret. He said: 'It doesn’t matter — knowledge stays in scientists’ heads; they cannot take it away.' In September 1956, he sailed home with his wife and daughter. Back in China, he shifted his research focus. He moved from aeronautical engineering to fields urgently needed by the nation. He helped plan China’s mechanics development. He led related research. He trained young talent. In 1960, he became deputy director of the Ninth Research Institute under the Second Ministry of Machine Industry. He organized mechanics research for nuclear weapons. Later, he contributed to missile and satellite development.",
-        "His work was highly classified. He spent long periods away from his family. When his daughter was young, she asked for a birthday gift. He pointed to the sky. He said a new star would appear there. That would be his gift to her. On April 24, 1970, China launched Dongfanghong-1. It was China's first satellite. His daughter finally received that delayed birthday gift. In July 2018, the International Minor Planet Center named asteroid number 212796 'Guo Yonghuai Star.' The sky he once pointed to now holds a star bearing his name. A father who could not buy a pair of boots left his daughter the whole sky."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:55:53.875Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-12-05-they-should-be-dead-how-snow-insects-survive-fre",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "雪地小虫为何能在冰点以下存活",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-05",
-    "intro": "一种在雪面上奔跑的小虫，身体里像是汇集了动物界好几种防冻办法。",
-    "paragraphs": [
-      "2000年代初，神经生物学家马尔科·加利奥在瑞典北部越野滑雪时，看见 tiny black specks 在雪面上快速爬动。它们是雪蝇，用细长的腿在零下温度中奔跑。加利奥很意外：‘它非常不寻常——看到一只昆虫，在我们需穿厚外套才能待住的亚冰点温度下，却非常高兴地在雪上飞快奔跑。’大多数昆虫及其幼虫过冬时进入休眠状态；雪蝇则不同，它一直保持活跃，直到被冻住。加利奥是西北大学的神经生物学家，专研神经网络如何响应温度变化，他想理解这种变温动物如何在真实世界极端温度中（如加州沙漠或斯堪的纳维亚雪山）生存。",
-      "冰冻的主要危险来自冰晶。当水温降至冰点以下，分子会围绕一个初始晶核迅速形成冰晶体；这些尖锐、扩大的冰晶可刺破细胞膜、撕裂细胞。体内结冰通常是致命的，除非生物能避免或耐受冰形成。此外，低温还会使折叠蛋白失稳、解折叠并聚集，干扰细胞过程，威胁整个生物体。",
-      "温带地区昆虫演化出抗冻策略：例如白蜡窄吉丁（emerald ash borer）幼虫在树皮下越冬，向血淋巴（insect blood）中注入甘油——一种小分子，可结合水分子、破坏冰晶晶格，从而降低血淋巴冰点、抑制冰晶形成，并可能稳定蛋白质。康奈尔大学昆虫生理学家布伦特·辛克莱发现，分布于加拿大温尼伯（其分布区北端）的休眠幼虫可耐受低至零下52摄氏度；其血淋巴中甘油含量是安大略省较暖冬季同类幼虫的两倍。",
-      "南极大陆有一种特有昆虫——南极蠓（Belgica antarctica），是南极最大的原生全年陆地动物。俄亥俄州立大学荣休教授戴维·登林格团队多次乘冰breaker赴美国帕尔默站（Palmer Station）研究它。该蠓仅在12月底至2月初的六周南极夏季活跃；其余时间处于类似休眠的滞育（diapause）状态。研究发现其体内甘油仅小幅上升，远不及温带昆虫显著；其真正策略是脱水——幼虫冬季失去约70%水分，使剩余水分不足以形成致命冰晶；同时合成热休克蛋白以稳定受冷胁迫的蛋白质；身体皱缩后代谢率骤降，以节省能量。",
-      "更极端的例子是阿拉斯加红平树皮甲虫幼虫：可在零下100摄氏度存活。当温度低于零下58摄氏度时，其幼虫失去一半水分，体内充满甘油和抗冻蛋白；剩余水分子不结晶，而是进入玻璃态——一种无序、类液态的固态。物理学家克里斯·本莫尔指出：‘你可以基本把它们冻起来，再升温，它们仍会恢复正常……就像恐怖片里的东西。’水通常不会自发形成玻璃态；这些幼虫的抗寒适应能阻止水分子运动，使其无法排成晶格。",
-      "上述昆虫均通过脱水、抗冻分子富集或玻璃化等方式进入休眠以节省能量。而雪蝇不同：它不休眠，却在亚零度环境中持续活跃。加利奥与同事对雪蝇基因组完成测序，发现其携带多种与动物界不同耐寒机制相关的基因——包括与南极鱼及冬眠北极哺乳动物相似的耐冻基因。‘它们是冷适应的集大成者：携带着动物界多种耐寒分子机制所对应的基因组合。’"
-    ],
-    "topics": [
-      "生命与演化",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "originalTitle": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "publishedAt": "Fri, 04 Dec 2026 15:16:26 +0000",
-      "retrievedAt": "2026-12-05T03:48:01.068Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:47:58.367Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 48,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-05/2026-12-05-they-should-be-dead-how-snow-insects-survive-fre.webp",
-      "alt": "冷灰色调下，一只抽象小虫停在带霜纹的雪面上。",
-      "caption": "雪面上的微小生命，自有御寒之道。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-05-cd96ac",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "江西启动明代珍本《万首唐人绝句》修复项目",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-05",
-    "intro": "一本几百年前用雕版印出来的唐诗选集，先请专家来“问诊”，再决定怎么修。",
-    "paragraphs": [
-      "一本几百年前用雕版印出来的唐诗选集，最近躺进了“诊室”。十二月四日，江西省图书馆召开了一场专家论证会，请来古籍保护与修复领域的五位专家，为“明嘉靖十九年陈敬学德星堂刻本《万首唐人绝句》修复项目”问诊把脉。所谓问诊把脉，就是动手之前先看清楚：这部书现在是什么状态，哪里最脆弱，接下来该怎么修。",
-      "先说书本身。《万首唐人绝句》由南宋鄱阳（今江西鄱阳）学者洪迈辑录。他把唐代各时期、各阶层诗人的绝句作品收集到一起，是研究唐诗的重要文献。",
-      "这次计划修复的，是明代嘉靖十九年陈敬学德星堂刻本。‘刻本’指用雕版印刷的书籍：将文字反刻于木板，刷墨覆纸印制而成。该版本距今已有近五百年历史。",
-      "编纂者洪迈是南宋鄱阳人，即今江西鄱阳；如今为其珍本召开修复论证会的单位，是江西省图书馆。一部由江西人辑录的典籍，数百年后在江西获得专业修复，体现地域文脉的延续。",
-      "修复古籍是系统性工程。专家论证会是项目启动的关键第一步，旨在形成科学修复方案。后续将依方案开展具体修复工作。"
-    ],
-    "topics": [
-      "历史",
-      "艺术与设计"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10743088.shtml",
-      "originalTitle": "江西启动明代珍本《万首唐人绝句》修复项目",
-      "publishedAt": "Fri, 4 Dec 2026 22:12:39 +0800",
-      "retrievedAt": "2026-12-05T03:49:34.092Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-05T03:49:33.146Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-05/2026-12-05-cd96ac.webp",
-      "alt": "冷灰色调下，线装古籍与修复工具的抽象剪影。",
-      "caption": "先问诊，再动手，古书修复的耐心。",
       "kind": "editorial"
     }
   }
