@@ -1,5 +1,212 @@
 [
   {
+    "slug": "2026-12-26-3-1-26dd3b",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "落后3球可多上1人：足球青训里的“弱队补强”探索",
+    "category": "culture",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-26",
+    "intro": "一支少年足球队落后三个球时，可以多上一名队员。重庆天才足球俱乐部用这条规则，试着不让一场大比分失利把孩子的心‘打散’。",
+    "paragraphs": [
+      "在青少年足球比赛中，净胜10球甚至更多的比赛并不罕见。重庆天才足球俱乐部是一家培训机构，服务于重庆市90多家中小学和幼儿园。2023年，俱乐部开始举办面向青少年和儿童、共有70多支不同年龄段球队参加的‘天超联赛’。开赛之初，大比分就频频出现，有的比赛净胜球超过20个。一些刚接触足球、参加培训没多久的孩子会在输掉比赛后号啕大哭，说‘我再也不踢足球啦’‘对手这么凶，我们怎么踢得过嘛’‘我球都没碰到’。",
+      "俱乐部因此着手设计‘弱队补强’规则。该规则只在U10及以下年龄段的比赛中使用：当甲队在比赛期间领先3球时，乙队就可以多上1人，启动规则无需征得对手同意；但一旦选择启动，乙队就要接受不管最终实际比分是多少，都将被以0:3的比分判负的结果。俱乐部总经理郭飞解释，联赛每场比赛都要分出胜负，打平会踢点球，同分球队按彼此胜负关系排名，所以净胜球对排名没有影响。",
+      "筹备‘天超联赛’时，他们也曾采用年龄分段、强弱搭配等常规方式来规避悬殊比分，但以兴趣培养为主的少儿足球比赛有着较多不可控因素：因为和学习冲突或家中有事，有的孩子临时无法参赛；有的队伍只要有一两个实力特别强的孩子上场，就能打破原本势均力敌的平衡；还有些刚接触足球的孩子虽然水平不够，但比赛欲望十分强烈。郭飞表示，制定这条规则的初衷是不能让一场大比分失利把球队和孩子们的心‘打散’了。",
+      "到目前为止，‘天超联赛’共有超过50场比赛启动了‘弱队补强’。从实际效果看，并没有出现因为胜负已定而比赛过早进入‘垃圾时间’、胜方不再全力以赴认真对待比赛等情况。郭飞解释，首先，落后方一旦启动‘弱队补强’，领先方的教练也会跟着进行人员调整，尽量安排所有替补队员都出场，孩子们的单纯赤诚决定了他们心里没有所谓‘保存实力’‘应付比赛’等概念；其次，因为不是每场比赛都能保证人员齐整，所以这一场获胜的队伍，可能在下一场就会成为启动规则的一方；而最重要的是，在启动过这一规则的比赛里，不乏落后方最终在比分上逆转的场次，虽然最终结果仍是0:3失利，但这样的比赛，双方其实都是‘赢家’。",
+      "法甲欧塞尔俱乐部球探拉希德·阿勒维在观摩了本届三大球运动会多场足球比赛后说：‘过于看重比赛结果对于青训来说不是一件好事，输掉比赛的一方同样有表现好的队员，我们更应该关注孩子们在比赛中展现出来的特点和克服困难的能力。’足球经纪人王长柱表示：‘让队员们通过比赛得到锻炼成长、吸引更多孩子参与、让每个人都有展现自己特点的舞台，才是青少年三大球运动会最大的意义。’"
+    ],
+    "topics": [
+      "体育",
+      "教育"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "新华体育",
+      "region": "mainland",
+      "url": "https://www.news.cn/sports/20261225/0bd7d5924b6b472baf4f87bb4a8c5b3f/c.html",
+      "originalTitle": "落后3球可多上1人：足球青训里的“弱队补强”探索",
+      "publishedAt": "2026-12-25T09:32:10+08:00",
+      "retrievedAt": "2026-12-25T21:25:36.110Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-25T21:25:34.484Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Down by Three, You Get an Extra Player",
+      "intro": "A youth soccer league in Chongqing tries a surprising rule to keep one-sided games from crushing young players' love of the sport.",
+      "paragraphs": [
+        "Youth soccer matches can end with huge score gaps. Some games have a goal difference of ten or even twenty. That can leave the losing team's players in tears. They may say they never want to play again. A training club in Chongqing decided to change this. It created a rule called 'weak team reinforcement'.",
+        "The club runs a league for children under age 10. It works with over ninety schools and kindergartens. In 2023, the league started with more than seventy teams. Early on, many matches were very one-sided. The club wanted to protect the children's passion for football. Under the rule, if one team leads by three goals, the other team can add one player. They do not need the opponent's permission. But the team that uses this will be recorded as losing 0 to 3. That result stays no matter what the actual score becomes.",
+        "Why not worry about goal difference? The league needs a winner in every match. If a game is tied, it goes to penalty kicks. Teams with the same points are ranked by their head-to-head results. So scoring more goals does not change the ranking. This means a strong team cannot gain an advantage by running up the score. The rule is really about keeping the game close and enjoyable.",
+        "So far, more than fifty matches have used this rule. It did not create garbage time. The winning team still played hard. When the trailing team added a player, the leading coach often made substitutions. Every substitute got a chance to play. Children do not think about saving energy for later. They just want to play. Also, a team that wins one week may be short of players the next week. So they might need the rule too. Importantly, some trailing teams actually reversed the score on the field. They still officially lost 0 to 3. But both sides felt like winners.",
+        "Youth sports are moving away from focusing only on results. A scout from a French club said that caring too much about results is not good for youth training. Losing teams can have good players. We should watch how children handle challenges. A football agent added that the biggest meaning is development. The goal is to attract more kids and give everyone a stage."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-25T21:33:40.962Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-26-4b0a1a",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "海底其实很吵：科学家用声音给海洋听诊",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-26",
+    "intro": "中央研究院生物多样性研究中心副研究员林子皓把麦克风送进深海，从鲸豚、鱼群和船只混在一起的声音里，读出海洋生态的健康线索。",
+    "paragraphs": [
+      "一九五六年，法国水下纪录片《沉默的世界》（Le Monde du silence）上映轰动全球，获得坎城影展最高荣誉的‘金棕榈奖’。这部彩色纪录片把五、六十公尺深的海底生态影像带到观众眼前，但因器材限制未配乐，水下画面相对安静，也让许多人从小留下‘海底一片宁静’的刻板印象。中央研究院生物多样性研究中心副研究员林子皓说：‘海里面可以说超级无敌吵的。’鲸豚会用哨音社交或回声定位；有些鱼类也用声音沟通，例如美国佛罗里达州沿海的黑鼓鱼，雄鱼在繁殖季（一月至四月）夜晚收缩鱼鳔周边肌肉，发出低沉鼓鸣求偶，一公里外都听得见；枪虾狩猎时快速闭合大螯，喷出高速水流发出空气爆裂声；再加上海浪与船隻声響，共同叠合成水下的‘声景’。",
+      "‘声景’指一个区域在一段时间内所有声音共同叠加起来的声音景观。依来源可分为三类：人类以外的生物活动制造的‘生物音’；无生命环境产生的‘地理音’，如风、雨、海浪；以及人类活动产生的‘人为音’，如船隻与机械运转声。在美国佛罗里达州沿海，黑鼓鱼在繁殖季一月到四月晚上发出的求偶声，甚至吵得周围居民不堪其扰——调查发现，正是这种低频鼓鸣声所致。",
+      "声音在水中传播速度约每秒1,500公尺，比在空气中快四倍以上，因为水分子间作用力强、弹性系数高；低频声音损耗较低，传播距离远、穿透力强。即使在地球最深的马里亚纳海沟挑战者深渊（约11公里深），科学家也曾录到浅层海洋由风暴引发的海浪声、海洋哺乳动物声及航運活動聲。对海洋生物而言，声音可用于觅食、求偶、找新家；珊瑚礁中，枪虾劈啪声、鱼类吐泡泡的咕噜声、海胆与无脊椎动物刮食藻类的沙沙声等背景音，可反映生态状况——若充满各类生物声音，推测此处生机蓬勃、生态稳固健康；若整日静悄悄，则可能生物活动较少、生物多样性较差。",
+      "鱼类没有外露耳朵，但内耳中有由碳酸钙组成的‘耳石’，能接收振动、刺激感觉毛细胞，感知声音频率与方向；侧线也含丰富神经，可敏锐侦测水流微弱振动。有些海洋无脊椎动物，如牡蠣、螃蟹、珊瑚，在幼生阶段就可能感知水下声音，科学家推测它们或透过平衡囊等微小机械感受构造感知水中粒子运动，但具体使用哪些器官、如何辨识声源，目前仍有待解答。研究发现，鱼、牡蠣与珊瑚等生物的幼生，曾对栖地声音产生反应，朝声源移动或增加定居；有研究人员在衰退珊瑚礁架设水下扬声器播放健康礁区录音，成功吸引珊瑚幼生与鱼类幼生返回；今年在纽西兰举行的珊瑚礁国际研讨会上，多个研究报告指出，播放健康珊瑚礁声音能大幅提高珊瑚幼生附著成功率。",
+      "林子皓起初研究台湾西岸白海豚，出海一趟需七、八小时，常仅瞥见几次。某次他在大肚溪出海口测试水下麦克风，耳機裡先出現像口哨的‘嗶嗶’聲，幾分鐘後才在離船數百公尺外看見白海豚背鰭——聲音比目視更早預告其到來。後來他參與中央氣象局在東北海域的海底觀測‘媽祖計畫’（MACHO），使用水深277公尺的麥克風，透過專用海纜將錄音傳回陸地；2018年同步赴日本發展深海聲景研究。團隊運用機器學習與聲源分離技術，將混雜的鯨豚、魚類與非生物聲音分開追蹤；林子皓將此研究比喻為幫海洋‘聽診’，聲景可提供海洋是否健康的線索。",
+      "林子皓與合作團隊彙整日本四處海域的聲景：水曜海山熱液噴口（錄音深度994–1,384公尺，有效錄音36.4小時）、南鳥島外海深海平原（水深約5,500公尺，有效錄音13.8小時）、三陸外海（深度250–1,011公尺，有效錄音29.3小時）、駿河灣（深度約1,686公尺，有效錄音18.9小時）。三陸外海與駿河灣靠近沿岸活動區或航道，錄音中大量船隻引擎與器械聲從海面傳至深海，成為聲景重要成分；水曜海山熱液噴口位於伊豆—小笠原島弧，距離東京東南方約700公里，聲景較單純，主要是低頻、紊流與噴流活動的地理音；南鳥島距離東京約1,800公里，是日本領土最東端，島上無一般民眾定居，僅氣象研究員與自衛隊駐守，船舶交通稀少，其外海深海平原錄音中黃昏後出現神秘的‘生物合唱’（biological choruses）。研究團隊也注意到，離人類活動區較遠的水曜海山與南鳥島外海，聲景較單純，但一艘研究船或觀測平臺的輕微擾動，就足以改變原有聲景特徵；這些錄音可作為未來深海礦產開發前的‘基線資料’。至於南鳥島入夜後的生物合唱是否隨日夜或季節規律變化，團隊已在附近另一測點放置麥克風近一年，持續追蹤。"
+    ],
+    "topics": [
+      "生命与演化",
+      "海洋与气候"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中研院研之有物",
+      "region": "international",
+      "url": "https://research.sinica.edu.tw/ocean-soundscape-tzu-hao-lin/",
+      "originalTitle": "海裡的聲音述說什麼故事？林子皓與海洋聲景研究",
+      "publishedAt": "Tue, 22 Dec 2026 03:50:38 +0000",
+      "retrievedAt": "2026-12-25T21:26:55.484Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-25T21:26:53.060Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-26/2026-12-26-4b0a1a.webp",
+      "alt": "深海中的水听器与抽象声波、鱼群剪影",
+      "caption": "把麦克风送进深海，聆听海洋的声音。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-26-ct-3ecd16",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-26",
+    "intro": "《曾侯乙建鼓座三维数字化复原》研究成果25日在湖北省博物馆发布，依托加速器CT扫描技术，首次厘清其群龙数量、内部结构和工艺过程，并以数字化方式呈现龙蟠虬结的群龙结构与纷繁复杂的铸造工艺。",
+    "paragraphs": [
+      "先说一条来自湖北的消息。2026年12月25日，《曾侯乙建鼓座三维数字化复原》研究成果在湖北省博物馆发布。这项研究用的手段听起来很像医院里的检查——给这件国宝重器拍CT。曾侯乙建鼓1978年出土于湖北随州擂鼓。",
+      "这次要回答的是三个很具体的问题：这座鼓座上到底有多少条龙？它的内部是什么结构？它是怎么做出来的？报道明确指出，该成果‘首次厘清曾侯乙建鼓座的群龙数量、内部结构和工艺过程’，说明此前这几个问题并没有确切答案。",
+      "怎么才能看清一件文物的里面？这正是CT的用处。研究依托‘加速器CT扫描技术’，其优势在于无需拆解、钻孔或取样，即可无损获取内部信息。对文物而言，既要看得清，又不能伤到它。",
+      "扫描之后，问题有了答案。研究团队厘清了鼓座上群龙的数量，也看清了它的内部结构和制作过程，并以数字化方式呈现‘龙蟠虬结的群龙结构与纷繁复杂的铸造工艺’。成果名称即为《曾侯乙建鼓座三维数字化复原》。",
+      "一座鼓座，外面看是盘绕的群龙，里面是复杂的结构和工艺。过去，人们只能隔着展柜看它的外表；现在借助加速器CT和三维数字化复原，它内部的样子也能被看见、被呈现。而这份成果留下的，不只是一份更清楚的数据，还有一个值得继续想的问题：在没有CT、没有计算机的古代，工匠是怎样把这样繁复的结构铸造出来的？"
+    ],
+    "topics": [
+      "历史",
+      "科技与考古"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755003.shtml",
+      "originalTitle": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
+      "publishedAt": "Fri, 25 Dec 2026 21:02:34 +0800",
+      "retrievedAt": "2026-12-25T21:27:38.003Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-25T21:27:36.853Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-26/2026-12-26-ct-3ecd16.webp",
+      "alt": "青铜鼓座群龙结构与CT扫描切片示意",
+      "caption": "用扫描与数字技术，看清国宝的内部结构。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-26-cases-of-flu-covid-and-rsv-are-rising-what-you-n",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "流感正在流行，新冠和 RSV 也在增多",
+    "category": "living",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-26",
+    "intro": "又到了每年病毒扎堆的时候：NPR 健康栏目报道，流感正在流行，新冠和 RSV 在上升，加上常见感冒病毒，几种病原体同时传播。",
+    "paragraphs": [
+      "又到了一年里的这个时候。这是美国国家公共广播电台 NPR 一篇健康报道的开头。报道写得很直接：流感正在流行，新冠和 RSV 在上升；每年让人难受的普通感冒病毒也照旧在人群里转来转去。",
+      "报道用了一个比喻：这些病毒混成一锅汤，让人难受。原文说的正是这个意思：每年那些让人难受的感冒病毒，照旧凑成一锅汤。",
+      "这篇报道来自 NPR 健康记者罗布·斯坦，12 月 25 日在美国国家公共广播电台的《晨间版》节目里播出。"
+    ],
+    "topics": [
+      "健康与医学",
+      "心理与情绪"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "NPR Health",
+      "region": "international",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+      "originalTitle": "Cases of flu, COVID and RSV are rising. What you need to know",
+      "publishedAt": "Fri, 25 Dec 2026 04:46:26 -0500",
+      "retrievedAt": "2026-12-25T21:28:23.933Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-25T21:28:22.568Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 3,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
     "slug": "2026-12-25-7f2996",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "张弥曼：一个说话软软的人，敢做最硬的事",
@@ -3147,260 +3354,6 @@
         "correctionCount": 8,
         "attempts": 2
       }
-    }
-  },
-  {
-    "slug": "2026-12-07-ca969d",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "中国科学家发现迄今轨道偏心率最大的双中子星系统",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-07",
-    "intro": "中国科学家用“中国天眼”FAST在银河系深处发现一对中子星，它们绕转的轨道偏心率达到0.9924——这是人类迄今测到偏心率最大的双中子星系统。",
-    "paragraphs": [
-      "你见过最扁的椭圆是什么样子？J0653+0443双中子星系统的轨道偏心率为0.9924，接近双星系统崩溃的极限（1.0）。它由两颗中子星组成，质量分别为太阳的1.41倍和1.40倍；它们彼此绕转一圈要79天，但几乎全程相隔遥远，只在每圈的‘近星点’附近高速交会46分钟。",
-      "这个‘近星点’有多近？两个中子星之间最近时，只有0.83个太阳半径。它们的相对速度高达每秒1140公里。这么近、这么快的交会，会引起引力场的急剧变化，产生引力波辐射在二三十分钟内的集中爆发，引起时空剧烈扰动。所引起的引力波爆发信号峰值频率约0.357毫赫兹，是LISA等未来亚毫赫兹频段空间引力波探测器的理想目标。",
-      "更特别的是，这对中子星的轨道不是慢慢变扁的，而是由超新星爆炸产生的反冲力‘踢’出来的。科学家推测：第二颗中子星诞生于超新星爆炸，爆炸过程中新形成的中子星受到猛烈反冲，使得早先形成的中子星与第二颗形成的中子星从相互绕转的圆形轨道变成了椭圆轨道。若新生中子星被爆炸向轨道外边踢出，可以把双星推进一条长偏的轨道；也可能被几乎对着早先形成的中子星踢去，并被它的引力捕获，从而形成大偏心率轨道。两种情形都对超新星爆炸中踢出的速度和方向要求较高，因此形成类似系统的概率很低。",
-      "2025年2月19日，科研团队利用FAST进行了2小时跟踪观测，完整记录了一次脉冲星经过近星点的交会过程。他们发现，脉冲星的伴星在交会期间正好还经过地球与脉冲星中间，有85秒钟时间段挡住脉冲星向地球发送的无线电信号，发生了‘掩食’现象。这说明两个中子星相互绕转的轨道面与地球观察的视线方向基本上是平行的。这是继著名双脉冲星J0737-3039A/B之后第二例双中子星系统探测到射电掩食现象。",
-      "在这次近距离交会中，研究团队成功探测到多项清晰的相对论效应：首次精准探测沿着近星点进动轨道的短时变化，引起的脉冲到达时间偏差范围高达-2.91毫秒至+2.49毫秒；伴星引力场造成的Shapiro延迟，即引力场使得脉冲信号到达地球的时间稍微变长，为测定伴星质量提供了关键约束；观测得到的近星点进动沿轨道的短时变化，也与广义相对论作出的预测一致。由于引力波辐射，这个双中子星系统的轨道正在收缩，预计25亿年后会并合。"
-    ],
-    "topics": [
-      "航天与宇宙",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/12/575898.shtm",
-      "originalTitle": "科学家发现轨道偏心率最大的极端双中子星系统",
-      "publishedAt": "2026-12-06 09:56",
-      "retrievedAt": "2026-12-06T21:25:12.095Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T21:25:09.273Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "A Record-Breaking Double Neutron Star",
-      "intro": "Astronomers in China have found two neutron stars locked in the most eccentric orbit ever seen for such a pair.",
-      "paragraphs": [
-        "A team led by Han Jinlin at China's National Astronomical Observatories made the discovery with the FAST radio telescope. The system lies deep in the Milky Way and is called J0653+0443. The team published the result in Nature Physics on December 4, 2026. Double neutron star systems are rare and important for studying stellar evolution, compact object mergers, and gravitational wave detection.",
-        "J0653+0443 is a millisecond pulsar that spins about once every 47.5 milliseconds. Its mass is 1.41 times the Sun's mass, and its companion is 1.40 times the Sun's mass. The two stars orbit each other every 79 days. Among more than 4,000 known pulsars, only about 30 double neutron star systems have been found. This new pair has the longest known orbital period for such a system. Its eccentricity is 0.9924, far beyond the earlier record of 0.828. That is close to 1.0, the limit for a stable bound orbit.",
-        "The system likely formed from two massive stars that ended their lives. The star that became the pulsar evolved first and formed a neutron star. It pulled material from its companion, spun faster, and later slowed to 47.5 milliseconds. The second star later exploded as a supernova and formed another neutron star. The explosion gave the new neutron star a strong kick, like a football being kicked hard. That kick changed the pair's orbit from near-circular to highly elliptical. One possible path kicked the new star outward along the orbit; another kicked it nearly toward the first star, which captured it. Both paths required precise speed and direction, so such systems are rare.",
-        "For most of each orbit, the two neutron stars are far apart. Every 79 days they meet near the closest point — the periastron — at a relative speed of 1,140 kilometers per second. The close pass lasts only 46 minutes, and their closest distance is 0.83 solar radii. Their strong gravity creates a burst of gravitational waves lasting about 20 to 30 minutes. The signal has many harmonics and peaks near 0.357 millihertz. That makes it an ideal target for future space-based detectors such as LISAmax. On February 19, 2025, the team used FAST for a two-hour observation of one close pass. For 85 seconds, the companion star blocked the pulsar's radio signal from Earth. This eclipse showed that the orbital plane is nearly parallel to our line of sight. It is only the second double neutron star system with a radio eclipse, after the famous double pulsar J0737-3039A/B.",
-        "During the close pass, the team detected several clear relativistic effects. They made the first precise measurement of short-term changes in the orbit's periastron advance. Pulse arrival times shifted between minus 2.91 milliseconds and plus 2.49 milliseconds — more than ten times larger than in other double neutron star systems. Shapiro delay, caused by the companion's gravity, helped constrain the companion's mass. The observed periastron advance agreed with predictions from general relativity. Gravitational wave radiation is slowly shrinking the orbit. The two stars are expected to merge in about 2.5 billion years. Future high-precision FAST observations could directly measure this orbital decay and further test gravitational theory. Tauris, a double-star evolution expert at Aalborg University in Denmark, wrote a companion theory paper published in Nature Astronomy. He said the record system is a unique laboratory for studying gravitational waves and orbital evolution, and challenges existing formation models."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T21:30:54.357Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-07/2026-12-07-ca969d.webp",
-      "alt": "两颗灰色球体沿扁长椭圆轨道相互绕转的抽象示意图",
-      "caption": "极端偏心轨道中的双星想象",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-07-20-years-ago-nasa-announced-strong-evidence-of-w",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "20年前，NASA宣布火星表面可能仍有水流动",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-07",
-    "intro": "2006年12月，NASA公布火星全球勘测者号拍摄的图像，称其提供了‘迄今最强有力的证据’，表明水仍偶尔在火星表面流动。",
-    "paragraphs": [
-      "2006年12月20日，NASA宣布了一项具有重要意义的发现：火星全球勘测者号传回的图像显示，水可能在七年前仍短暂流过火星表面——而非此前普遍认为的数百万或数十亿年前。这一发现改变了火星研究的方向。",
-      "这些图像来自火星全球勘测者号探测器，它自1997年起持续拍摄火星。科学家在火星南半球两个陨石坑（Centauri Montes和Terra Sirenum）的沟壑中，识别出明亮的新沉积物。例如，Centauri Montes坑壁在1999年与2005年的图像对比中，清晰显示出新增沉积。NASA的迈克尔·Meyer当时在声明中说：‘这些观测给予迄今最强有力的证据，表明水仍偶尔在火星表面流动。’",
-      "这一发现之所以关键，在于液态水是寻找现存微生物生命的重要线索。但科学家也指出，当前火星地表环境极端：气压极低、温度极低，液态水很可能迅速沸腾或冻结。因此，他们推测这些沟壑可能是由短时的闪洪形成。",
-      "不过，后续分析提出了不同解释。有研究指出，液态水可能并非形成沟壑所必需，而冻结的二氧化碳反而在塑造这些特征。",
-      "尽管解释存疑，2006年12月仍被视作火星科学研究的转折点——它促使科学家重新思考火星当前时代是否仍在发生水文活动。火星全球勘测者号共开展九年任务，拍摄超24万张图像；那组关键图像，正是它在与地球失联前最后阶段获取的。",
-      "原文指出：‘2006年12月继续标志着火星研究的转折点，以及科学家如何考虑这颗星球当前时代的方式。’"
-    ],
-    "topics": [
-      "航天与宇宙"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Nautilus",
-      "region": "international",
-      "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
-      "originalTitle": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
-      "publishedAt": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "retrievedAt": "2026-12-06T21:26:36.952Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T21:26:34.723Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "When NASA Found Fresh Evidence of Water on Mars",
-      "intro": "A look back at the December 2006 photos that made scientists rethink water on Mars.",
-      "paragraphs": [
-        "On December 20, 2006, NASA announced strong evidence that water had flowed across the surface of Mars as recently as seven years prior. Before that, scientists thought water on Mars dated back millions or billions of years.",
-        "The images came from the Mars Global Surveyor spacecraft. It first started photographing Mars in 1997. Experts spotted bright new deposits of material running down gullies in two craters in the southern hemisphere of Mars.",
-        "These observations gave the strongest evidence to date that water still flows occasionally on the surface of Mars. NASA’s Michael Meyer said this in a statement at the time.",
-        "Liquid water would likely boil or freeze quickly on today’s Mars. So scientists thought short-lived flash floods had carved the gullies. Later analysis raised the possibility that frozen carbon dioxide—not liquid water—created the features.",
-        "Even so, December 2006 remains a turning point for Mars research and how scientists consider the current era of the planet. The Mars Global Surveyor spent nine years studying Mars. It snapped more than 240,000 images. It captured the crucial images just before losing touch with Earth."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T21:32:00.214Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-07-afa3f8",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "百味归于和 读懂中餐里的分寸哲思",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-07",
-    "intro": "中餐的好吃，常常不在于味道有多重，而在于几种味道之间那个刚好的位置。",
-    "paragraphs": [
-      "同一口锅、同样的调料，有人炒出来的菜让人想再添一碗饭，有人炒出来却只觉得咸。差别常常不在放了多少，而在放得是不是时候、是不是刚好。中新网文化刊发、来自中国之声的一篇文章，谈的就是中餐里这个“刚好”：百味归于和，说的是味道之间的分寸。",
-      "“和”这个字，在中餐里不是简单叠加的意思。酸能提鲜，甜能缓一缓辣，辣能把胃口打开，咸是打底的那一层。任何一样单独拿出来都不算好吃，配在一起、彼此牵制，才成了一道菜。所以真正难的不是多加一味，而是知道什么时候该停手。",
-      "这套想法也影响了对食材的态度。新鲜的食材，做的人往往舍不得用重调料，怕盖住它本来的味道；需要重手去遮的，通常是别的东西。所以在中餐里，“克制”有时候比“堆叠”更难，也更见功夫。分寸感，就是从这种克制里长出来的。",
-      "比“和”更难说清的是“分寸”。同样一块肉，多炒十秒就老，少炒十秒还生；同一锅汤，盐早放和晚放，出来的味道也不一样。这些差别，菜谱上往往只写“适量”“酌情”，因为写不出精确的数字，只能靠一遍一遍试出来。中餐的很多标准因此不在纸上，在手上，在舌头上。",
-      "分寸也不只在单独一道菜里，还在一桌菜里。一桌吃得住的好菜，通常有浓有淡，有热有凉，有荤有素。全是重口味，吃两口就腻；全是清汤寡水，又觉得没劲。让人觉得舒服的，不是每道菜都做到极致，而是它们合在一起刚刚好。请客时菜点得合不合适，看的也是这个。",
-      "这样看，“百味归于和”说的就不只是做菜了。浓一点还是淡一点，多一点还是少一点，生活里到处都有这样的选择，也到处都需要一点分寸。急一点还是慢一点，说出来还是咽下去，道理其实是相通的。中餐留给我们最日常的一课，也许就是在两个极端之间，找到那个刚好的位置。"
-    ],
-    "topics": [
-      "饮食与日常",
-      "哲学与思想"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743899.shtml",
-      "originalTitle": "百味归于和 读懂中餐里的分寸哲思",
-      "publishedAt": "Sun, 6 Dec 2026 21:02:30 +0800",
-      "retrievedAt": "2026-12-06T21:27:40.384Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T21:27:39.092Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-07/2026-12-07-afa3f8.webp",
-      "alt": "灰色调俯视餐盘与几何餐具剪影，弧线暗示味道平衡",
-      "caption": "味道之间的分寸",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "照着蝎子身上的毛，工程师做出能感知呼吸的传感器",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-06",
-    "intro": "蝎子靠身上细小的刚毛感知微弱气流，在黑暗中“摸”到猎物；工程师受此启发，研制出一种超灵敏气流传感器，装入口罩可分辨不同呼吸模式。",
-    "paragraphs": [
-      "想象你在一片漆黑里打猎。没有手电，也没有夜视仪，看不见、闻不到，还听不见猎物的脚步。蝎子的办法是：用触肢上那些极细的毛——叫‘刚毛感受器’（trichobothria），去感觉空气被谁轻轻推了一下。最近，一群工程师照着这套本领，做出了一种非常灵敏的气流传感器。他们希望有朝一日，它能帮人发现肺部疾病。",
-      "蝎子身体前面有一对像钳子的大附肢，叫触肢（pedipalps），上面长着几十根细毛。每根毛都坐在一个杯状凹窝里，只能朝一个方向弯。附近的虫子一动，就推出一小团气流，毛被吹弯，蝎子便‘感觉’到了。美国俄克拉荷马大学的生物学家道格拉斯·加芬（Douglas Gaffin）解释：‘如果你从一个方向吹气，一组毛弯得最厉害，别的方向上的毛弯得少些……你可以得到一个很好的[想法]，知道蛾子在哪里。’他没参与这项新研究，但长期研究蝎子如何感知世界。",
-      "中国吉林大学的传感器设计工程师李波（Bo Li）和同事，把这套结构做成了人造版本，取名BNAS，全称是‘仿生神经形态气流传感器’（biomimetic neuromorphic airflow sensor）——‘仿生’指模仿生物，‘神经形态’指像神经元那样工作。传统传感器，比如心率监测仪或恒温器，几乎一刻不停地检测，每秒检查上千次，很费电；新的传感器更像真正的神经细胞，平时安静，只有当气流强到越过某个阈值，才发出一次短促的电信号。杜克大学的工程师尹然·陈（Yiran Chen）打了个比方：神经细胞就像电灯开关，不按到足够用力，它不会有反应。这个传感器只有橡皮擦那么大。一根毛发似的细杆连在充满导电凝胶的软基底上；气流使杆弯曲，基底挤压凝胶，让其中带电离子靠近，从而触发一次电脉冲，信号传到柔性电路板，再送入连接电脑的人工智能算法。团队把12个这样的元件排成阵列，装进一只口罩，紧贴人的鼻子和嘴。",
-      "他们请六个人对着口罩呼吸。其中三人已确诊慢性阻塞性肺疾病（COPD），这种病会让肺里的气道变窄；另外三人身体健康，分别测了安静时和跑步机上慢跑时的呼吸。三种情况在气流里留下的痕迹各不相同：COPD患者的呼吸更费力、更紊乱，健康人跑步时则产生另一种模式。六个人一共提供了105份呼吸样本。研究者用这些信号训练人工智能算法，区分三类呼吸的准确率达到95.56%。论文于8月20日发表在《美国国家科学院院刊》（Proceedings of the National Academy of Sciences）上。",
-      "目前这只是一次小规模原型测试：仅六人参与，任务只是区分三类呼吸模式，并非临床诊断。研究者尚未测试传感器在离口鼻更远距离（如不靠口罩固定）时是否同样灵敏。当前医院常用间接方式监测呼吸，例如胸带测量肋骨起伏，但常漏掉每次呼吸内部隐藏的气流紊乱——而这可能是早期疾病的线索。李波指出，新传感器能捕捉呼吸中缓慢、细微的气流变化，将来或许能成为一种无创的早期筛查方式；但从实验室原型发展为可用的医疗器械，通常还需多年测试。",
-      "团队下一步打算把传感器做得更小，并将人工智能直接集成进传感器本身——这样它就能自主判断呼吸是否异常，不必再把数据传到手机或电脑。李波说：‘大自然是地球上最了不起的工程师。几百万年的进化解决了许多我们在物理与传感领域才刚开始读懂的复杂问题。如果你保持好奇、仔细观察生物学——无论是黑暗中狩猎的蝎子，还是荷叶排斥水滴——你将找到无穷无尽的灵感。’"
-    ],
-    "topics": [
-      "生命与演化",
-      "健康与医学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
-      "originalTitle": "Scorpion hairs inspired a device that detects breathing problems",
-      "publishedAt": "Fri, 04 Dec 2026 11:30:00 +0000",
-      "retrievedAt": "2026-12-06T02:27:21.968Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T02:27:19.860Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Scorpion Hairs Inspired a Device That Detects Breathing Problems",
-      "intro": "A scorpion hunts in complete darkness by feeling tiny puffs of air with special hairs. Engineers have now designed a super-sensitive device inspired by those hairs that might someday catch signs of lung disease.",
-      "paragraphs": [
-        "Imagine trying to hunt in complete darkness. You have no flashlight or night-vision goggles. You also can’t smell your prey or hear its footsteps. How do you find it? If you’re a scorpion, you use special hairs to pick up tiny changes in airflow that signal movement. Inspired by those hairs, engineers have now designed a super-sensitive device that might someday catch signs of lung disease.",
-        "Scorpions have two large, pincer-like front appendages. Called pedipalps, they’re covered in dozens of tiny hairs. Those hairs have their own special name: trichobothria. Each hair sits in a cup-shaped socket and can bend in only one direction. When a nearby creature — such as a moth — moves, it sends a small puff of air wafting by. The scorpion’s hairs bend in response, letting it sense the motion. Douglas Gaffin at the University of Oklahoma in Oklahoma City explains: 'If you blow something from one direction, one set of hairs gets [bent most], while others are less so.' He adds: 'If you were looking under the microscope, you could just breathe and see [those hairs] move.'",
-        "The new device is an artificial version of those hairs. 'Our sensor acts like a bionic hair that can “feel” the faintest air currents and movements,' says Bo Li. He’s a sensor design engineer at Jilin University in China. 'We were fascinated by how nature optimized these hair structures to “see” the world through wind.' Another benefit: They use almost no energy. Li’s team calls its device a BNAS — short for biomimetic neuromorphic airflow sensor. Biomimetic means it mimics a living thing. Neuromorphic means it works like a neuron — the type of cell carrying signals through the nervous system. Traditional sensors — such as a heart rate monitor or a thermostat — are always watching or listening. They check for signals over and over again, thousands of times per second. That approach wastes energy. The new sensor works differently. Like a real nerve cell, it stays idle until it detects something. Only then does it send a quick electrical pulse — again, much like a nerve cell firing a signal to the brain.",
-        "The sensor is about the size of a pencil eraser. A hairlike shaft connects to a flexible base that’s filled with a gel. That goo conducts electricity. Li’s team arranged 12 of these eraser-sized sensors in a grid. When a puff of air bends a hair from any direction, its base squeezes the gel. This compresses ions — charged particles — close together inside the gel. That triggers a short electrical burst, which then travels to the flexible circuit board on which the sensor sits. From there, the signal feeds into an AI algorithm that runs on a connected computer.",
-        "To test the sensor’s potential to detect breathing issues, Li’s group built it into a face mask. The sensor sits really close to the wearer’s nose and mouth. Six people breathed into it. Three had been diagnosed with COPD, short for chronic obstructive pulmonary disease. This illness narrows the lung’s airways. The other three volunteers were healthy. That group of three breathed into the sensor both at rest and while jogging on a treadmill. Each condition left a slightly different signature in the air. COPD breathing is more labored and turbulent than a healthy resting breath. A healthy person running produces a different pattern. Between the six participants, the sensor collected a total of 105 breathing samples. The researchers used those signals to train an AI algorithm. It learned to classify all three types of breathing with 95.56 percent accuracy. The findings appeared August 20 in Proceedings of the National Academy of Sciences.",
-        "The researchers haven’t tested whether their sensor would work as well at a greater distance (such as without a mask holding it close to the nose and mouth). But they hope that someday this tech might let people monitor their breathing at home. Imagine wearing a face mask that wirelessly sends data about your breathing to your phone. It would alert you or your doctor when something looks amiss. Current monitors rely on indirect signals to track breath. For instance, chest straps can pick up the rise and fall of your ribs. But they often miss the turbulence hidden inside each breath that can warn of early disease. Unlike other monitors, the new one captures subtle, slow-moving patterns of airflow in breath, Li says. That could offer an early, non-invasive way to detect conditions such as COPD and asthma. To transform a medical device from a lab prototype to real-world tool typically requires years of testing. The researchers already plan to shrink their sensor and build the AI directly into it. Instead of sending data to a phone or computer, it could make sense of your breathing on its own — and issue a warning when needed. 'Nature is the greatest engineer on Earth,' Li says. 'Millions of years of evolution have solved complex problems in physics and sensing that we are only beginning to decode. If you stay curious and look closely at biology — whether it’s a scorpion hunting in the dark or a lotus leaf repelling water — you will find endless inspiration.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-06T02:37:07.980Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-06/2026-12-06-scorpion-hairs-inspired-a-device-that-detects-br.webp",
-      "alt": "抽象蝎子轮廓与细密刚毛，上方有柔和气流弧线",
-      "caption": "从刚毛到气流：一种安静的感知",
-      "kind": "editorial"
     }
   }
 ]
