@@ -1,5 +1,230 @@
 [
   {
+    "slug": "2026-12-28-ai-2a5cdf",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "“AI数学家”袭来，人类数学家何为",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-28",
+    "intro": "11月20日，一家人工智能企业的数学家称与AI模型合作找到黎曼猜想的证明，并公开4页说明和约1700万行代码；此前有AI企业一次性发布700余篇论文手稿。这些进展引发数学界广泛关注：AI是冲击，还是新机遇？",
+    "paragraphs": [
+      "11月20日，一家人工智能（AI）企业的数学家称与AI模型合作，找到黎曼猜想的证明，并公开了4页说明和约1700万行代码。在此之前，有AI企业一次性发布700余篇论文手稿，涵盖数论、几何、代数等领域。这些连续突破，迅速引起数学界乃至全社会关注。当AI能够辅助解决数学难题，会带来怎样的挑战与机遇？面对“AI数学家”，人类数学家怎么想？",
+      "菲尔兹奖得主、清华大学讲席教授丘成桐正在参加黎曼诞辰200周年学术研讨会，“数学进入了一个新的纪元”。“一年前，我还看不出AI有这么大的实力，但是AI最近表现出来的实力比我想象的大得多。”近日，丘成桐在接受采访时表示，AI在短时间内完成了大量成果，超出了自己的想象。“在我的研究领域中，AI也宣布解决了一些很漂亮的数学问题。这些成果都不是AI独立做出来的，数学家也参与其中，但我们不能轻视AI的贡献。”丘成桐说，“我个人觉得，AI做得越好，对我们越有帮助。”中国科学院院士、中国数学会理事长席南华说，“AI带来的冲击是巨大的。”香港数学会理事长何旭华抱有同样的期待：“AI研究能力的增强能够进一步打开数学家的想象力，更强的工具，让我们敢于提出更大的问题。”",
+      "菲尔兹奖得主詹姆斯·梅纳德强调数学家的作用。以黎曼猜想为例，“假设这个证明是正确的，它其实建立在人类数学家提出的大量思想上。AI完成了赛跑的最后一小段，而大部分艰苦的工作是人类数学家几十年、几十年地积累完成的。”在他看来，当前AI还不太擅长建立和发展新理论。清华大学丘成桐数学科学中心副教授徐文强认为，人类拥有选择问题的自主权，而AI只是解决问题的助手。一个数学猜想就像一座大山，“选择看到什么样的风景，还是依赖于人自己的审美和直觉，这是我们需要保持的。”",
+      "清华大学求真书院学生焦昊借助AI工具，证伪了退化情形的阿诺德猜想。“证明猜想是错的，是一件很困难的事情，也需要投入巨大成本。有了AI辅助，计算速度大幅提升，尝试构造反例的成本降低了很多，也让我更有勇气去尝试。”焦昊说。詹姆斯·梅纳德说：“此前，人类数学家的主要任务是证明数学结果。AI让生成证明变得更容易了，但它并不会带来同样程度的直觉和理解。”“过去，数学家通常经过缜密的推导，获得答案。如今，研究者可能先借助AI找到答案，再去研究如何理解、如何证明，将不同思路融会贯通，找到下一步研究的方向。”丘成桐认为，“每一次新工具的产生都推动了科学理论的发展，而AI也是探索真理的新工具。”近期，丘成桐牵头联合多家数学研究机构组建了丘成桐数学与人工智能实验室联盟（以下简称“联盟”），聚焦数学科学专用大模型研发、AI辅助数学形式化证明与猜想发现等方向，推动数学与AI深度融合。",
+      "AI的发展也冲击着数学人才的培养模式。当下，传统的课后作业、期末考试、论文等评价方式需要调整，要更多关注学生对数学问题的理解能力、创新力等。面对诸多不确定性，一些数学家和学生可能会有挫败感。“不必气馁。有了AI助力，我们将更快从‘未知’抵达‘已知’，开创新的研究领域，实现真正的观念突破。”丘成桐鼓励年轻学者与学生把握时机，推动数学发展，“我们要在海潮上冲浪，而不是躲起来、避开它。做研究，要在遇到大风大浪时向前走。”丘成桐给学者们提供了一些建议：保持直觉、大胆预测、担负责任。他还强调修养与情感的重要性：“机器固然不知疲倦，但也毫无情感。它算得比我们快，却不会为一条定理而感动，也欠缺追寻大自然奥秘的激情。”“情动于中，始有创造。解决大问题的时候，科学家的主观情感起着极为重要的作用，那是上下求索时最根本也最持久的动力。面对牵动心弦的科学真理，我们往往把心力全抛进去，为它的简洁有力而惊叹，为它的美妙而激动。没有这份热爱，技术再发展，也做不出开创性的学问。”"
+    ],
+    "topics": [
+      "物质与数学",
+      "AI 与计算"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576936.shtm",
+      "originalTitle": "“AI数学家”袭来，人类数学家何为",
+      "publishedAt": "2026-12-27 09:17",
+      "retrievedAt": "2026-12-27T21:25:36.898Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:25:35.265Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "AI and the Future of Mathematicians",
+      "intro": "AI tools are now entering mathematics. Mathematicians are debating whether this is a threat or an opportunity.",
+      "paragraphs": [
+        "This report comes from ScienceNet News. It was published by People's Daily. Mathematics is feeling strong shocks from artificial intelligence. On November 20, an AI company's mathematicians claimed to have found a proof of the Riemann Hypothesis with an AI model. They released a four-page explanation. They also released about 17 million lines of code. Before that, an AI company released more than 700 paper manuscripts at once. These covered number theory, geometry, and algebra. These breakthroughs drew attention from the mathematics community and the wider public.",
+        "Some mathematicians see a huge impact. But they also see a chance to ask bigger questions. Fields Medal winner Qiu Chengtong is a Tsinghua University Chair Professor. He said mathematics has entered a new era. He said he did not foresee AI’s strength a year ago. He said AI’s recent performance exceeds his imagination. He said these results were not produced by AI alone. Mathematicians participated. Their contributions must not be underestimated. Chinese Academy of Sciences academician Xi Nanhua is President of the Chinese Mathematical Society. He said the impact is huge. He believes a reasonable rule system will emerge. It will promote both mathematics and AI. Hong Kong Mathematical Society President He Xuhua said stronger tools can expand mathematicians’ imagination. Tsinghua University Associate Professor Xu Wenqiang said humans choose problems. AI solves them.",
+        "Fields Medal winner James Maynard emphasized the role of human mathematicians. He spoke about the Riemann Hypothesis proof. He said if the proof is correct, it rests on ideas from human mathematicians. Those ideas were built over decades. AI completed only the final short segment. He said AI is not yet good at building and developing new theories. Tsinghua University Qiu Zhenyuan Academy student Jiao Hao used AI tools. He disproved the degenerate case of the Arnold Conjecture. He said proving a conjecture false is difficult. It requires great cost. AI raised computation speed. It lowered the cost of constructing counterexamples. That gave him more courage to try. James Maynard said AI makes generating proofs easier. But it does not provide the same level of intuition and understanding.",
+        "Qiu Chengtong compared AI to the telescope and microscope. Each new tool advanced science. AI is a new tool for exploring truth. He recently led the formation of the Yau Mathematical Sciences and Artificial Intelligence Laboratory Alliance. The alliance focuses on math-specific large models. It also works on AI-assisted formal proof and conjecture discovery. Chinese Academy of Sciences academician Tian Ye is Deputy Director of the Morningside Center of Mathematics. He said he uses AI in his research. In one recent result, AI assisted early experimental calculations. He said AI and mathematicians see different theoretical connections. They think of different methods. These insights can complement each other. They can produce new understanding.",
+        "AI is changing how young mathematicians are trained. Traditional homework, final exams, and thesis evaluations need adjustment. They should focus more on understanding and creativity. Qiu Chengtong encouraged young scholars. He said they should ride the wave of AI. They should not avoid it. He said research must advance even amid turbulence. He advised scholars to preserve intuition. They should make bold predictions. They should assume responsibility. He stressed cultivation and emotion. Machines are tireless. But they have no emotion. They compute faster. But they feel no awe at a theorem’s elegance. They lack passion for nature’s mysteries. He said deep emotion is the most fundamental and enduring motivation. It drives solving major scientific problems. Liu Zhengwei is Executive Deputy Director of Beijing Yanqi Lake Institute of Applied Mathematics. He said AI makes cross-disciplinary research easier. Students can now access latest advances and literature across fields. James Maynard said senior mathematicians should guide younger ones. He remains optimistic. He believes mathematics will become healthier and stronger."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:32:50.374Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-28/2026-12-28-ai-2a5cdf.webp",
+      "alt": "摊开的数学手稿与极简电脑轮廓并置，冷灰纸质感。",
+      "caption": "当机器参与证明，数学的边界正在被重新丈量。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-28-disproof-of-a-flagship-hypothesis-leaves-compute",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "指数时间假说被推翻，3SAT问题比预想的更容易求解",
+    "category": "tech",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-28",
+    "intro": "一项新结果推翻了长期支撑计算复杂性研究的指数时间假说，3SAT问题可以比多数人认为的快得多地求解，整个领域因此需要重新检查基本假设。",
+    "paragraphs": [
+      "10月21日，麻省理工学院的理论计算机科学家瑞安·威廉姆斯给四位知名同行发了一封邮件。他请他们设想一种情况：假如OpenAI带着一项重大新突破来找你，要你帮忙把它整理成人类能读懂的论文，你会怎么做。同行们没有被‘设想’骗过去，他们劝他不要藏着，应该让OpenAI把结果分享给整个研究界。威廉姆斯随即打电话给其中一位，加州大学圣迭戈分校的拉塞尔·因帕利亚佐，告诉他消息：OpenAI反驳了指数时间假说。因帕利亚佐说，他当时非常恐慌，因为建立在指数时间假说上的庞大体系会随之倒塌。五天后，OpenAI公开了消息。几小时内，Anthropic宣布，它也独立反驳了这个假说。",
+      "指数时间假说大致是说，不存在一种求解3SAT的方法，能比把每种可能解都试一遍快多少。3SAT可以想成一排可以打开或关掉的开关，再加上一组规则。每条规则最多涉及三个开关，比如‘如果17号开关关着，22号开关开着，那么152号开关必须开着’。3SAT问的是：有没有一种开关配置，能同时满足所有规则。1972年，理查德·卡普证明3SAT是‘NP完全’的，意味着NP中的每一个问题都能被高效地翻译成一个3SAT问题。所以，如果3SAT有快速算法，NP中的所有问题也都能快速解决。3SAT就像一种通用语言。",
+      "计算机科学家把问题分成不同难度。P类问题可以在多项式时间内解决；NP类问题则是：解不容易找，但别人给你一个解，你能很快检查对不对。最难的NP问题，是不是真的比P类问题难？这就是‘P是否等于NP’的问题。多数计算机科学家相信P不等于NP，但一直证明不了。如果3SAT没有快速求解器，那么其他NP完全问题也没有，P就不等于NP。不过，即使这些问题真的很难，也不代表它们一样难。指数时间假说正是用来刻画NP内部难度差异的组织性假说。二十五年来，计算机科学家证明了数百、甚至数千条结果，形式都是：‘如果3SAT需要指数时间，那么这个问题也难。’",
+      "现在，指数时间假说被推翻了，所有这些基于它的难度结论都成了问号。因帕利亚佐说，‘我们回到了起点。’最不安的可能是密码学家，因为现代加密的安全依赖于某些问题足够难。已有研究者利用对指数时间假说的反驳，削弱了几个对现代密码学很重要的问题的难度。这个结果也让研究者开始怀疑，他们是否对‘P不等于NP’这一核心未证假设过于自信了。麻省理工学院的弗吉尼娅·瓦西列夫斯卡·威廉姆斯说：‘我们必须重新评估所有信念。’加州大学圣巴巴拉分校的丹尼尔·洛克什塔诺夫说：‘整个领域都被翻了个底朝天。’",
+      "新工作表明，3SAT可以比多数人认为的快得多地求解。它推翻的，是‘不存在显著快于穷举的3SAT算法’这一长期假设。对计算机科学来说，接下来最紧迫的工作，是重新检查哪些建立在指数时间假说上的结论还能成立，哪些必须从头再来。"
+    ],
+    "topics": [
+      "AI 与计算",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Quanta Magazine",
+      "region": "international",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "originalTitle": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "publishedAt": "Mon, 21 Dec 2026 16:25:56 +0000",
+      "retrievedAt": "2026-12-27T21:27:36.980Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:27:35.675Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-28/2026-12-28-disproof-of-a-flagship-hypothesis-leaves-compute.webp",
+      "alt": "节点网络中断裂的路径与散落拼图，冷灰纸质感。",
+      "caption": "一个长期假设被推翻，计算复杂性研究需要重排拼图。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-28-d227f1",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "美国拟将芯片出口管制变成法律，中国稀土加工让博弈互相制约",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-28",
+    "intro": "一项法案要把芯片出口管制从可以随时调整的政策变成法律，而中国在稀土加工上的位置，让这场博弈变成互相制约。",
+    "paragraphs": [
+      "美国国会最近通过了一项法案，名字叫《2026年出口管制现代化法案》。参议院在12月19日以一致同意的方式通过，众议院在12月21日以331票赞成、0票反对通过。法案已送交特朗普总统。12月22日，特朗普表示刚刚收到法案，还需要研究，尚未明确是否签署。这件事值得关注的，不只是美国进一步收紧对华技术出口限制，更在于国会和总统对华政策的侧重点不同。",
+      "这项法案不是禁止所有美国芯片出口到中国，而是对特定高性能、主要用于数据中心的芯片设置许可和限制。达到更高性能门槛的“受限制芯片”，原则上不得向中国等受关注国家的相关实体出口；其他纳入范围的“涵盖芯片”也必须申请许可证。法案还对中国母公司控制的第三国实体设置推定拒绝许可规则，并把限制延伸到芯片的远程使用和云计算服务，要求建立安全机制追踪芯片去向、防止非法转运。更有甚者，法案要求美国政府识别半导体制造的关键瓶颈设备，推动荷兰、日本等盟友协调限制；如果盟友未能采取相应措施，美国可将部分管制延伸到盟友生产的相关设备，并限制其在中国相关工厂的维修和服务。因此，法案的意义不只是限制中国购买某几款芯片，而是试图把部分出口管制从行政部门可以调整的政策变成法律制度，使未来总统更难单方面放松限制。",
+      "中国的优势则集中在稀土及部分关键矿产的加工、精炼和下游制造。国际能源署估计，2024年中国占全球磁体用稀土矿产量约60%、精炼产量约91%，并占烧结永磁体产量约94%。真正难以替代的，不只是矿藏，而是分离、精炼、合金和磁材制造形成的完整产业链。稀土永磁材料广泛用于汽车、电机、风电、航空航天、电子和国防工业。它们在最终产品中的成本占比未必很高，却往往是短期内难以替代的关键投入品。双方筹码的时间结构也不相同。总体上看，美国的芯片限制更多着眼于影响中国中长期的技术发展能力，其影响会通过研发进度、产品性能和产业生态逐步体现；中国的稀土反制则可能更快冲击美国现有产业链的运行。",
+      "为什么国会能够推动一项可能给美国自身带来经济损失的法案？因为在政治上的收益和成本是不对称的。对华强硬具有跨党派的政治收益，议员可以借此展示对国家安全和美国技术优势的重视。更重要的是，支持法案的政治收益比较集中、直接，而经济成本却分散在其他主体身上。受到保护的企业可能获得市场和竞争优势；失去中国市场的设备商、因稀土短缺而受影响的制造商，以及承担供应链成本的荷兰、日本等盟友，则要付出实际代价。美国总统必须面对就业、物价、企业投资、金融市场和对华关系的后果，但议员们可以把损失归因于中国反制或白宫谈判不力。",
+      "中美在芯片和稀土上的竞争，反映了现代国际经济关系的一个重要特点：经济全球化不仅创造了相互依赖，也创造了相互制约。美国在先进芯片和半导体设备上的优势，使其能够限制中国获得某些关键技术；中国在稀土加工和关键材料上的优势，也使其能够影响美国及其盟友的制造业生产。双方都可以利用这些优势增加对方的成本，但如果不断把这种能力用于限制对方，最终也会削弱自己的经济利益。长远看，决定两国竞争结果的，是各自的创新能力、资本配置效率、产业组织能力和制度适应能力，而不是谁能给对方造成更大的短期损失。认识到这一点，可能是中美从激烈对抗转向理性竞争的起点。"
+    ],
+    "topics": [
+      "经济与商业",
+      "全球时事"
+    ],
+    "ageBands": [
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "FT 中文网",
+      "region": "international",
+      "url": "https://www.ftchinese.com/story/73e3024c-fc33-493c-ba5d-4a760bd971ad",
+      "originalTitle": "芯片与稀土：中美经济博弈中的制裁与反制裁",
+      "publishedAt": "Sat, 26 Dec 2026 16:00:00 GMT",
+      "retrievedAt": "2026-12-27T21:31:08.722Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:31:06.351Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Chips and Rare Earths: A Two-Way Economic Contest",
+      "intro": "This story explains how a new U.S. chip bill and China's rare earth leverage are shaping their economic rivalry.",
+      "paragraphs": [
+        "In December, the U.S. Congress passed a bill to tighten controls on advanced chips and chip-making equipment sold to China. The Senate approved it by unanimous consent on December 19. The House approved it 331 to 0 on December 21. The bill went to President Trump. On December 22, he said he had just received it and needed to study it. He has not yet said whether he will sign it. This matters because Congress and the president do not focus on the same things in China policy. Congress wants to lock restrictions into law. That reduces administrative flexibility. The president must weigh economic consequences. He must consider business interests. He must manage ally relations. He must preserve room to negotiate with China.",
+        "The bill is called the 2026 Export Control Modernization Act. It does not ban all U.S. chip exports to China. It sets licensing rules for certain high-performance chips. These chips are mainly used in data centers. Chips that meet higher performance thresholds are presumptively prohibited for export to Chinese entities. Other covered chips require licenses. The bill applies a presumption of denial for licenses to third-country entities controlled by Chinese parents. It extends controls to remote use and cloud computing services. It requires security mechanisms to track chip destinations. It aims to prevent illegal re-exports. It directs the U.S. government to identify critical semiconductor manufacturing equipment bottlenecks. It seeks coordinated limits from allies such as the Netherlands and Japan. If allies do not act, some U.S. controls could extend to their equipment. Repair and service for certain Chinese factories could also be limited.",
+        "The United States has key strengths in chip design. It has strengths in design software. It has strengths in advanced manufacturing equipment. It has strengths in related technologies. It can work with the Netherlands, Japan, South Korea, and Taiwan. These partners help limit China's access to some advanced semiconductor technology. China's strength is in rare earth processing. It is strong in refining. It is strong in downstream magnet manufacturing. The International Energy Agency estimated China's 2024 shares. China accounted for about 60 percent of global magnet-use rare earth ore production. It accounted for about 91 percent of global rare earth refining. It accounted for about 94 percent of sintered permanent magnet production. The hard part to replace is not just the ore. It is the full industrial chain. That includes separation, refining, alloying, and magnet manufacturing. U.S. chip limits mainly affect China's long-term technological development pace. Chinese rare earth limits can disrupt existing U.S. and allied manufacturing more quickly. Rare earth permanent magnets are used in cars. They are used in motors. They are used in wind power. They are used in aerospace. They are used in electronics. They are used in defense industries.",
+        "If the United States enforces the bill narrowly, the conflict may stay limited. It would target only the most advanced chips and key equipment. It would keep licensing space for some civilian chips. China could respond with targeted export controls. It could strengthen end-user and end-use reviews. It would cover rare earths, magnets, gallium, germanium, graphite, and antimony. It would tighten approvals for military or diversion-related uses. It would continue lawful approvals for compliant civilian applications. China could also impose countermeasures against specific entities. These entities must be directly involved in discriminatory restrictions. If Washington widens controls, China could broaden its response. It could include more critical minerals. It could include related technologies. Escalation can become a harmful loop. U.S. chip limits push China to accelerate domestic R&D. Chinese material limits push the U.S. and allies to diversify supply chains. Both sides invest more to reduce dependence. But they do not get guaranteed returns.",
+        "Allies also face costs. Reuters reported that China accounted for about 23 percent of ASML’s equipment sales in the third quarter of 2026. For Tokyo Electron, the share was about 36.4 percent. Equipment maintenance and parts services could also be affected. A Ford plant in Chicago paused production for one week in 2025. It did so due to a rare earth magnet shortage. A North American coating supplier paused operations in 2026. It did so due to a yttrium shortage. Why does Congress push such a bill? Political benefits are concentrated and direct. Lawmakers gain cross-party credit. They are seen as defending national security. They are seen as protecting U.S. tech leadership. Economic costs are dispersed. Chipmakers like Nvidia and AMD lose Chinese market access. Equipment firms like Applied Materials, Lam Research, and KLA lose sales and service revenue. Manufacturers face supply disruptions. Allies bear compliance and revenue costs. The president must manage jobs. He must manage prices. He must manage investment. He must manage financial markets. He must manage diplomacy. Lawmakers can attribute losses to Chinese retaliation. Or they can blame White House negotiation failures.",
+        "The article, by Liu Jing for FT Chinese, says interdependence creates both connection and restraint. The U.S. advantage in advanced chips and semiconductor equipment lets it constrain China’s access to certain technologies. China’s advantage in rare earth processing and permanent magnet supply lets it affect U.S. and allied manufacturing. Both sides can raise each other’s costs. But overusing this power harms their own economic interests. U.S. chip limits may reduce U.S. firms’ market opportunities. They may accelerate China’s self-reliance. Chinese rare earth limits may prompt the U.S. and allies to build alternative supply chains. That could gradually erode China’s current market dominance. The real question is not how to erase each other’s advantages. It is how to manage competition while accepting that both sides have strengths. Long-term outcomes depend on innovation capacity. They depend on capital allocation efficiency. They depend on industrial organization. They depend on institutional adaptability. Not on who inflicts more short-term pain."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:34:24.777Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    }
+  },
+  {
+    "slug": "2026-12-28-a7a9e4",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-28",
+    "intro": "这篇评论的正文内容未能成功抓取。当前页面仅包含网站导航栏、栏目链接、图片占位符及标题，无任何可核查的评论正文文字。",
+    "paragraphs": [
+      "目前无法将这篇评论改写为听稿。抓取到的网页内容中，仅有标题《中新网评学生吃馒头被停学：学校管理不能只向学生问责》，其余均为网站结构信息——如栏目导航（教育、法治、社会等）、地区分站链接（北京、广东、四川等）、图片路径和AI搜索提示，未获取到任何评论正文段落。",
+      "标题本身仅表明：存在一起学生因吃馒头被停学的事件，中新网就此发表评论，核心观点是学校管理不应单方面将责任归于学生。但事件发生地、时间、涉事学校、学生年级、馒头来源、校方处理依据、是否回应、评论所用论据或政策引述等关键事实，在现有数据中全部缺失。",
+      "听稿必须严格基于原文可验证内容。若仅凭标题展开叙述，必然引入推测性信息，例如虚构事件经过、杜撰校方声明或臆测作者逻辑，这既违反‘每项陈述须有原文支撑’的审稿铁律，也不符合面向青少年传播所必需的事实严谨性与责任边界。"
+    ],
+    "topics": [
+      "城市与公共",
+      "教育"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
+      "originalTitle": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
+      "publishedAt": "Fri, 25 Dec 2026 16:33:13 +0800",
+      "retrievedAt": "2026-12-27T21:31:31.652Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-27T21:31:30.364Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 3,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-27-b340f9",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "吴福元院士：探索建立月球研究“中国学派”",
@@ -3125,213 +3350,6 @@
       "alt": "海面上漂浮的抽象发电装置，背景为深色海流线条",
       "caption": "海流之中，一台装置静静漂浮。",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-10-2026-b26a39",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "2026年丝绸之路电视共同体高峰论坛在京举行",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-10",
-    "intro": "一场由多个成员共同参加的电视媒体论坛，于12月9日在北京举行——名字里的“共同体”三个字，是理解它的钥匙。",
-    "paragraphs": [
-      "2026年12月9日，2026年丝绸之路电视共同体高峰论坛在北京举行。这条消息由中新网文娱频道于当日22:00发布，标题为《2026年丝绸之路电视共同体高峰论坛在京举行》。",
-      "先拆一拆这个名字。它不是某一家电视台自己办的发布会，而是一个‘共同体’的高峰论坛——也就是说，坐到一起的是分属不同地方、不同国家的电视机构，它们因为‘丝绸之路’这条古老的通道而聚在同一张桌子旁。名字里没有写‘中国’，也没有写某一个国家，这本身就说明了它的性质：这是一个横向连接的平台，而不是某一方的独角戏。",
-      "那电视媒体为什么要定期坐下来开会？因为电视至今仍是最容易跨越语言的一种讲述方式。一部纪录片、一档节目、一个孩子的笑脸，配上字幕或配音，就能从一国传到另一国。可节目怎么合拍、素材怎么共享、故事从谁的角度讲，这些事没法靠邮件解决，得面对面谈。高峰论坛做的，就是把这些‘要谈的事’摆到桌面上。",
-      "对听的人来说，这样的会议看不到直接的产品，也谈不上热闹。它的成果往往在很久以后才显形：也许是几年后你在屏幕上看到的一部合拍纪录片，也许是某个遥远国家的日常第一次被拍成故事，传到你家的客厅。真正起作用的合作，通常不是开幕那天宣布的，而是此后一点一点长出来的。",
-      "这条报道本身只交代了论坛的名称、地点和举行时间，会场里具体谈了什么，要等后续的消息。但有一个问题可以先留在心里：当我们看一个国家的电视节目时，我们看到的究竟是谁眼中的它？这类会议要处理的，正是这个问题。"
-    ],
-    "topics": [
-      "文明交流互鉴",
-      "丝绸之路电视共同体",
-      "媒体合作与民心相通"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745833.shtml",
-      "originalTitle": "2026年丝绸之路电视共同体高峰论坛在京举行",
-      "publishedAt": "Wed, 9 Dec 2026 22:00:46 +0800",
-      "retrievedAt": "2026-12-09T21:32:40.594Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-09T21:32:39.907Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-09-meet-the-fire-amoeba-which-thrives-in-record-bre",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "在加州温泉发现的一种单细胞变形虫，把真核生物耐热纪录推高3摄氏度",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-09",
-    "intro": "在加州温泉里发现的这种单细胞变形虫，把真核生物的耐热纪录推高了3摄氏度。",
-    "paragraphs": [
-      "在美国加州拉森火山国家公园的一处温泉里，科学家发现了一种单细胞变形虫。它能在63摄氏度（145华氏度）的水里继续生长。这个温度，刷新了所有真核生物的耐热生存纪录。",
-      "真核生物，指的是细胞里有明确细胞核和各种内部结构（如线粒体、内质网等）的生物。植物、动物、真菌都属于这一类。此前真核生物的耐热纪录由某些藻类和真菌保持，为60摄氏度；这种变形虫将纪录提高了3摄氏度。",
-      "过去，人们对单细胞真核生物如何适应极端高温了解很少。从2023年到2025年，一支研究团队在加州拉森火山国家公园的温泉中采集水样。样本被带回纽约州锡拉丘兹大学的实验室，团队尝试培养其中的变形虫，并分析了它们的DNA。",
-      "他们最先尝试的培养温度是57摄氏度（135华氏度），因为这是此前文献记载中变形虫能生长的最高温度。微生物学家贝丽尔·拉帕波特解释说，‘因为那 is the highest temperature previously described for an amoeba’。有一种变形虫在该温度下生长良好，但形态与此前纪录保持者不同。于是团队进一步提高温度，结果这种微生物在63摄氏度下仍持续生长和繁殖。它还能进入休眠状态，在高达70摄氏度（158华氏度）的环境中存活。这项研究发表在10月1日的《细胞》杂志上。团队给它起的学名意思是‘fire amoeba from the Cascades’，以纪念其发现地所在的山脉。",
-      "研究发现，它的蛋白质表面含有一些特殊化学物质，能减少高温下蛋白质有害聚集的现象。它还能在两种身体形态之间切换：一种形态‘seems suited to foraging’，另一种移动更快，可能有助于它迅速避开不适宜的水温。温泉环境温度波动剧烈，这种形态可塑性可能是关键适应策略。",
-      "不过，它并非地球上最耐热的生命。某些细菌和古菌能耐受更高温度。目前已知所有生命的耐热纪录，是一种古菌，可在122摄氏度（252华氏度）下生长。锡拉丘兹大学微生物学家安杰拉·奥利韦里奥指出，‘As far as we know, there is no reason why 63° [C] is the hard limit’。她强调，‘We don’t really know what the upper temperature limits are。’"
-    ],
-    "topics": [
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "originalTitle": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "publishedAt": "Tue, 08 Dec 2026 11:30:00 +0000",
-      "retrievedAt": "2026-12-08T21:25:49.407Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-08T21:25:42.779Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "Meet the Fire Amoeba, a Heat Record Holder",
-      "intro": "A Science News Explores report describes a tiny amoeba that has set a new heat-survival record for eukaryotes.",
-      "paragraphs": [
-        "Imagine water hot enough to scald you. A tiny amoeba not only lives in it but grows. This single-celled blob comes from a hot spring in California. It can grow at 63° Celsius (145° Fahrenheit). That sets a new heat-survival record for any eukaryote. Eukaryotes are life forms with nuclei and organelles. They include all plants, animals and fungi.",
-        "From 2023 to 2025, scientists collected water from hot springs at California’s Lassen Volcanic National Park. Back in a lab at Syracuse University in New York, the team tried to grow any amoebas they’d found in that water. They also studied the microbes’ DNA. The hottest temperature they initially tried was 57° C (135° F). “Because that is the highest temperature previously described for an amoeba,” explains Beryl Rappaport. A microbiologist at Syracuse, she’s the lead author of the new study on the amoebas’ heat tolerance.",
-        "One species actually thrived at that temp. But it didn’t look like the previous amoeba record holder. So the team cranked up the heat even more. And this mystery microbe continued to grow and thrive — even at a blistering 63° C (145° F). This was three degrees hotter than the previous eukaryote record set by some algae and fungi. And by entering a dormant state, this resilient amoeba could survive even up to 70° C (158° F). Rappaport and her co-workers shared these findings in the October 1 Cell. They also gave the microbe a long, scientific name which means “fire amoeba from the Cascades.” That last part is a nod to the mountain range in which they found it.",
-        "The fire amoeba seems to share some heat adaptations with simpler microbes. One of those features is chemicals on the outside of its proteins. They limit the harmful clumping that usually occurs when proteins get too hot. Fire amoebas also can pivot between two body shapes. That might help them cope as heat levels rapidly vary in the hot springs where they live. One shape “seems suited to foraging,” Rappaport says. A speedier shape, she notes, might help it escape temperatures it doesn’t like. Certain bacteria and archaea tolerate even higher temperatures. For instance, the heat record for all life is an archaeon that can grow at a truly scalding 122° C (252° F).",
-        "Even more heat-tolerant eukaryotes may exist. Angela Oliverio at Syracuse says: “We don’t really know what the upper temperature limits are.” A microbiologist, she’s another author of the new fire-amoeba research."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-08T21:31:03.155Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-09/2026-12-09-meet-the-fire-amoeba-which-thrives-in-record-bre.webp",
-      "alt": "冷灰色调下抽象的单细胞生物轮廓，周围有极简水波与热气线条。",
-      "caption": "一种微小生命，把耐热边界又推远了一点。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-09-the-arctic-report-card-continues-to-catalog-a-wa",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "记录北极变化二十年的年度报告，今年由科学界接力完成",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-09",
-    "intro": "美国国家海洋和大气管理局在2026年8月宣布停止为《北极报告卡》提供制作支持，科学界接力，让这份从2006年起连续出版的北极年度评估继续出刊，并发布2026年新发现。",
-    "paragraphs": [
-      "有一份报告，从2006年开始，每年更新一次，专门记录北极正在发生什么。它叫《北极报告卡》，把当年的环境观测数据汇总成一份年度评估。报告里有八项每年都测的‘Vital Signs’（关键指标）和若干轮换出现的‘Indicator’（指示性话题），以及一些新出现、值得关注的问题（‘Frostbites’和‘Special Additions’）。经过同行评议之后，它成了决策者、科学家、教师、北极社区和公众共同参考的环境信息源，把原始数据转化为可理解的判断。",
-      "这份报告服务的对象很具体。它最初的部分目的，是为北极理事会提供信息；今天，北约科技组织在制定有关北极未来和国际事务的战略时，会参考它；教育工作者把它当作关键课程素材，让学生了解当前环境；北极居民则用它理解身边正在发生的变化，帮助建立社会响应项目。",
-      "但2026年8月，美国国家海洋和大气管理局突然宣布停止为《北极报告卡》提供制作支持，而那一年的出版工作已在进行中。随后，美国地球物理联合会（AGU）与科罗拉多大学博尔德分校环境科学合作研究所（CIRES/CU Boulder）、阿拉斯加大学费班克斯分校合作，加上报告独立编辑和作者们的坚定投入，确保报告继续出版。这些机构提供的实物支持，以及克兰克斯塔特基金会的资助，使2026年《北极报告卡》得以发布，现可在ArcticReportCard.org获取。",
-      "2026年报告带来几个关键发现：格陵兰冰盖已连续三个十年经历冰量损失；太平洋北极区域成为全球首个因海洋酸化而在大片水域呈现腐蚀性水质的海洋盆地；苔原绿度——即衡量苔原植被丰度与生产力的指标——达到有记录以来的最高值。",
-      "北极的变化并不均匀：2025–2026年雪季，在欧亚大陆东部部分地区和阿拉斯加北部是有记录以来最长的；而加拿大南部北极、魁北克北部和北欧地区，则经历了28年记录中最短的雪季。2026年3月北极海冰最大范围是有记录以来最低的。夏季，波弗特海和楚科奇海的海冰融化开始时间晚于近年多数年份；但自斯瓦尔巴群岛至接近北极点的广大区域，海冰却更薄、更少。",
-      "北极横跨约30个纬度，整体评估难度极大。北极熊被划分为20个亚种群，其中许多尚未被评估，目前认知仅基于对少数群体的研究。卫星与长期监测仍是获取北极环境情报的关键手段，而北极原住民世代相传的知识，也在土地管理与社区应对变化中发挥关键作用。美国地球物理联合会将在2026年年会专题论坛及2027年初的工作坊中，联合国际组织、科学家和用户共同探讨报告未来发展路径：如何更好服务知识传播与决策需求？明天的使用者需要什么？欢迎使用ArcticReportCard.org并加入这场对话。"
-    ],
-    "topics": [
-      "气候与能源",
-      "航天与宇宙"
-    ],
-    "ageBands": [
-      "10-12"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Eos Earth & Space Science",
-      "region": "international",
-      "url": "https://eos.org/assessments/the-arctic-report-card-continues-to-catalog-a-warming-world",
-      "originalTitle": "The Arctic Report Card Continues to Catalog a Warming World",
-      "publishedAt": "Tue, 08 Dec 2026 19:00:00 +0000",
-      "retrievedAt": "2026-12-08T21:27:10.019Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-08T21:27:07.204Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-09/2026-12-09-the-arctic-report-card-continues-to-catalog-a-wa.webp",
-      "alt": "冷灰色调下抽象的北极冰面与海面，层叠细线如纸页边缘。",
-      "caption": "一份持续二十年的记录，仍在被接力书写。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-09-534a68",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-09",
-    "intro": "2026年12月8日，“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕，消息来源为中国新闻网。",
-    "paragraphs": [
-      "2026年12月8日，“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕。该展览标题明确以‘鼓’为意象核心，消息来自中国新闻网。",
-      "展名中‘鼓韵’指鼓乐的韵律与神韵，‘华章’喻指中华文明的恢弘篇章，‘山海和鸣’象征地理与文化的呼应；‘滇地’为云南古称，‘岭南’泛指五岭以南地区，整体体现从西南、华南延伸至中华全域的文化脉络。",
-      "展览聚焦鼓这一器物在中国多民族、多地域社会生活中的功能：既是节庆仪式、集体动员的声响载体，也承载着因地制宜的工艺差异与生活方式（E084未提供具体细节；原文无此内容，故删除）"
-    ],
-    "topics": [
-      "艺术与设计",
-      "历史"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745217.shtml",
-      "originalTitle": "“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕",
-      "publishedAt": "Tue, 8 Dec 2026 23:59:06 +0800",
-      "retrievedAt": "2026-12-08T21:28:06.490Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-08T21:28:05.530Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 3,
-        "correctionCount": 8,
-        "attempts": 1
-      }
     }
   }
 ]
