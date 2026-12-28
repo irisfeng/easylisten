@@ -1,5 +1,191 @@
 [
   {
+    "slug": "2026-12-29-ai-c7f736",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "AI会取代老师吗？",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-29",
+    "intro": "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑。",
+    "paragraphs": [
+      "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。",
+      "一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑。",
+      "浪潮之下，我们应该拥抱什么？又应该警惕什么？对此，中国科学院院士、北京大学计算机学院教授梅",
+      "AI会不会取代老师，眼下并没有一个简单答案。但文章摆出的这两个方向，也就是值得拥抱的和需要警惕的，或许比一句“会”或“不会”更值得想一想。"
+    ],
+    "topics": [
+      "教育与AI",
+      "教育现代化"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
+      "originalTitle": "AI会取代老师吗？",
+      "publishedAt": "Mon, 28 Dec 2026 07:53:00 +0800",
+      "retrievedAt": "2026-12-28T21:24:45.888Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-28T21:24:45.121Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Can AI Replace Teachers?",
+      "intro": "AI tools are moving into classrooms. The big question is what to welcome and what to watch out for.",
+      "paragraphs": [
+        "AI tutoring, smart classrooms, and adaptive learning already exist. They are part of how AI connects with education.",
+        "These tools are integrating into education at every stage. That includes early childhood, K-12, and higher education.",
+        "Some people worry about 'teachers being replaced' and 'the end of schools'. These ideas are being discussed widely.",
+        "A piece from the Banyuetan WeChat account, published on China News Service's education channel, asks: What should we embrace? What should we be careful about?",
+        "Chinese Academy of Sciences academician Mei Hong is among the experts weighing in. He is a professor at Peking University's School of Computer Science."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-28T21:32:25.063Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-29/2026-12-29-ai-c7f736.webp",
+      "alt": "摊开的空白练习册与铅笔、橡皮，背景为虚化的教室桌椅。",
+      "caption": "AI进入课堂，讨论仍在继续。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-29-d87cba",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "英语不好的偏科博士，最新研究登上顶刊封面",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-29",
+    "intro": "一个考研英语落榜、靠候补读博的年轻人，用一张银河系的三维尘埃图，找到了三十个冲出银盘的巨大气泡。",
+    "paragraphs": [
+      "凌晨四点多，北京师范大学科技楼里，博士生王涛把刚画完的一张图发给了导师苑海波。早上七点，回复来了：‘足够冲一篇顶刊了。’2026年12月10日，这项研究登上了《自然》封面。在天文学领域，这是首个完全由中国团队独立完成的正刊封面论文。王涛是第一作者，北京师范大学教授苑海波为共同通讯作者。那张图上画的，是银河系里一串巨大‘气泡’的开口方向，和一道绵延近万光年的‘波浪’的起伏，一一对上了。",
+      "这项研究的底子，是一张银河系的三维尘埃地图。星际尘埃自己不发光，却会挡光。遥远的星光穿过尘埃层，会变暗、变红；尘埃越多，星光暗得越厉害，也红得越明显。把上亿颗恒星‘暗了多少、红了多少’叠在一起，就能反推出沿途尘埃的浓淡。王涛把郭守敬望远镜（LAMOST）的高精度光谱和欧空局盖亚空间望远镜（Gaia）的低分辨率光谱、精确距离数据拼到一起，给太阳周围的星际空间做了一次三维‘CT’。他原本只想做一个工具，帮同行把尘埃的影响消除掉。2025年9月，团队开发的‘银河系三维尘埃消光查询平台’网站上线，至今已被调用10万次，配套的Python程序包下载了3万次。",
+      "真正的惊喜藏在这张工具图里。银河系的主体像一张薄薄的大圆饼，叫银盘，太阳就在这张饼里。王涛第一次把三维尘埃图立体渲染出来，把视角拉升到银盘上方俯瞰银河系时，教科书里那几条平滑的旋臂不见了。取而代之的是空腔与致密壳层交错拼接、起伏延展的网络。三维数据放到屏幕上只能显示二维，他就把时间借来当第三维，把三维尘埃图一层层切片，连成视频，一帧帧往后推，靠脑子把空腔‘立’起来。就这样，他找出了近40个‘开了口’的超级气泡，后来定下统一的量化标准，最终筛出30个：10个口朝银河北侧，像一只只‘巨碗’；12个口朝南侧，像倒扣的‘穹顶’；还有8个上下完全贯通的。推开它们的是大质量恒星。它们活跃时，会刮起猛烈的‘星风’，推开周围物质；临终时，又以超新星爆发的方式，把气体尘埃扫成壳层。一群这样的恒星扎堆，接二连三地爆发，气泡就越吹越大，彼此碰撞、合并。银盘很薄，气泡大到一定程度就会把它顶穿，在上方或下方撕开口子，通向银河系外围稀薄的‘银晕’。他还发起‘空泡捕手计划’，请20位同学每人认领一片区域去找。谁找到的气泡就用谁的名字编号，例如‘mmy32号’，就是马铭阳同学发现的第32个空泡。最终，团队找出数百个银河系气泡候选体，加上那30个开放超级气泡，完成了对银河系气泡的首次三维普查，证明银河系如同在泡泡浴，充满大大小小的泡泡。",
+      "2025年10月底，南京，一场银河系动力学的学术会议上，台上有人正在讲拉德克利夫波。苑海波拍了拍王涛的肩膀：‘你出来一下。’走廊里，苑海波手扶着墙问：‘我们找了这么多超泡，它们会不会正好在拉德克利夫波沿线？朝上开口的、朝下开口的，能不能跟波峰波谷对上？’拉德克利夫波是2020年一个国际团队在太阳附近发现的一条近万光年长，由恒星形成区、气体尘埃云串成的巨型结构，在银道面上下起伏。它从哪来？有人说是银盘自身的整体振荡，有人说是路过的矮星系拨动了琴弦。两种说法，都要引入不少精巧的假设。王涛回到会场，抓起纸笔，把超泡的位置、开口方向与拉德克利夫波共同草绘到纸上——对上了。苑海波说：‘不能只看形态，还得看运动学。’形状对上，可能只是巧合；如果沿线的年轻星团正从各自超泡的中心向外膨胀，那才算证据。当晚他坐高铁回北京，到站已是夜里10点。他放下行李直接去了科技楼。没有现成程序，他现搭一套：挑出年轻恒星，再扣掉银河系整体的运动。凌晨4点多，图画出来了。波峰，正对着朝南开口的‘穹顶’；波谷，稳稳托在朝北开口的‘巨碗’底部。",
+      "2025年12月，论文投了出去。2026年1月6日，编辑开始处理稿件，两天后就送审了。3月3日，回信来了，邮件抬头写着‘拒稿’。后来，王涛才弄明白，这封信其实是‘拒稿重投’。编辑认为工作有价值，但技术问题三个月内改不完，就先拒掉，允许修改后重新投稿，修改期不占审稿周期。三位审稿人中，两位肯定了研究的价值和结论，提了些技术问题；第三位写了六七页反对意见：‘气泡靠人眼圈的，不客观；没做随机检验；没有其他证据’。那时，王涛正赶上写博士毕业论文。他3月1日刚动笔，两天后就收到拒稿信。考虑了两天，他决定先把毕业论文写完。昼伏夜出一个月，4月1日，348页的毕业论文完成。他说，自己考研究生、申博，都是一路读着别人的学位论文过来的，知道一篇写得明白的论文能替后来者省下多少时间。紧接着，他回过头来逐条啃审稿意见。‘人眼圈’不客观，那就交给算法：先用上一项工作得到的分子云表定位，再让算法去拟合壳层。在三维尘埃里直接拟合太难，他试了五六个方法都不行。半个月后，他干脆降维，不看整片尘埃，只看壳上那些最浓的分子云——它们在上一项工作里早已列成表——把一团团云当成一个个点，再让算法去找这些点围成的壳。他翻文献、拼模型，估算出吹出这样一个气泡需要几百颗超新星。银河系大约50年爆发一颗超新星，放到几千万年、几百光年的尺度上，这个数是站得住脚的。回复信第一版写了近300页。苑海波说：‘审稿人看不过来。’最后精简到180页，另附130余页补充材料。7月1日，重新投稿。有一位审稿人依旧持反对意见。此后，编辑部把这份意见转给另外两位审稿人评判。两人逐条反驳，其中一句是：能对主流的振荡模型提出替代解释，本身就极具价值。9月10日，论文获得原则性接收；10月初，正式接收；12月3日，团队得知论文将登上《自然》封面。",
+      "王涛早就习惯被拒。他本科在华北理工大学学化学。做毕业论文时，他下定决心转行：‘传统化学的科研里有很多重复的、流水线式的实验，这不是我想要的研究，它不适合我。’他从小数学、物理学得还不错，于是决定转考物理学研究生。拦在面前的是英语。第一年考研，英语单科没过线，落榜；第二年，英语成绩刚好过国家二区线，调剂到广西大学。读硕士期间，他开始跟随导师开展天体物理研究。2022年秋，王涛开始申博。他一所所查学校官网，一封封写邮件，‘根据老师的研究方向写，和我的研究尽可能交叉’。有几所985高校的老师看了邮件，认可他的研究。可面试时一听说他英语很差，就再没了回音。高考、考研、申博，英语几乎在每一个关口都卡过他。他没有因此消沉，也没有在应试英语上实现什么逆袭。王涛的做法很务实：既然短板客观存在，与其在自己不擅长的赛道里死磕内耗，不如去寻找那些不只看分数、更看重科研能力的学校和导师。‘我很庆幸，国内的学术评价体系里依然留有这样的空间，让偏科但真正热爱科研的人能找到属于自己的位置。’王涛说。被拒那么多次，他没怀疑过自己适不适合做研究。他判断的标准不是论文篇数，是能不能对未知有好奇心，能不能对一个问题刨根问底，能不能从创造本身得到乐趣。‘我对未知抱有旺盛的好奇心，在对自然科学的研究上，我不比任何人差。’王涛说。下一站，王涛将去清华大学做博士后，继续研究银河系里的星际介质。这份好奇心，最早能追到一本《十万个为什么》。小时候，他翻来覆去地看，‘我觉得万事万物都可以有个解释’。那时他说，长大了要做科学家。"
+    ],
+    "topics": [
+      "航天与宇宙",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/577012.shtm",
+      "originalTitle": "英语不好的偏科博士，最新研究登上顶刊封面",
+      "publishedAt": "2026-12-28 20:11",
+      "retrievedAt": "2026-12-28T21:26:13.409Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-28T21:26:10.920Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "Failed English, Then Made Nature's Cover",
+      "intro": "ScienceNet News reports that a young astronomer who once failed an English exam helped show the Milky Way is full of giant bubbles.",
+      "paragraphs": [
+        "At 4 a.m. in Beijing Normal University’s Science Building, Wang Tao saw a pattern on his screen. The openings of giant bubbles in the Milky Way aligned with a wave stretching nearly 10,000 light-years. He sent the image to his adviser Yuan Haibo. By 7 a.m., Yuan replied: 'Enough to aim for a top journal.' One year later, on December 10, 2026, the study appeared on the cover of Nature. Wang was the first author. Yuan Haibo was a co-corresponding author. It was the first Nature cover paper in astronomy completed entirely by a Chinese team.",
+        "Wang’s path was not smooth. He studied chemistry as an undergraduate at North China University of Science and Technology. He decided to switch to physics for graduate school. His first attempt at the entrance exam failed because of English. On his second try, he barely passed the national line for Region II and was admitted to Guangxi University for a master’s degree. In 2023, he entered Beijing Normal University as a waitlisted PhD candidate — after other students declined their offers. Several professors stopped replying after learning his English was weak. He did not force a dramatic language comeback. Instead, he sought schools and advisers who valued research ability over test scores.",
+        "At Beijing Normal University, his adviser asked him to build a 3D dust extinction map around the Sun using public data. Interstellar dust blocks starlight, making stars appear dimmer and redder. Wang combined high-precision spectra from LAMOST and low-resolution spectra plus precise distances from Gaia. The resulting 'Galactic 3D Dust Extinction Query Platform' launched in September 2025. It has been accessed 100,000 times. Its Python package has been downloaded 30,000 times. Before this project, Wang had already published two linked papers in The Astrophysical Journal Supplement Series (ApJS) — satisfying his graduation requirements. When he rendered the dust map in 3D and viewed it from above the galactic plane, textbook spiral arms vanished. Instead, he saw a network of cavities and dense shells. He identified nearly 40 open super-bubbles, then applied a unified quantitative standard and kept 30. Massive stars create these bubbles: their stellar winds push gas outward; supernova explosions sweep material into shells. Clusters of such stars inflate bubbles until they rupture the thin galactic disk — opening upward or downward into the halo. With 20 classmates, he launched the 'Bubble Hunter Project' online. Each student searched a region and named discoveries after themselves — like 'mmy32'. The team found hundreds of bubble candidates. Together with the 30 open super-bubbles, they completed the first 3D census of Milky Way bubbles — proving the galaxy is like a bubble bath.",
+        "In late October 2025, at a conference on galactic dynamics in Nanjing, Yuan pulled Wang into the hallway. He asked: 'Do our bubbles align with the Radcliffe Wave?' That structure — discovered in 2020 near the Sun — is nearly 10,000 light-years long and undulates above and below the galactic plane. Wang sketched bubble positions and opening directions alongside the wave — and they matched. Yuan cautioned: shape alone could be coincidence. Real evidence would require motion — if young star clusters were expanding outward from bubble centers. Wang took a night train back to Beijing. At 10 p.m., he went straight to the Science Building. He wrote new code to subtract the Milky Way’s overall rotation. By 4 a.m., the plot showed it clearly: south-opening bubbles sat at wave peaks; north-opening ones sat at troughs.",
+        "In December 2025, they submitted the paper. On January 6, 2026, the editor began handling it. Two days later, it went to reviewers. On March 3, the email arrived — beginning with 'reject'. It was a 'reject-and-resubmit' decision. Two reviewers supported the work and raised technical points. A third reviewer wrote six or seven pages of objections — saying bubble identification by eye was subjective, no random test was done, and more evidence was needed. Wang had just started his thesis on March 1. He finished it on April 1 — 348 pages long. He aimed to make it readable for high school students. Then he addressed every comment. To replace visual identification, he used an algorithm fitting shells to dense molecular clouds — listed in his prior work. To estimate energy, he built a custom model — estimating hundreds of supernovae were needed. His first response draft was nearly 300 pages. Yuan said reviewers couldn’t read that much. They cut it to 180 pages and added 130+ pages of supplementary material. They resubmitted on July 1, 2026.",
+        "One reviewer still objected after resubmission. The editorial office shared that opinion with the other two reviewers. They rebutted each point — writing: 'Proposing an alternative to the mainstream oscillation model is itself highly valuable.' On September 10, the paper received provisional acceptance. In early October, it was formally accepted. On December 3, 2026, the team learned it would appear on the cover of Nature. Wang will begin a postdoctoral position at Tsinghua University, continuing research on interstellar gas and dust. His curiosity began with the book 100,000 Whys. He says: 'I believed everything had an explanation — and I wanted to find it.'"
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-28T21:31:39.089Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-29/2026-12-29-d87cba.webp",
+      "alt": "银盘上下分布半透明气泡的银河系尘埃示意图。",
+      "caption": "一张银河系尘埃图里的巨大气泡。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-29-hubble-spots-a-host-star-dramatically-stripping",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "哈勃首次直接观测到：恒星磁场“虹吸”逃逸行星大气",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-29",
+    "intro": "一颗恒星不仅加热并吹走行星的大气，还通过自身磁场将逃逸的气体捕获并吸回自身——这种被称为“磁虹吸”的现象，是人类首次直接观测到。",
+    "paragraphs": [
+      "哈勃太空望远镜已运行三十多年，仍在不断捕捉天文‘首次’。它最新观测到一个‘前所未见’的磁虹吸现象：一颗年轻、类太阳恒星DS Tuc A，正以其磁场作用于其轨道上的行星DS Tucanae A b——这颗行星大小约与海王星相当，两者均距地球约140光年。",
+      "哈勃之所以聚焦这对天体，是因为它们具备研究‘大气逃逸’的理想条件：恒星辐射加热行星大气，导致气体被吹离。由于恒星与行星距离很近，且系统十分年轻，科学家推测大气逃逸正在发生。观测证实了这一点——行星身后拖着一条彗星状的氢气尾。",
+      "真正独特的是，这条氢气尾中的气体并未全部散失到星际空间，而是被恒星磁场引导、回吸至恒星本身。这就是‘磁虹吸’。据估算，该行星正以每10亿年损失约4个地球质量大气的速率失去大气，长此以往，可能几乎丧失全部大气。",
+      "促成这一现象需多个罕见条件同时满足：恒星与行星距离极近；恒星DS Tuc A释放大量能量；其磁场方向必须恰到好处；且行星DS Tucanae A b正大量流失气体——其流失量足以压倒通常将气体推出系统的其他作用力。",
+      "这项发现已发表于《自然·天文学》期刊。它帮助天文学家更深入理解恒星与其年轻行星之间的作用力，尤其是恒星磁场对行星系统最终形态的关键影响。研究作者帕克·洛伊德在声明中指出：‘我们用哈勃开展的巡天观测已初步显示，许多行星都存在这类逃逸大气；这或许会成为一种普遍模式。’而目前，只有哈勃望远镜能分辨出这种现象。"
+    ],
+    "topics": [
+      "航天与宇宙",
+      "物质与数学"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "Nautilus",
+      "region": "international",
+      "url": "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950/",
+      "originalTitle": "Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere",
+      "publishedAt": "Mon, 28 Dec 2026 21:00:00 +0000",
+      "retrievedAt": "2026-12-28T21:28:00.178Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-28T21:27:55.442Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-28-ai-2a5cdf",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "“AI数学家”袭来，人类数学家何为",
@@ -3166,190 +3352,6 @@
         "correctionCount": 8,
         "attempts": 1
       }
-    }
-  },
-  {
-    "slug": "2026-12-11-aa26a2",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "国际动物考古研究：许多现代犬起源于千年之前",
-    "category": "humanities",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-11",
-    "intro": "一项国际动物考古研究提出，许多现代犬的起源可以追溯到千年之前。",
-    "paragraphs": [
-      "中新网文化报道，一项国际动物考古研究提出，许多现代犬的起源可以追溯到千年之前。",
-      "这项研究属于动物考古学范畴，该学科通过出土的动物骨骼、牙齿等遗存，还原人与动物的关系。",
-      "研究指出，现代犬的演化并非近几百年才成形，其谱系可上溯至千年之前。",
-      "考古学通过一条条线索逐步构建关于犬类起源的认识。下次你在路上遇见一只狗，也许可以想一想：它的祖先曾经走过哪些地方，又是怎么一步一步走到今天的。"
-    ],
-    "topics": [
-      "历史",
-      "生命与演化"
-    ],
-    "ageBands": [
-      "6-9",
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网文化",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746260.shtml",
-      "originalTitle": "国际动物考古研究：许多现代犬起源于千年之前",
-      "publishedAt": "Thu, 10 Dec 2026 16:46:16 +0800",
-      "retrievedAt": "2026-12-10T21:31:55.710Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:31:53.857Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 4,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-10-watch-these-tiny-snakes-cartwheel-to-escape-dang",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "这种小蛇没有手脚，遇到危险却能翻着跟头逃走",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-10",
-    "intro": "科学家首次用视频完整记录三种伪腹链蛇翻滚逃生的全过程，并解析了动作机制。",
-    "paragraphs": [
-      "蛇没有腿和手臂，按理说只能爬行。但东南亚有一种很小的蛇，遇到危险时会把自己变成一个滚动的轮子，翻着跟头逃走。这个过程听起来像杂技，科学家最近用摄像机把它完整拍了下来，第一次看清它到底是怎么做到的。",
-      "其实早在2023年，研究者就公布过照片：一种被称作矮苇蛇（_Pseudorabdion longiceps_）的小蛇，用翻滚的方式逃离危险。但那只是静态的画面。这一次，日本东邦大学的生态学家小岛洋介和同事把蛇带进了实验室。事情的起点是2019年，他在马来西亚砂拉越的一位同事告诉他，自己看到了一种‘非常奇怪’的行为。于是团队前往马来西亚的库巴国家公园找蛇。这可不是件容易的事：这些蛇只有11到28厘米长，而且总躲在落叶底下。",
-      "团队一共带回13条目标蛇：11条_P. saravacense_、1条_P. collaris_和1条_P. longiceps_；另外还抓了6条_Calamaria_属的苇蛇做对比。研究者铺了一条2.2米长的‘跑道’，把蛇放在一端，轻轻一敲，催它们往前。跑道上方和侧面都架起摄像机。结果是：6条_Calamaria_蛇一条都没有翻滚，而所有_Pseudorabdion_蛇都翻滚了起来。",
-      "动作是这样的：先把身体卷成一个C形，头抬离地面，朝着要去的方向；接着尾巴猛地向后甩出去，整个身体短暂腾空；然后尾巴从头顶翻过来往下落，落在头的前方；尾巴一着地，新的一轮翻滚就开始了。全速前进时，速度能达到每秒1.7到3.7米（约每小时4到8英里）。而且翻滚过程中，蛇的头始终保持得相当稳。研究者说，这有点像飞蛇在空中滑翔时稳稳托住自己的头。",
-      "为什么偏偏是这几种蛇会翻跟头？美国布朗大学的生物学家杰西卡·廷格尔没有参与这项研究。她说自己很好奇，这种奇怪又可能很费力的动作是怎么演化出来的。它们的近亲并不会翻滚，那么是这些小蛇的大脑有什么不同，让它们能协调这样又快又反常的动作？还是说所有蛇其实都有这套‘基本装备’，只是不用？",
-      "廷格尔还提到一件事。十九世纪有些作者写过一种‘圈蛇’，说它们会滚动着前进，她一直以为那只是想象。现在她发现，真的有一种动物做出了类似老故事里的动作。这项研究于2026年10月19日发表在《当代生物学》上。"
-    ],
-    "topics": [
-      "生命与演化"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
-      "originalTitle": "Watch these tiny snakes cartwheel to escape danger",
-      "publishedAt": "Wed, 09 Dec 2026 11:30:00 +0000",
-      "retrievedAt": "2026-12-09T21:28:57.825Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-09T21:28:56.112Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "Tiny Snakes That Cartwheel to Escape Danger",
-      "intro": "Science News Explores reports that new videos show how some tiny Southeast Asian snakes cartwheel away from danger.",
-      "paragraphs": [
-        "A cartwheel usually takes arms and legs. But some very small snakes in Southeast Asia can do it with neither. Scientists first shared snapshots of a dwarf reed snake (Pseudorabdion longiceps) cartwheeling away from danger in 2023. Now, videos of three Pseudorabdion species moving down a lab racetrack have offered a closer look at this rare behavior.",
-        "Each snake starts with its body curled into a C shape. Its head is lifted off the ground and facing the way it’s going. Then, the snake whips its tail out behind it, briefly getting airborne. The snake flips its tail forward and down past its head. And when the snake’s tail hits the ground in front of it, another roll begins. Scientists shared the new footage of these acrobatics October 19 in Current Biology.",
-        "Jessica Tingle is a biologist at Brown University in Providence, R.I., who did not work on the study. She says, 'What a cool snake behavior.' She finds it especially amazing that an elongate animal like a snake can manage to roll. She says, 'Especially given that they do it in such an explosive way, which probably asks a lot of their muscles and bones.'",
-        "Yosuke Kojima was just as surprised when a colleague in Sarawak, Malaysia, told him about seeing this 'very weird' behavior in 2019. So the team collected snakes from Malaysia’s Kubah National Park. They scooped up 11 P. saravacense, one P. collaris and one P. longiceps. They also collected six Calamaria reed snakes for comparison. The snakes were only about 11 to 28 centimeters (four to 11 inches) long. 'They always hide under the leaves,' says Kojima. An ecologist, he works at Toho University in Chiba, Japan. When asked if any of these snakes could cartwheel away from the researchers, he laughed and said, 'We are quicker than them.'",
-        "The team set up a 2.2-meter-long (seven-foot-long) racetrack and placed each snake at one end. A gentle tap coaxed the snakes to move. Cameras above and beside the track recorded their action. No Calamaria snake cartwheeled. But all of the Pseudorabdion ones did. At full tilt, they tumbled at 1.7 to 3.7 meters per second (about four to eight miles per hour). Through it all, the snakes held their heads fairly steady. This was similar to how flying snakes hold their heads stable while launching into the air, the researchers say.",
-        "Tingle says, 'I am very curious how such a strange and possibly demanding movement evolved.' It’s strange that Pseudorabdion snakes can perform this feat, but not their close relatives. She wonders, 'Are their brains different in some way to let them coordinate a fast and unusual movement? Or do all snakes have the basic equipment, and they just don’t use it?' Those may be open mysteries. But catching snakes cartwheeling on camera does tie up one loose end for Tingle. Some writers in the 1800s talked about 'hoop snakes' and described their motion as rolling. But that seemed pretty fantastical to her, and she chalked it up to overly inventive imaginations. Those 19th-century authors may or may not have been describing the exact behavior Kojima’s team recorded. 'Either way,' she says, 'it’s neat to find out a real animal does something reminiscent of a fantastical old story.'"
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-09T21:34:54.061Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-10/2026-12-10-watch-these-tiny-snakes-cartwheel-to-escape-dang.webp",
-      "alt": "一条抽象线条小蛇蜷曲翻滚，背景为浅灰纸纹",
-      "caption": "没有手脚，也能翻滚着离开。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-10-75859c",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "台湾东边的黑潮，科学家正试着用它发电",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-10",
-    "intro": "中央研究院团队发现，台湾东南外海的黑潮发电潜力比过去估计更高，并已研制出100千瓦浮游式发电机，在高雄港完成拖曳测试；预计2027年春天移往台东外海，首次用真实黑潮发电。",
-    "paragraphs": [
-      "在台湾东侧海域，有一股几乎全年不停、往北流动的强劲洋流，叫黑潮。它是地球上最强的洋流之一，属于西方边界流。中研院关键议题研究中心研究员、海洋能专题中心执行长吴朝荣说，黑潮的流量大约将近于1000条长江的流量；‘想想长江三峡大坝，就知道黑潮的发电潜力有多高。’黑潮夏天比冬天更强，正好对应夏季用电高峰；因为它一年四季稳定，理论上可填补基载电力空缺。台湾早在2007年政府讨论能源科技计划时，就有利用黑潮发电的构想。团队用实测流速计算，台湾东南外海黑潮流过固定面积的理论可利用海流功率，比以往模式预估高出70%。",
-      "团队研发的是浮游式黑潮发电系统，整体结构像一座座有叶片、长得像巨型电风扇的发电机。它不固定在海底，而是用锚碇系统（即重锤）固定在海床上，让发电机像风筝一样‘飞’在水下30至50公尺深度，稳定受流并转动叶片发电。电力再由海底电缆输送回岸上。这个深度可调整：台风来临时，工作人员能透过远端操控让机组‘进水’下沉避难，既避免干扰，又能利用台风带来的更强海流持续发电。",
-      "要在海底设置这样的浮游式发电场，选址极为严苛：海床须平坦，泥层够厚，才能让重锤稳固锚定；须避开海底峡谷与地震频繁区域；海床面积要尽量宽广，以便排列多个机组，且机组之间不能靠得太近，否则会受邻近机组尾流干扰。离岸越近，越能降低海底电缆铺设与维修成本；水深以100至300公尺为理想——太深则锚碇线过长、工程困难，太浅则可能影响航运安全。此外，该处黑潮流速必须足够强劲。团队集结海洋物理、地质、地震、机械、材料、控制及电力工程等跨领域专家，最终筛选出两个高潜力场址：一个是台东成功外海，离金樽渔港不到10公里，海底地形平坦，适合初期测试海底电缆与发电机组；另一个是宜兰苏澳外海，拥有大片平坦区域且海流强劲，适合未来建设大规模发电场。",
-      "2025年4月，在高雄港的台湾造船公司厂区，吊车将一组100 kW浮游式黑潮发电机组缓缓吊入海中测试。机组涂装成鲜明黄色，便于海中辨识。它由两个50 kW发电机组成双涡轮结构，叶片直径达11公尺，整体张开宽26公尺，‘就像一架小飞机一样’。因高雄港附近无强劲黑潮，团队‘在海中把发电机组拖著跑’模拟海流。该机组已完成拖曳测试；采访当时已拆解存放于兴达港附近的台湾海创基地，尚需进行几项测试。研究团队预计在2027年春天将机组移往台东外海，测试是否能用真正的黑潮发电。海上实测充满挑战：曾有一次，橘色ADCP浮球一浮上海面即被海流冲走，团队在强流中追了五、六公里才成功回收；另有一次，部署于宜兰外海的ADCP被渔民割断系绳，顺黑潮漂至日本，后由日本学者寻获寄回，吴朝荣寄了数箱爱文芒果致谢。",
-      "下一步，团队预计从2027年开始扩大规模，不再只测试单机，而是将多个机组排成阵列，建设示范发电场；同时希望将单机容量从目前的100 kW推进到百万瓦（MW）等级。吴朝荣估计，到2050年，黑潮发电的装置容量可达4 GW以上，‘每部核电机组约1 GW，一座核电厂通常有两部机组（2 GW），未来黑潮发电大约相当于两座核电厂的发电规模。’团队以30 MW规模测试场址保守估算均化能源成本：夏季约每度3至3.6元，冬季约6至9元；若规模扩至100 MW甚至200 MW，成本有望进一步下降。相较2026年度能源署公告的海洋能躉购费率每度7.32元，已具竞争力。国家2050净零前瞻能源行动计划已正式纳入海洋能。日本也曾进行约六年黑潮发电测试，但因海底电缆建设与维修成本高，以及其东南外海常出现‘黑潮大蛇行’导致海流不稳定，计划暂缓；相较之下，台湾外海黑潮更稳定，条件更优越。"
-    ],
-    "topics": [
-      "能源与气候",
-      "工程与制造"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中研院研之有物",
-      "region": "international",
-      "url": "https://research.sinica.edu.tw/kuroshio-power-taiwan-chau-ron-wu/",
-      "originalTitle": "臺灣自家門口的能源寶藏：黑潮發電",
-      "publishedAt": "Tue, 08 Dec 2026 04:30:06 +0000",
-      "retrievedAt": "2026-12-09T21:30:16.491Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-09T21:30:13.295Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Kuroshio: Taiwan's Ocean Power Treasure",
-      "intro": "Taiwan is testing whether a powerful ocean current near its coast can become a steady source of clean electricity.",
-      "paragraphs": [
-        "The Kuroshio current runs north along Taiwan's east coast. It is one of the strongest western boundary currents in the world. Researcher Wu Chau-Ron leads a cross-disciplinary team at Academia Sinica's Key Issues Research Center. He says the current carries about as much water as nearly 1,000 Yangtze Rivers. The current is stable all year and is stronger in summer. Taiwan's government first discussed using it for power in 2007. Recent measurements found 70 percent more usable sea current power off southeast Taiwan than earlier models estimated.",
-        "The team is building floating generators that look like giant underwater fans. Heavy anchors hold them in place like kites on a string. They sit about 30 to 50 meters below the surface. The current turns their blades and makes electricity. Cables carry the power back to shore. The generators can move deeper when a typhoon comes. They can keep working in the stronger current while they hide.",
-        "Finding a good site is a complex puzzle. The seabed must be flat and covered with thick mud for the anchors. The team must avoid canyons and places with frequent earthquakes. Generators also need enough space between them to avoid wake interference. Experts in ocean physics, geology, seismology, mechanical engineering, materials science, control engineering, and marine electrical engineering all work together. They found two promising areas. One is off Taitung's Chenggong coast, less than 10 kilometers from Jinzun Fishing Harbor. The other is off Yilan's Su'ao coast, where the seabed has a wide flat area and strong currents.",
-        "In April 2025, a 100-kilowatt floating generator was lowered into the water at Kaohsiung Harbor. It is painted bright yellow for visibility. The generator has two 50-kilowatt turbines. Its blades are 11 meters in diameter, and the full structure spans 26 meters wide. Wu Chau-Ron says it looks like a small airplane. Because there is no strong current at Kaohsiung Harbor, the team towed the generator through the water to simulate the Kuroshio. The tow test is complete. The generator is now disassembled and stored at Taiwan Marine Innovation Base near Xingda Harbor for further tests. The team plans to move it to Taitung's offshore area in spring 2027 to test it in real Kuroshio flow.",
-        "The team uses orange floating instruments called ADCPs to measure current speed. Each ADCP hangs in the water using a float and weight. It sends sound waves upward. Echoes from particles in the water help calculate flow speed at different depths. After six months, a sound signal releases the instrument, and it floats up for recovery. Once, one floated up and drifted away. The team chased it for five or six kilometers before recovering it. Another was cut loose by fishermen off Yilan and drifted to Japan. A Japanese researcher found it and mailed it back. Wu Chau-Ron sent several boxes of Aiwen mangoes as thanks.",
-        "Japan also has Kuroshio power potential and ran a six-year test project. But Wu Chau-Ron says the Japanese team told him their project is paused, waiting for undersea cable construction and repair costs to fall. Also, the Kuroshio near Japan shows 'large meanders' — a phenomenon that makes the current path unstable. Near Taiwan, the current is more stable. Taiwan's team plans to build an array of generators after 2027. It hopes to scale up from 100 kilowatts to megawatt-scale machines. Wu Chau-Ron estimates that by 2050, Kuroshio power could reach over 4 gigawatts. That equals the capacity of two nuclear power plants, each about 1 gigawatt. Early cost estimates are about 3 to 3.6 Taiwan dollars per kilowatt-hour in summer. Winter costs may be 6 to 9 Taiwan dollars. These are based on a 30-megawatt test site. Larger projects could lower the price. Ocean energy is now part of Taiwan's 2050 net-zero forward-looking energy action plan."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-09T21:34:05.250Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 36,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-10/2026-12-10-75859c.webp",
-      "alt": "海面上漂浮的抽象发电装置，背景为深色海流线条",
-      "caption": "海流之中，一台装置静静漂浮。",
-      "kind": "editorial"
     }
   }
 ]
