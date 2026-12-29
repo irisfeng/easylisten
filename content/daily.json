@@ -1,5 +1,171 @@
 [
   {
+    "slug": "2026-12-30-2700-5afa6e",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "距今约2700年 我国最早古琴实物修复后首次亮相",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-30",
+    "intro": "一件距今约2700年的古琴——旁晨琴，2016年出土于湖北枣阳，历经多年修复，于12月29日在湖北省博物馆“大音希声——湖北出土周代曾、楚古琴”展上首次对公众展出。",
+    "paragraphs": [
+      "12月29日，我国考古发现年代最早的古琴实物——旁晨琴完成保护修复，正式亮相湖北省博物馆“大音希声——湖北出土周代曾、楚古琴”展。",
+      "旁晨琴是我国考古发现年代最早的古琴实物。它在湖北省博物馆举办的“大音希声——湖北出土周代曾、楚古琴”展上首次对公众展出。",
+      "旁晨琴2016年出土于湖北枣阳，年代为春秋早期，距今约2700年。",
+      "旁晨琴历经多年修复后首次对公众展出。",
+      "本次展览名为“大音希声——湖北出土周代曾、楚古琴”，集中展示湖北出土的周代曾国、楚国古琴，旁晨琴是其中重要展品。"
+    ],
+    "topics": [
+      "历史",
+      "艺术与设计"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网文化",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml",
+      "originalTitle": "距今约2700年 我国最早古琴实物修复后首次亮相",
+      "publishedAt": "Wed, 30 Dec 2026 00:41:05 +0800",
+      "retrievedAt": "2026-12-29T21:24:53.404Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-29T21:24:52.521Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "A 2,700-Year-Old Guqin Goes on Display",
+      "intro": "China's oldest archaeologically confirmed guqin artifact has gone on public display for the first time after conservation work.",
+      "paragraphs": [
+        "This is the oldest guqin ever found in China as a physical object. It dates to the early Spring and Autumn period — about 2,700 years ago.",
+        "The instrument was unearthed in 2016 in Zaoyang, Hubei Province. It is named the Pangchen qin.",
+        "After years of conservation, the Pangchen qin was officially unveiled on December 29 at the Hubei Provincial Museum.",
+        "It is now featured in the exhibition 'Great Sound, Rare as Silence: Zhou Dynasty Guqin from Zeng and Chu States'.",
+        "This is its first public showing since excavation and conservation."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-29T21:32:58.582Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 5,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-30/2026-12-30-2700-5afa6e.webp",
+      "alt": "一张古琴横放在浅灰展台上，纸面背景留白。",
+      "caption": "修复后的古琴首次与公众见面。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-30-79131c",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "数学家潘承洞：怕忘了，赶紧把解法写下来",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-30",
+    "intro": "证明哥德巴赫猜想关键一步（1+5）的数学家潘承洞，早在中学时就敢指出经典教科书上的错误。",
+    "paragraphs": [
+      "哥德巴赫猜想，常被称作“数学皇冠上的明珠”。在摘取这颗明珠的漫长路途上，有一个绕不开的名字——潘承洞。1962年，潘承洞发表论文，证明了命题（1+5），把此前（1+c）中的c缩小到了5。这一步，被国际数学界公认为关键性突破，为后来陈景润证明（1+2）铺下了实实在在的路。",
+      "1950年，潘承洞还是个高中生，就读于苏州桃坞中学。在阅读课本《范氏大代数》时，他发现，书中一道循环排列题的答案，和他自己算出来的不一样。《范氏大代数》，作者是美国的范因（Henry Fine）。这是一本民国时期就已经在国内流行的数学名著，影响了包括华罗庚在内的许多中国早期数学家。但潘承洞并没有迷信经典，他独立思考，反复演算，最终坚定地指出：书中的解答是错误的！这个举动，让数学教师祝忠俊对他刮目相看。当时，祝忠俊在上海、苏州一带颇有名望。他教授数学二十余年，那本《范氏大代数》不知讲过多少遍，却恰恰忽略了其中的错误。",
+      "1961年，潘承洞从北京大学研究生毕业，被分配到山东大学数学系。他住在一座筒子楼里，房间十平方米左右，做饭在楼道，洗刷和如厕都是公共的。白天，这个二十七岁的年轻人要负责一百八十多名学生的课业讲授、辅导答疑和批改作业。属于他自己的研究时间，只剩夜晚。当时的潘承洞，正向著名的“哥德巴赫猜想”发起挑战。夜晚做研究时，为了不影响家人休息，他和家人一起熄灯，自己在黑暗中动脑摸索。与潘承洞共事的袁益让回忆，假期里，两人会找个空学生宿舍同住，一起做研究。潘承洞经常半夜起来开灯写东西，袁益让问他在干什么，他说：“突然想到解法了，赶紧写下来，我怕忘了”。",
+      "他把自己的研究结果写成信，寄给华罗庚的大弟子王元。王元起初不相信，回信辩论；潘承洞再去信解释；信越写越长。最后，王元在“无可争辩的情况下”承认，潘承洞对（1+5）的证明是正确的。那段时间，潘承洞给王元写了六十几封信，而他的未婚妻大概只收到了两封。",
+      "晚年的潘承洞，饱受癌症之苦。三次手术，反复住院，化疗穿插在会议与行政事务之间。他的博士生、杭州师范大学教授于秀源回忆道：“有时候他坐在沙发上，我们也坐在椅子上，聊着聊着他就不说话了，我们就知道了他在考虑问题了。我认为他自始至终都没有忘掉哥德巴赫猜想。”潘承洞把数学论文和数学书带进医院。开会中途赶去化疗，化疗结束再回到会议。即使在病床上，他还在为青年教师的破格晋升据理力争。1997年12月27日，潘承洞在济南逝世。",
+      "那个敢于指出教科书上错误的少年，那个熄灯后又起身记下证明思路的青年，那个坐在沙发上突然不说话的老师，共同回答了一个朴素的问题：面对一个足够难的问题，一个人应该怎样度过一生？从这三个瞬间，我们读到的答案是：不迷信现成结论，不轻易放过疑问，把一件事做到生命最后一刻。"
+    ],
+    "topics": [
+      "潘承洞",
+      "哥德巴赫猜想",
+      "中国数学史"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576937.shtm",
+      "originalTitle": "潘承洞：赶紧写下来，我怕忘了",
+      "publishedAt": "2026-12-27 09:16",
+      "retrievedAt": "2026-12-29T21:28:35.830Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-29T21:28:34.464Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-30-848706",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "海水变酸后，软丝为什么更少出手捕食？",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-30",
+    "intro": "中央研究院曾庸哲团队追踪软丝的眼睛、大脑和能量代谢，发现酸化海水里的软丝并非不会捕食，而是更少愿意出手。",
+    "paragraphs": [
+      "把一只软丝放进酸化海水，再在它面前放一只活白虾，它不一定马上扑过去。中央研究院细胞与个体生物学研究所曾庸哲副研究员团队在宜兰临海研究站养软丝，想弄清楚这种“不积极”背后发生了什么。软丝正式名称是莱氏拟乌贼（Sepioteuthis lessoniana），广泛分布于西太平洋、印度洋甚至地中海东岸，在海洋食物网中扮演关键中介角色：捕食鱼虾，也是大型鱼类与海洋哺乳类的猎物。全球表层海水pH平均值已从1750年的8.2降至2024年的8.04，相当于酸度增加了约40%，水生动物必须花更多力气维持体内酸碱稳定。",
+      "团队参照IPCC推估的2100年海洋酸化情境，设置对照组（pH 8.2）、急性酸化组（测试前7天移入pH 7.8海水）与慢性酸化组（从小生活在pH 7.8海水90天）。三组使用不同个体软丝。团队用双镜头追踪软丝活动轨迹，与台大医学院影像技师合作，花了超过5年摸索水箱、光线与双镜系统，最终重建出立体轨迹。三组软丝的总游动距离与平均泳速没有显著差异。空间热区图显示：急性组有约86%的时间停在水槽上半部，对照组仅约30%，慢性组约15%。论文里只有保守推论牠们的空间定位或环境判断能力可能受到干扰。",
+      "捕食测试中，研究人员躲到软丝看不见的地方，轻拉隔板露出对面活白虾，记录反应。结果：对照组约63%的软丝至少出手一次；急性组约22%；慢性组约36%。只要出手，多数软丝在1到2次攻击内成功捕获白虾。急性组抓到虾子的时间是对照组的2.5倍；慢性组捕获时间虽然没有显著延长，出手比例却依然偏低。酸化组运动能力正常、捕食成功率高，但出手意愿低、反应延迟（急性组）。",
+      "问题是否出在视觉？团队用视网膜电图（ERG）测试软丝分辨快速闪光的能力。实验室全黑，软丝提前3天适应暗室；用凡士林隔离海水与眼球表面，以白光LED给予20至50赫兹闪光刺激。三组软丝的视觉反应均在47至51赫兹之间，无显著差异。线索转向眼睛后方的视叶——它紧贴软丝眼睛后方，占中枢脑体积九成以上，负责解读视觉信号。团队分析RNA转录体发现：急性组粒线体与能量代谢相关基因表现已开始下降；慢性组首次在软丝视叶中发现烟碱型乙酰胆碱受体基因表现显著降低，该受体在头足类中与捕食意愿、空间学习及记忆密切相关。",
+      "再看全身能量代谢：耗氧率反映能量消耗程度，排氨率反映蛋白质分解供能程度，血液碳酸氢根（HCO₃⁻）浓度反映酸碱平衡调节强度。结果显示：急性组血液碳酸氢根浓度为对照组的1.7倍；慢性组升至对照组的3.1倍，全身耗氧率增加约41%，排氨率下降约52%。团队推测软丝可能为应对大量耗能需求，减少蛋白质分解，转向以碳水化合物为主的代谢模式。但当被问及‘是否因大脑能量被挪去调节酸碱才不想捕食’时，曾庸哲明确表示：‘不能这样说，还不能肯定。’",
+      "大脑结构是否有变化？团队将对照组与慢性酸化组软丝头部送至中研院动物影像设施进行磁振造影（dMRI）。2026年7月研讨会数据显示：校正体型影响后，酸化组脑体积平均比对照组小49%，视叶减少52%，视神经束减少约62%。研究者仍持谨慎态度，强调当时酸化组与对照组各仅6只样本，资料正逐步发展为正式论文。目前线索指向视叶功能与能量代谢异常，但行为异常与大脑结构变化之间的因果关系尚未完全串连。"
+    ],
+    "topics": [
+      "生命与演化",
+      "气候与能源"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中研院研之有物",
+      "region": "international",
+      "url": "https://research.sinica.edu.tw/ocean-acidification-squid-yung-che-tseng/",
+      "originalTitle": "海水變酸，讓軟絲變得「厭世」了？為什麼軟絲不再積極捕食？",
+      "publishedAt": "Tue, 22 Dec 2026 03:00:22 +0000",
+      "retrievedAt": "2026-12-29T21:30:24.417Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-29T21:30:23.237Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-30/2026-12-30-848706.webp",
+      "alt": "一只软丝在冷灰色水流中游动，周围有少量气泡。",
+      "caption": "酸化海水中的软丝更少出手捕食。",
+      "kind": "editorial"
+    }
+  },
+  {
     "slug": "2026-12-29-ai-c7f736",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "AI会取代老师吗？",
@@ -3190,168 +3356,6 @@
       "alt": "冷灰纸面上抽象烟花放射线条与彩色微粒示意图",
       "caption": "烟花色彩来自配方中的化学元素",
       "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-11-the-genetic-secrets-of-the-immortal-jellyfish",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "灯塔水母能退回童年，科学家在它的基因里找到了线索",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-11",
-    "intro": "一种水母在受压或生病时，会把身体缩回幼虫模样，重新开始。新研究找到了它基因里几处关键的变化。",
-    "paragraphs": [
-      "水母的生活本来就够奇怪了。它们一开始是会自由游动的幼虫，由有性生殖产生；然后落到岩石或其他表面上，牢牢附着；接着长成水螅体，样子像海葵；水螅体再通过无性出芽，产生能在水里漂浮的水母体——也就是我们最熟悉的那种钟形水母。灯塔水母（_Turritopsis dohrnii_）比这还要奇怪。当它受到压力、生病，甚至只是水太热或太冷，它就能‘逆向发育’：身体缩小，退回到童年的水螅体阶段。从那里开始，整个循环可以继续下去（至少在理论中）。",
-      "那么，它到底是怎么做到的？一项发表在《Cell》上的新研究给出了线索。一个遗传学家团队考察了灯塔水母在逆向发育过程中，基因转录活性如何变化。他们发现，这些细胞会大幅度地把自己改造成一种此前在任何动物身上都从未见过的细胞类型，研究者将这一过程称为‘transmorphosis’（跨形转变）。",
-      "研究作者之一、天狼星科技大学的Evgeny Rogaev解释说：‘Transmorphosis可以被认为区别于经典的细胞转分化，即一种细胞类型转化为另一种已知的细胞类型。在这里，我们看到的是向一些细胞类型的转变——而根据基因表达谱，我们在成体生物中从未观察到这些细胞类型。’",
-      "接着，团队调查了触发跨形转变的遗传变化。灯塔水母基因组中有几处关键创新：第一是大量滚环DNA转座子，这些可移动的DNA环能插入基因组不同位置，并被发现位于跨形转变中间阶段所表达基因的附近；第二是大量Wnt基因和GTPase RAS基因，二者均参与细胞发育、生长和再生。",
-      "其中最关键的似乎是RAS基因。这类基因编码的蛋白质像细胞内的分子开关，通过开启和关闭其他蛋白质来控制细胞生长。（事实上，当被不恰当地激活时，RAS基因可能引发癌性生长。）Rogaev解释道：‘可能最重要的观察是，特定亚家族的GTPase RAS基因在这种动物中显著扩增，因此我们强烈认为这很可能有助于其逆向发育。而我们发现最出乎意料的是：抑制RAS能有效诱导逆向发育。’",
-      "接下来，团队希望这些发现能为长寿研究提供启示。一条在逆向发育过程中被激活的通路——FoxO蛋白通路——已引起长寿研究者的关注：激活这些基因已被发现可延长线虫和果蝇的寿命，某些遗传变异也与人类更长的寿命相关。只有时间能证明这项研究是否结出果实；而与灯塔水母不同，我们的寿命仍然有限。"
-    ],
-    "topics": [
-      "生命与演化",
-      "物质与数学"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Nautilus",
-      "region": "international",
-      "url": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
-      "originalTitle": "The Genetic Secrets of the Immortal Jellyfish",
-      "publishedAt": "Thu, 10 Dec 2026 21:00:00 +0000",
-      "retrievedAt": "2026-12-10T21:28:52.295Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:28:51.115Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 24,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-11/2026-12-11-the-genetic-secrets-of-the-immortal-jellyfish.webp",
-      "alt": "冷灰纸面上水母与幼虫形态由回环箭头连接的线描图",
-      "caption": "水母在压力下退回幼虫形态",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-11-8b20c5",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "冬天高铁为什么要往钢轨上喷砂",
-    "category": "tech",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-11",
-    "intro": "寒潮和降雪会让钢轨变滑，高铁靠一套撒砂系统，把特制石英砂送到车轮与钢轨之间，让刹车更稳。",
-    "paragraphs": [
-      "12月10日清晨，完成全部检修调试的动车组陆续驶出重庆西动车运用车间检修库，带着撒砂防护系统奔赴南北线路，在寒潮、降雪天气里守护旅客出行安全。近期，重庆迎来寒潮降温天气，北方多地遭遇强降雪，湿冷凝冻给高铁安全运行带来考验。中国铁路成都局集团有限公司重庆车辆段承担着137组跨区域交路动车组检修任务，部分列车将奔赴北方降雪线路，检修班组同步强化撒砂系统专项精检，以严谨的技术流程，筑牢动车组冬季运行安全防线。",
-      "重庆西动车运用车间检修三班工长向阳介绍，寒潮叠加北方降雪，雨雪凝冻工况下，钢轨表面摩擦系数大幅下降，撒砂系统是动车组安全防护的关键装置，向轮轨接触面喷射石英砂，能够有效提升黏着力，可让制动距离缩短20%以上，这是列车在紧急工况下平稳刹停的重要保障，对雨雪冰冻区段运行的动车组而言，这套系统的可靠性尤为关键。",
-      "动车加注的石英砂有着严苛技术门槛，并非普通砂石。砂粒直径需要控制在2至3毫米之间，粉尘占比不得超过5%，合格颗粒占比要达到80%以上，硬度、洁净度都有明确要求，以此保障稳定的摩擦效果。",
-      "28岁的地勤机械师吴磊是“喂砂”小组成员。这项作业分为检查、运砂、装砂、喷砂试验多个环节。地沟作业时，吴磊发现头车砂箱砂量低于中刻度线，随即驾驶加砂小车，从400米外的材料室转运500多斤石英砂到车旁，整套补给流程必须在45分钟内完成，避免挤占后续检修工时。一组动车组共有4节车厢需要加注检测，当夜，吴磊和同事一共完成26组动车组“喂砂”作业，其中多组列车即将担当开往北方降雪区域的交路。",
-      "补砂不等于作业结束，喷砂试验是验证系统可靠性的最后一关。作业人员用电子秤称重核验，喷出砂量达到300克以上才算达标，同时仔细检查撒砂喷嘴，排查异物堵塞隐患，确保指令下达时出砂稳定可靠。检修库内寒气袭人，对讲机呼叫接连不断，吴磊和同事在夜间轮番核对砂位、校验参数。正是这些精益求精的细节把关，为动车组冬季安全运行筑起坚实防线。"
-    ],
-    "topics": [
-      "高铁制动",
-      "轮轨粘着",
-      "撒砂装置"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科技日报",
-      "region": "mainland",
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627861.html",
-      "originalTitle": "给动车“喂砂”：藏在砂粒里的高铁制动科技",
-      "publishedAt": "2026-12-10",
-      "retrievedAt": "2026-12-10T21:30:32.224Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:30:29.058Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "The Sand That Helps High-Speed Trains Stop",
-      "intro": "A close look at the quartz grains that help high-speed trains brake safely on cold, slippery tracks.",
-      "paragraphs": [
-        "When snow and ice cover the rails, trains can struggle to grip. A high-speed train in China carries a special safeguard called sand. According to Science and Technology Daily, crews feed it quartz sand before winter journeys. This sand helps the train stop safely.",
-        "Cold waves and heavy snow have hit northern China. The Chongqing depot cares for 137 train sets that travel across regions. Some head to snowy northern routes. On icy rails, friction drops sharply. The sanding system sprays quartz sand where wheels meet rails. This boosts grip. It can cut braking distance by more than 20 percent.",
-        "Not just any sand works. The grains must be quartz. Each grain should be 2 to 3 millimeters wide. Dust must stay under 5 percent. More than 80 percent must be good particles. Hardness and cleanliness also matter. These rules keep the friction effect steady.",
-        "Twenty-eight-year-old Wu Lei is on the sand-feeding team. The job includes checks, moving sand, loading it, and testing spray. One night he saw a head car's sand box was low. He drove a cart to a material room 400 meters away. He moved over 500 jin of quartz sand. The whole refill had to finish within 45 minutes.",
-        "Filling the box is not the end. Workers run a spray test to check the system. They weigh the sprayed sand on an electronic scale. At least 300 grams must come out. They also inspect nozzles for blockages. That night Wu Lei and his colleagues finished 26 train sets. Some were heading to snowy northern routes.",
-        "In a cold, noisy depot, small details protect big journeys. The next time you see a train in winter, think of the sand. Tiny grains, carefully checked, help people travel safely."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:32:29.703Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-11-2026-excel",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "中国选手张云翼夺得2026年Excel锦标赛冠军",
-    "category": "culture",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-11",
-    "intro": "在拉斯维加斯举行的决赛里，他在最后不到两分钟内反超，成为这项赛事首位夺冠的中国选手。",
-    "paragraphs": [
-      "先想象一份电子表格：格子一格一格排开，平时用来记账、排课表。在2026年微软Excel世界锦标赛的决赛上，有人用它在四十分钟里写出了一个编译器。这场决赛在美国拉斯维加斯举行，中国选手张云翼以840分战胜澳大利亚选手Andrew Ngai的805分，拿到2万美元奖金和一条冠军腰带。据悉，本届赛事为期三天，共有12名选手晋级决赛。张云翼是首位夺得该项赛事冠军的中国选手。",
-      "Excel问世已经超过40年，如今发展出了有组织的电子竞技赛事。官方平台会按赛季滚动计算选手等级分，选手也可提前准备自定义函数，比赛同时考验操作指法。张云翼表示，Excel在编程中属于图灵完备工具，而赛事更侧重于挖掘Excel意想不到的应用场景。本届决赛考察的是编译原理：选手需要用Excel编写编译器来处理汇编语言程序，完成后可在表格中可视化呈现游戏小人的移动路径。",
-      "决赛采用40分钟淘汰赛制，前30分钟内每5分钟淘汰一名积分垫底的选手，剩余6人进入最后10分钟的总分比拼。本次的赛题共设7个大题，张云翼完成了前5题。在距比赛结束还剩1分41秒时，张云翼提交了最后一道附加题并得分，从780分跃升至840分。此前领先的Andrew Ngai做错了全场最简单的一道题，两人最终的分差正来自这一题。",
-      "赛后张云翼表示，自己在确认不会被淘汰后便不再关注排行榜，只专注于做题。爱尔兰卫冕冠军Diarmuid Early在第二轮淘汰阶段便出局。张云翼事后分析指出，Early试图在前期直接求解完整步骤。然而最终Diarmuid Early耗时10分钟仍未完成，因此未能拿到基础步骤分。代表Team Datarails出战的张云翼为该战队拿下了两连冠。",
-      "他本硕博均就读于清华大学土木工程系，完成两年博士后研究后与师兄弟创业，从事建筑工程软件研发。他高中时曾获省级计算机竞赛一等奖，博士研究方向为土木工程与计算机技术的交叉领域。张云翼于2024年首次参加Excel电竞赛事，当时止步64进32淘汰赛，2025年则升至全球第九名。本届半决赛期间，他的计算文件一度因运算量过大而死机，最终他以第五名晋级决赛。",
-      "他表示：“今年比赛很难，每位选手都越来越强，出题人也越来越有创意。在这项比赛中，大家都在不断突破极限。”历年赛题涵盖棋盘寻子和折纸定位等类型，今年线上淘汰赛还采用了张云翼受国内公务员考试启发设计的骰子翻滚题目。这项比赛目前仍较为小众，张云翼明年打算继续参赛，并考虑换一种方式在国内推广该赛事。"
-    ],
-    "topics": [
-      "Excel 世界锦标赛",
-      "极客竞技",
-      "用表格写编译器"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "机核 GCores",
-      "region": "mainland",
-      "url": "https://www.gcores.com/articles/223251",
-      "originalTitle": "2026年Excel锦标赛决出冠军，中国选手张云翼夺得冠军",
-      "publishedAt": "Thu, 10 Dec 2026 19:39:20 +0800",
-      "retrievedAt": "2026-12-10T21:31:25.791Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:31:22.550Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 16,
-        "correctionCount": 8,
-        "attempts": 1
-      }
     }
   }
 ]
