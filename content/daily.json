@@ -1,5 +1,281 @@
 [
   {
+    "slug": "2026-12-31-how-children-s-books-celebrated-destruction",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "笑着的推土机：战后美国童书如何教孩子为拆迁欢呼",
+    "category": "humanities",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-31",
+    "intro": "二战后，美国大地上推土机轰鸣，儿童绘本里也跟着热闹起来。这些书为什么把拆迁画得那么开心？",
+    "paragraphs": [
+      "如果你翻开上世纪四五十年代到六十年代的美国儿童绘本，会发现一个反复出现的主角：推土机。研究城市规划与建成环境的历史学者弗朗西斯卡·鲁塞洛·阿蒙注意到，战后负责拆房平整土地的那些机器——推土机、挖掘机、拆迁球和自卸卡车——很少被公众或学者谈起，儿童文学却是个例外。推土机和‘推土机绘本’在同一时期兴起，阿蒙认为这并非巧合：这些书反映了那个时代的社会、政治与文化关切，帮孩子在周围环境发生巨大物理变化时理解这个世界。有时它们不只是反映现实，还在给现实开出‘处方’。",
+      "那场变化的规模有多大？1950年到1970年，美国的城市更新项目拆掉了600万套住房，其中 disproportionately（不成比例地） displaced（驱逐）了有色人种社区。城市之外，郊区扩张需要将大片土地整平至‘白板状态’（tabula rasa）；州际公路网络在150万英亩土地上移动了420亿立方码的土。环境史学家亚当·罗姆指出，战后美国每年被推平的土地‘大约相当于罗德岛州的大小’。",
+      "可是这些书里几乎看不到这些。它们既不警示，也不批判，更不是恐怖故事；没有哪一本想象小鹿斑比被推土机追着跑。相反，它们给拆迁‘戴上了一张快乐的笑脸’。1947年伊迪丝·塔彻·赫德与克莱门特·赫德合著的《推土机本尼》和1952年凯瑟琳·丹纳与玛丽·爱丽丝·斯托达德合著的《推土机巴斯特》，主角都是拟人化、会说话、把地刮光的工程车。阿蒙指出，有些书是直白的宣传，由拆迁、建筑、汽车或煤气公司赞助或协助。1960年P·D·伊斯特曼的《你是我妈妈吗？》里，一台名叫‘哼哧’的蒸汽铲把掉落的雏鸟送回树上的巢，而那棵树‘奇迹般地在被它和同伴砍光后活了下来’。这些书共同营造出一种胜利口吻的‘清除文化’，却‘没有任何迹象’提到随之而来的巨大社会与环境破坏。",
+      "面向大孩子的书里有一些怀疑的声音。1969年希拉·科尔曼的《安迪的地标老房子》，讲的是一排褐石住宅怎样从拆迁队手里被救下来；1970年托比·塔尔博特的《我家就是你家》里，小女孩胡安娜全家被迁出曼哈顿上西区，推土机追进了她的梦里。这些书主要出现在青少年市场，说明异议确实存在，但主流的童书仍在为拆迁欢呼。",
+      "‘推土机’这个名字本身也有一段来历。1920年代，它最初只指装在拖拉机上的铲刀，灵感来自运河船上的破冰装置；后来整辆车才被称为推土机。更早之前，这个词指恶霸，指硬推硬挤的人。1876年美国总统选举期间，这个词进入全国视野：在路易斯安那州，用鞭子阻止黑人投票的做法被叫作‘bulldozing’，实行这种白人至上恐怖统治的教区被说成被‘bulldozled’或‘bulldozed’。",
+      "阿蒙最后给出自己的解释：这种清除文化源自二战。战争既带来了‘前所未有规模的破坏’，也让推土机被大加赞颂；战后，那套‘扎根于战时必要性’的破坏观念回到本土，找到了国内应用。儿童文学跟着报纸文章、图片报道和广告一起，把‘清理’城市和开发郊外称为‘进步’。‘巨大的破坏随之而来’，而快乐的推土机还在前头欢呼助威。"
+    ],
+    "topics": [
+      "历史",
+      "艺术与设计",
+      "阅读与写作"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "JSTOR Daily",
+      "region": "international",
+      "url": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+      "originalTitle": "How Children’s Books Celebrated Destruction",
+      "publishedAt": "Mon, 28 Dec 2026 14:37:50 +0000",
+      "retrievedAt": "2026-12-30T21:26:35.954Z",
+      "basis": "full-text",
+      "lang": "en",
+      "profile": "analysis",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:26:34.758Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "en": {
+      "title": "When Children's Books Cheered for Bulldozers",
+      "intro": "A historian shows how postwar American children's books turned demolition machines into cheerful storybook heroes.",
+      "paragraphs": [
+        "After World War II, the US was scraped smooth by bulldozers. In cities, 6 million housing units were demolished between 1950 and 1970. This happened as part of urban renewal projects. These projects disproportionately displaced communities of color. The creation of the suburbs needed vast tracts of terrain graded down to tabula rasa. A network of interstate highways displaced 42 billion cubic yards of earth. This was over 1.5 million acres of land. Historian Francesca Russello Ammon notes that the machinery of postwar clearances has not gotten much public or scholarly attention.",
+        "Children’s literature was a striking exception. These books are full of bulldozers and other earth-moving and demolition machines. Many of these postwar classics are still in circulation. Children’s lit naturalized and celebrated the bulldozing of what environmental historian Adam Rome describes as 'a territory roughly the size of Rhode Island' every year. Ammon writes: 'The simultaneous ascension of both the bulldozer and the “bulldozer books” was no accident.'",
+        "The books reflect the social, political, and cultural preoccupations of their era. They helped younger readers make sense of the world. Their environment underwent massive physical upheaval. At times the books moved beyond reflection to prescription. These books were not cautionary or critical. They were not horror stories. They did not show destruction of homes, businesses, or the lives of plants and animals. None imagined Bambi being chased by a ’dozer. Quite the opposite: the books put a 'happy face on demolition for their readers.'",
+        "Edith Thacher Hurd and Clement Hurd’s Benny the Bulldozer (1947) is one example. Catherine Danner and Mary Alice Stoddard’s Buster the Bulldozer (1952) is another. Both belong to the genre of animated machines scraping the earth bare. All of these books helped create a triumphalist 'culture of clearance.' They gave no hint of the vast social and environmental destruction that went with it. P. D. Eastman’s Are You My Mother? (1960) presents a steam shovel named Snort. Snort lifts a fallen baby bird back into its nest. The tree has miraculously survived being clear-cut by Snort and company.",
+        "Some books for older children showed skepticism. Hila Colman’s Andy’s Landmark House (1969) is about saving brownstones from the wrecking crew. In Toby Talbot’s My House Is Your House (1970), a bulldozer chases Juana in her dreams. Her family is being displaced from Manhattan’s Upper West Side. The bulldozer dates to the 1920s. Originally, the name applied only to the scooped blade. That idea came from icebreakers on canal boats. The blade could be attached to a tractor. Later, the entire purpose-built vehicle came to be called a bulldozer.",
+        "There was a pre-mechanical meaning to 'bulldozer.' It meant a bully — someone who shoved their way into things and people. This usage rose to national prominence in the 1876 presidential election. In Louisiana, bulldozing meant using a whip to prevent Black people from voting. Parishes where white supremacist terrorism held sway were said to be 'bulldozled' or 'bulldozed.' Ammon argues the culture of clearance came out of World War II. The war saw 'destruction on a scale previously unimagined.' It also saw the 'glorification of bulldozers.' After the war, the ideology of destruction came home. It found postwar domestic applications. Children’s literature followed newspaper articles, photo essays, and advertisements. They all promoted the 'progress' of 'cleaning' cities. They promoted developing land outside cities. 'Vast destruction followed,' cheered on by happy go-get-’em bulldozers."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:35:53.929Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-31/2026-12-31-how-children-s-books-celebrated-destruction.webp",
+      "alt": "推土机剪影停在摊开的绘本页面上",
+      "caption": "童书里的推土机，为何带着笑意。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-31-be7a5e",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "新能源退役器件如何“重获新生”：拆到分子层面再组合成新材料",
+    "category": "science",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-31",
+    "intro": "让一件新能源设备走完最后一程的，不只是回收，而是把它拆到分子层面，再重新组合成新材料。",
+    "paragraphs": [
+      "电动车上的磷酸铁锂电池、风力发电机上的叶片，用过之后都会退役。这些设备当初被当作绿色能源的一部分，但如果没有可靠的循环办法，它们也可能变成新的环境负担。中国科学院广州能源研究所研究员袁浩然，带着一支平均年龄36岁的青年团队，专门处理这个难题。他们的目标很具体：拆开退役风机叶片里的“分子锁”，再给废旧磷酸铁锂电池找一条新的提锂路径。",
+      "这支团队原先研究的是污泥、废塑料和生活垃圾等传统固体废物。十多年前，国家把新能源列为战略性新兴产业，同时也提出固体废物资源化利用、战略性矿产资源安全保障的要求。袁浩然注意到，新能源装备终有退役的一天，而它们是有机-无机混杂的复杂体系，怎么拆开复杂的有机-无机混杂体系，又如何让解构后的分子重新组合成有用材料，是绕不开的共性难题。他们因此先从传统固废入手，积累分离、转化和重构等底层技术。2022年7月，袁浩然牵头联合中国科学院过程工程研究所金属提取团队申报的“新能源装备中核心器件绿色循环利用新方法”项目获批，开展全链条攻关。",
+      "支撑这项工作的是“稳定支持基础研究领域青年团队计划”（以下简称青年团队计划）：不设年度硬性考核，不追求短周期见效，不以论文产出作为“催进度”的标尺，实行经费包干制。博士生程磊磊在攻关风机叶片时，曾连续近9个月卡在90%树脂去除率的关键关口。按常规项目要求，每年都要有阶段性成果和论文产出，他可能不得不放弃这个方向。博士生刘泽健在电池沉锂实验里试了多种曝气方式、十余组反应参数，大半年都没拿出稳定达标的理想数据；多亏经费包干制，他能随时调整方案、添置新设备，最终转向80至150纳米气泡这一全新路径。",
+      "风机叶片属于复合材料，难拆。用强酸强氧化剂能溶解树脂，但污染重；绿色溶剂温和，在200摄氏度以下却溶得极慢；直接热解，树脂又会变成杂乱焦油，纤维也受损。团队最终在180摄氏度下反应3小时，使叶片树脂去除率超过99%，回收纤维性能保持良好；拆下来的低聚物还保留活性官能团，用其粘接的试样可稳定提起约20千克重物。团队还设计出纳米片结构催化剂，把分子筛的“窄通道”改成“短路径”，使酚类向目标双环烷烃的收率达96.3%，为制备高密度航空燃油前体提供了新思路。",
+      "磷酸铁锂电池的难点之一在于沉锂：值钱的锂和铁、磷挤在同一锅浸出液里，反复沉淀、水洗，锂损失了，颗粒也不均匀。团队里的博士生刘泽健转向80至150纳米气泡路径，最终沉锂转化率达83.07%，碳酸锂纯度达99.77%，无需反复重结晶即可直接用于合成磷酸铁锂正极。此外，团队还研发出EDTA-2Na辅助超高速机械化学强化解离新技术，以破解锂提取效率低、铁分离富集难、强酸浸出污染大等问题。",
+      "2026年10月，“新能源固废高质循环关键技术与装备”项目荣获2025年度广东省科学技术奖科技进步奖特等奖。他们针对退役风机叶片、光伏组件及锂电池等新能源固废循环利用需求，率先攻克了异质组元多维界面解离、混杂多相体系定向重构等核心方法与关键技术，创制了渐进式履带连续热解、微波驱动纤维连续再生等十余套核心处理装备，形成了覆盖新能源固废处理全链条的“降本-增值-控污”协同优化系统性解决方案。目前团队牵头的新能源器件循环利用能力提升项目，将在广州南沙建设智能拆解、热化解构、金属回收和综合支撑4个子平台，并联合企业共建“科技+金融+产业”孵化器。袁浩然说：“以前我们怕退役潮来得太快、技术跟不上。现在反而觉得，基础研究提前把路探明了，产业端才有得选。”他们的目标，并不是造出一块新电池，而是让那些从电动汽车上拆下来、堆在仓库里无人问津的退役电池“体面地走完最后一程”；“让每一个退役器件都形成新的再生材料。”"
+    ],
+    "topics": [
+      "工程与制造",
+      "气候与能源"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "科学网新闻头条",
+      "region": "mainland",
+      "url": "http://news.sciencenet.cn/htmlnews/2026/12/577083.shtm",
+      "originalTitle": "这支团队让新能源退役器件“重获新生”",
+      "publishedAt": "2026-12-30 08:25",
+      "retrievedAt": "2026-12-30T21:27:31.752Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:27:29.257Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    },
+    "image": {
+      "src": "/editorial/2026-12-31/2026-12-31-be7a5e.webp",
+      "alt": "电池组件被拆成颗粒，再重组成层状材料",
+      "caption": "拆到分子层面，再组合成新材料。",
+      "kind": "editorial"
+    }
+  },
+  {
+    "slug": "2026-12-31-327583",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "电动车背后的刚果铜钴矿：铀超标早已不是秘密",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-31",
+    "intro": "一篇调查报道把两件事放在一起：社交媒体上热炒的‘去刚果抢矿’传言，和中国铜钴矿里早已被注意到的铀超标问题。",
+    "paragraphs": [
+      "2026年10月底，中国许多社交平台突然流传起这样的内容：‘年薪三十万，去刚果抢矿。’‘八百精兵横扫非洲。’高薪、退伍军人、海外安保，几个关键词的组合一时引发诸多议论遐想。再经部分民族主义话题博主以讹传讹，内容越发放大失实：招聘人数从起初的100人跃升为‘八百勇士’；招聘网站上破10万的浏览量也被传成‘十万人报名’；工作内容则被描述成帮矿企夺回被‘毒枭’和‘军阀’抢走的矿。",
+      "本报道由端传媒与非盈利调查机构Lighthouse Reports、法国《世界报》（Le Monde）、法国国际广播电台（RFI）和美国独立媒体Semafor合作完成。报道所依据的数据由位于刚果的环境影响研究咨询公司KMP测得。",
+      "端传媒查阅近年发表的一系列学术论文和专利文件，发现铀超标在中國銅鈷礦業界早已不是秘密。",
+      "报道标题为《去剛果搶礦，電車狂潮和中美礦戰背後的隱秘危險——輻射和鈾》，指出在电动车热潮与中美矿产竞争背后，被忽视的隐秘危险是辐射和铀。",
+      "报道没有停留在传言的刺激感上，而是回到更基本的问题：矿里到底含什么，业界又知道多少。",
+      "报道配发的照片拍摄于2025年5月25日，地点是刚果科卢韦齐（Kolwezi），一处手工钴铜矿场，画面中儿童伸手展出矿石。"
+    ],
+    "topics": [
+      "气候与能源",
+      "经济与商业"
+    ],
+    "ageBands": [
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "端传媒",
+      "region": "international",
+      "url": "https://theinitium.com/20261230-international-the-uranium-problem-behind-china-ev-boom/",
+      "originalTitle": "去剛果搶礦，電車狂潮和中美礦戰背後的隱秘危險——輻射和鈾",
+      "publishedAt": "Tue, 29 Dec 2026 23:00:00 GMT",
+      "retrievedAt": "2026-12-30T21:28:32.869Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "depth",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:28:31.342Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 8,
+        "attempts": 2
+      }
+    },
+    "en": {
+      "title": "The Uranium Question Behind the Electric Car Boom",
+      "intro": "A new investigation looks at what the rush for electric car metals may be hiding in Congo.",
+      "paragraphs": [
+        "Electric cars need metals like copper and cobalt. A lot of that mining happens in Congo, in central Africa. As demand grows, so does the competition to control those mines. A new investigation from Initium Media looks at a danger that has stayed mostly out of sight.",
+        "The story starts with a strange rumor. In late October 2026, posts spread across Chinese social media. They talked about a job paying three hundred thousand yuan a year. The job was to go to Congo and grab mines. The posts mentioned veterans and overseas security work.",
+        "Then the story grew wilder. A recruitment ad for about one hundred people became eight hundred brave fighters. Over one hundred thousand page views became one hundred thousand people signing up. The work was described as helping mining companies take back mines from drug lords and warlords.",
+        "Initium reporters went looking for what was behind the noise. They read through academic papers and patent documents from recent years. What they found was uncomfortable. Uranium levels above the limit were already not a secret in China's copper and cobalt mining industry.",
+        "The reporting was a joint effort. Initium worked with Lighthouse Reports, the French newspaper Le Monde, RFI and the US outlet Semafor. The data came from KMP, an environmental impact research consultancy based in Congo.",
+        "So here is a question worth carrying with you. When you see a shiny new electric car, you might think about batteries and charging. Maybe also think about the ground it came from, and who measured what is in it."
+      ],
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:36:11.708Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 6,
+        "correctionCount": 0,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-31-2c9a35",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "大看台｜“城超”：“成”在何处，“超”向何方",
+    "category": "culture",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-31",
+    "intro": "抓取到的页面只有栏目导航与标题，正文没有取得，因此不能改写。",
+    "paragraphs": [
+      "这篇候选来自中新网体育，栏目名为“大看台”，标题是《“城超”：“成”在何处，“超”向何方》。除标题外，抓取到的内容只有网站导航、栏目标识和一张图片地址，没有任何正文段落。",
+      "轻听制作听稿时，事实、数字、因果和引语都必须能在原文中找到，还要在播放页给出来源与链接。现在没有正文，任何解释“城超”是什么、讲它“成”在何处、“超”向何方，都只能靠猜测，这等于跳过核验环节去编造内容。",
+      "按编辑部规则，付费墙、全文抓取失败或只有含混摘要时不生成正式听稿，以免把模糊匹配或常识推断当成原文。所以这一篇的处理结果是不入选，等待重新抓取到完整正文后再评估。",
+      "如果重新取得全文，需要先确认三点：文章是否提供了超出赛事比分的机制或社会影响解释，是否仍有足够的时效或长青价值，以及能否面向具体年龄段——特别是十到十二岁或十三到十六岁的孩子——讲清楚，而不是直接改写一段赛况报道。"
+    ],
+    "topics": [
+      "城超",
+      "群众体育",
+      "体育赛事"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网体育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
+      "originalTitle": "大看台｜“城超”：“成”在何处，“超”向何方",
+      "publishedAt": "Tue, 29 Dec 2026 12:00:19 +0800",
+      "retrievedAt": "2026-12-30T21:31:12.989Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:31:11.251Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 4,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
+    "slug": "2026-12-31-2-0-432fd6",
+    "editorialPolicyVersion": "2026-07-22.2",
+    "title": "国家高等教育智慧教育平台2.0正式发布",
+    "category": "society",
+    "author": "轻听编辑部",
+    "publishedAt": "2026-12-31",
+    "intro": "12月29日，教育部正式发布国家高等教育智慧教育平台2.0，该平台在网页端和移动端进行了改版和升级。",
+    "paragraphs": [
+      "12月29日，教育部正式发布国家高等教育智慧教育平台2.0。据中新网教育报道，该平台将为高等教育人才培养模式改革提供有力数智支撑。",
+      "国家高等教育智慧教育平台2.0在网页端和移动端进行了改版和升级，集成‘十景·百模·千训·万课’资源，围绕十个应用场景，汇聚百余个学科大模型。",
+      "‘十景·百模·千训·万课’是平台的核心资源架构：‘十景’指十个应用场景，‘百模’指百余个学科大模型——即针对不同学科训练的专用人工智能模型，可理解文字、回答问题、辅助教学；‘千训’与‘万课’虽未在原文中展开说明，但整体体现平台以AI驱动教育资源组织与服务的新范式。"
+    ],
+    "topics": [
+      "教育",
+      "城市与公共"
+    ],
+    "ageBands": [
+      "6-9",
+      "10-12",
+      "13-16"
+    ],
+    "form": "pick",
+    "source": {
+      "name": "中新网教育",
+      "region": "mainland",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+      "originalTitle": "国家高等教育智慧教育平台2.0正式发布",
+      "publishedAt": "Wed, 30 Dec 2026 07:26:22 +0800",
+      "retrievedAt": "2026-12-30T21:33:32.454Z",
+      "basis": "full-text",
+      "lang": "zh",
+      "profile": "realtime",
+      "factReview": {
+        "status": "verified",
+        "reviewedAt": "2026-12-30T21:33:31.644Z",
+        "reviewer": "qwen-plus",
+        "evidenceCount": 3,
+        "correctionCount": 8,
+        "attempts": 1
+      }
+    }
+  },
+  {
     "slug": "2026-12-30-2700-5afa6e",
     "editorialPolicyVersion": "2026-07-22.2",
     "title": "距今约2700年 我国最早古琴实物修复后首次亮相",
@@ -3062,300 +3338,6 @@
         "correctionCount": 8,
         "attempts": 2
       }
-    }
-  },
-  {
-    "slug": "2026-12-12-ai-aigc-9a819c",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-12",
-    "intro": "这篇报道出自《中国青年报》，但中新网页面仅完整呈现了开头一段正文，其余内容缺失。根据轻听规则，所有事实陈述必须逐句可回溯至原文，无法核对的部分不得编造或推测。",
-    "paragraphs": [
-      "先说明这篇为什么没有写成听稿。中新网转载的这篇报道出自《中国青年报》，但正文在网页中只保留了开头一段，后续段落被导航栏、广告和链接代码截断，未能获取。按轻听编辑规则，听稿中的每个事实、数字、因果关系和人物说法，都必须能一句一句回到原文核对；拿不到全文，就无法完成验证，因此本次不生成正式听稿，也不用常识或经验补充任何信息。",
-      "目前能够核实的只有开头这一段。报道提到：福建某高校本科生林晓（化名）向中青报·中青网记者介绍自己给论文‘降AI率’的办法——把一段原本读起来很顺的文字，删掉承上启下的关联词，拆开完整的句子，再换上几处口语化表达。这样处理后，人工智能生成内容（AIGC）率从75%降到了15%。",
-      "这一段本身已说明一个关键现象：同一个人写的同一篇内容，仅调整句式连接方式和表达口吻，AIGC检测结果就发生大幅变化。但报道后续是否涉及检测工具原理、学校使用方式、师生反应等，原文未呈现，因此本稿不作延伸或推断。",
-      "等拿到《中国青年报》原文全文，就可以重写为适合13至16岁学生及家长收听的听稿。届时将聚焦三个核心问题：AIGC检测究竟在测什么？它给出的是概率判断还是确定结论？当人写的文字被判定为‘有AI味儿’，而该结果又被用于评判论文原创性时，会带来哪些真实困扰？"
-    ],
-    "topics": [
-      "教育",
-      "AI 与计算"
-    ],
-    "ageBands": [
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "中新网教育",
-      "region": "mainland",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
-      "originalTitle": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
-      "publishedAt": "Fri, 11 Dec 2026 10:52:43 +0800",
-      "retrievedAt": "2026-12-11T21:26:05.560Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:26:04.210Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 4,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "When Human Writing Looks AI-Generated",
-      "intro": "A student's experiment with style shows how easily an AIGC detection score can change.",
-      "paragraphs": [
-        "Imagine writing a paper yourself and then being told it looks AI-generated. A China Youth Daily report describes this problem in student writing. It says AIGC detection is disturbing ideas about original work. AIGC means artificial intelligence generated content.",
-        "The report shares one case from Fujian. An undergraduate named Lin Xiao, a pseudonym, spoke to China Youth Daily and China Youth Net. The student explained a way to lower a paper's AIGC rate.",
-        "The paper first read smoothly. Then the student removed linking words that connected ideas. The student split complete sentences into shorter ones. The student also changed some phrases into everyday speech.",
-        "After these style changes, the AIGC rate fell from 75 percent to 15 percent.",
-        "This case raises a serious question. If a detector's score can change so much, what is it really measuring?",
-        "So the lesson is not to chase a machine's approval. A number is not the same as truth. Original work still needs a writer's own thinking, choices, and responsibility."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:36:32.521Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    }
-  },
-  {
-    "slug": "2026-12-12-ad8f4a",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "我国首次将全连接量子通信网络性能推过无中继容量界限",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-12",
-    "intro": "北京量子信息科学研究院联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，首次将全连接量子通信网络性能推过无中继网络容量界限。",
-    "paragraphs": [
-      "先想象一台老式电话交换机。想找谁通话，得请接线员把线一根根插到交换台上，并且一次只能接通一对；想换个人，就得重新插线。近日，北京量子信息科学研究院光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，简单来说，就是三个用户之间可以‘两两同时’生成安全密钥，不必再像传统通话那样‘轮流切换’。",
-      "我们平时用手机转账、聊天，靠的是一套套加密代码。再复杂的密码也可能被算力破解。量子通信则依托量子纠缠、不可克隆定理实现物理层面安全，安全性不受算力威胁。据北京量子院团队介绍，这项突破是给未来的量子通信提前铺好了一段‘多维立交桥’，在真实城市光纤里让三个用户‘两两同时’握手，还把链路延伸到440公里以上，大致覆盖京津冀范围。",
-      "‘全连接’是这项突破的关键。过去的量子通信，本质都是‘排队打电话’：一次只让一对用户通信，换一对就得切换。新网络下，通路预先铺好，任意几对用户可以同时通话、互不干扰。三个用户意味着三对密钥同时生成；若扩展到N个用户，同时生成密钥的对数就是N(N−1)/2。",
-      "该成果密钥生成速率较此前同类光纤全连接量子网络提升超过三个数量级（1000倍）——相当于从‘千’的量级跃升到‘兆’的量级；并进一步将用户对通信链路拓展至440公里以上，首次实现全连接量子通信网络性能超越无中继网络容量界限。有限码长效应和渐近情况的安全密钥率分别达到理论极限的1.29倍和2.49倍。",
-      "12月10日，相关成果以‘超越无中继网络容量界限的长距离相干量子通信网络’为题，在线发表于国际顶级学术期刊《自然·光子学》。北京量子院团队表示，这一成果意味着北京在长距离、高性能量子通信网络领域取得重要原创性突破，为未来量子互联网的发展奠定了技术基础。在未来，量子通信就有可能像电力、自来水一样，成为城市基础设施的一部分，走进金融、政务、能源等更多对安全有刚需的场景。"
-    ],
-    "topics": [
-      "量子物理",
-      "工程与制造"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "科学网新闻头条",
-      "region": "mainland",
-      "url": "http://news.sciencenet.cn/htmlnews/2026/12/576210.shtm",
-      "originalTitle": "我国实现全连接量子网络突破无中继网络容量",
-      "publishedAt": "2026-12-11 18:14",
-      "retrievedAt": "2026-12-11T21:26:57.084Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "realtime",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:26:53.175Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-12/2026-12-12-ad8f4a.webp",
-      "alt": "灰蓝色线条交织成光纤网络节点，光点在节点间并行延展。",
-      "caption": "光在节点之间并行传递。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-12-the-ai-avalanche-continues-to-sweep-over-math",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "12月的头几天，AI 接连攻下几道数学大问题",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-12",
-    "intro": "从12月2日到12月7日，分析、拓扑、代数几何和数论里几道悬了很久的问题接连被 AI 解决，数学界正经历一场前所未有的发现浪潮。",
-    "paragraphs": [
-      "在数学的世界里，现在有一种感觉：任何事都可能在任何时候发生。AI 带来发现的速度太快，大公司已经不为单个结果办发布会了。OpenAI 和 Anthropic 常常只是悄悄往公开的代码仓库里更新新证明。重要结果一个接一个，快到为其中任何一个大惊小怪，都显得有点傻。12月的头几天，正好是这种状态的缩影。",
-      "12月2日，Anthropic 找到一个反例，解决了所谓的‘不变子空间问题’。12月4日，OpenAI 找到一个四维结构：它在一种意义下等同于球面，在另一种意义下却不等同，从而否证了四维的光滑庞加莱猜想。12月6日，普林斯顿大学的两位数学家宣布，一位匿名者给他们寄来了450万行 Lean 代码，证明了代数几何中若干情形下的‘分辨率奇点’问题，这是这门学科最基本的问题之一。",
-      "12月7日傍晚六点刚过，Anthropic 的数学家莱文特·阿尔珀格宣布了数论里的一长串重要结果，其中包括著名的‘abc 猜想’。他上个月刚得到了黎曼假设的证明。不过截至这篇文章发稿，他没有公开这些证明本身，只公布了他说自己、一位匿名同事和 AI 模型 Claude 已经证出的结论。考虑到他过去的记录，不少数学家愿意相信他。他说，其中很多结果依赖于一个新定义。",
-      "‘不变子空间问题’可以这样理解：数学中常研究空间的变换，例如旋转、剪切或反射。在有限维空间中，这类变换可用矩阵表示。矩阵作用在一个向量上，有时新向量仍落在原向量张成的直线上——这条直线就被该矩阵‘保持’。陶哲轩指出，长期以来人们知道，再大的矩阵也总有一个更简单的部件：总存在某个直线或平面在变换下不变。这一事实对数据分析极为重要，谷歌最早的 PageRank 算法就依赖与此相关的现象。",
-      "但有限维成立的事，到了无限维不一定成立。数学家一直想知道，当空间有无穷多个维度时，这类变换是否仍然留下一个非平凡的不变子空间。Anthropic 现在找到了一个反例：存在这样的空间和算子，除了零点外，没有任何子空间能被保持。陶哲轩评价说，这个由 Anthropic 生成的反例出人意料地初等，他还在读证明，看上去它不需要任何高深的工具，只需要大量坚持和反复试验各种构造方式。",
-      "‘光滑庞加莱猜想’关注四维球面的性质。数学家把表面是二维的球叫作‘2-球面’，一维的‘球面’就是圆；更高维的则称3-球面、4-球面等。在拓扑学中，只要能连续拉伸压缩而不撕裂，正方体和橄榄球都算‘球面’，而甜甜圈不算，因为中间的洞无法消除。1961年斯蒂芬·斯梅尔证明了五维及以上的情形；1981年迈克尔·弗里德曼证明了四维的原始版本；而 OpenAI 的结果针对的是‘光滑’版本——即要求变形过程必须可微。他们的结果表明：存在一个四维形状，它在拓扑意义上等同于4-球面，却无法被光滑地变形成它。",
-      "华盛顿大学的马克斯·利布利希在奇点消解的结果公布后表示：‘人类正在见证某种真正非凡的东西诞生，对我而言，它像一个外来的神谕。’他还说：‘模型正在不断为我们建造可以探索的地形，延伸人类几千年来绘制的地图，帮我们抵达一年前还无法想象的领域。’"
-    ],
-    "topics": [
-      "AI 与计算",
-      "数学"
-    ],
-    "ageBands": [
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Quanta Magazine",
-      "region": "international",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "originalTitle": "The AI Avalanche Continues to Sweep Over Math",
-      "publishedAt": "Fri, 11 Dec 2026 16:15:03 +0000",
-      "retrievedAt": "2026-12-11T21:28:24.687Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:28:22.771Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 7,
-        "correctionCount": 8,
-        "attempts": 2
-      }
-    },
-    "en": {
-      "title": "The AI Avalanche Sweeps Over Mathematics",
-      "intro": "In a single week of December, AI systems helped settle major open problems in analysis, topology, algebraic geometry, and number theory.",
-      "paragraphs": [
-        "Something unusual is happening in mathematics right now. Big results are arriving so fast that hardly anyone throws a party for each one. OpenAI and Anthropic often skip announcements completely. They quietly add new proofs to online code repositories instead. So many major results come out in such quick succession that celebrating any single one can feel foolish. The start of December has reflected this tumultuous state of affairs.",
-        "On Wednesday, December 2, Anthropic found a counterexample that settled the so-called invariant subspace problem. On December 4, OpenAI found a four-dimensional structure that’s equivalent to a sphere in one way, but not in another. That disproved the smooth Poincaré conjecture in four dimensions. Then, on December 6, two mathematicians at Princeton University announced that an anonymous person had sent them 4.5 million lines of Lean code. That code proved the 'resolution of singularities' in several mathematical contexts. It settled one of the most fundamental questions in algebraic geometry.",
-        "And a little past 6 p.m. EST on Monday, December 7, Levent Alpöge announced a long series of other major results in number theory. He is the mathematician at Anthropic who obtained a proof of the Riemann hypothesis last month. His announcement included a proof of the famous and controversial 'abc conjecture'. As this article went to press, Alpöge had not shared the actual proofs. He shared only the statements he says he, an anonymous colleague, and the AI model Claude have proved. But given his track record, many mathematicians are taking him at his word. He said that many of these results depend on a new definition he uncovered. 'It feels,' he wrote, 'like finally being able to meet the integers for the first time.' Max Lieblich, a mathematician at the University of Washington, told Quanta that humanity is witnessing the birth of something truly remarkable. He said it feels to him like an alien oracle. He added that 'the models are now continuously building the landscape for us to explore.' They extend 'the maps we’ve built over the last several millennia to help us reach domains that were unimaginable even a year ago.'",
-        "The invariant subspace problem was central in the analysis of infinite-dimensional spaces in the mid-20th century. Terence Tao of the University of California, Los Angeles, said this. The problem asks about how mathematical spaces can be transformed. For example, how they can be rotated, sheared, or reflected. In finite dimensions, these transformations can be represented by square arrays of numbers called matrices. In the example above, the original vector defines a one-dimensional subspace in the plane. That is the line the vector points along. The matrix stretches the vector. But the new vector still lives in the same subspace. In other words, the subspace is 'preserved' by the matrix. That isn’t generally the case. Most subspaces are not preserved. However, it’s long been known that even high-dimensional spaces always have some subspace that a given matrix leaves invariant. As Tao put it, 'Every large matrix had a simpler component buried inside of it.' This fact is enormously useful in data analysis. A related phenomenon is what made Google’s original PageRank algorithm work. But what’s true in a finite number of dimensions doesn’t always hold when there are infinitely many. Anthropic has now found an infinite-dimensional counterexample. It is a space and an operator for which no such subspace exists. Except the trivial point zero, which every transformation leaves unchanged. As Tao explained, 'In the end, the Anthropic-generated counterexample is surprisingly elementary.' He is still digging through the proof to fully understand it. But it seems to be a construction that does not require any advanced machinery. It requires only persistence and experimentation with different ways to construct a potential counterexample.",
-        "This problem asks about the nature of spheres. Most people think of a sphere as the set of all points in three dimensions that are equidistant from some central point. Mathematicians call it the 2-sphere. Although it 'lives' in three dimensions, the surface itself has two dimensions. You can define a similar object in fewer dimensions. The 1-sphere is just a circle. You can also define it in higher dimensions. There you get 3-spheres, 4-spheres, and so on. Topologists use a tool called homotopy. It counts the number of holes a given shape contains. A billiard ball with a solid interior is 'homotopy equivalent' to a point. You can squeeze the ball down to a point. By contrast, the 2-sphere consists of the surface of the ball but not its interior. It is not homotopy equivalent to a point. However much you squeeze it, you always have to leave room for a hole in the center. A point has no room for such a hole. When Henri Poincaré first formulated the conjecture named after him in 1904, he posited that any four-dimensional shape that is homotopy equivalent to a 3-sphere must also be homeomorphic equivalent. Poincaré’s original conjecture turned out to be easier to prove in higher dimensions. In 1961, Stephen Smale proved it was true for 5-spheres and above. Michael Freedman proved it for 4-spheres in 1981. He is a mathematician now at the math-AI startup Logical Intelligence.",
-        "Mathematicians are still reading these proofs and checking them. Some of the results are only statements so far. They do not yet have published proofs. That is part of why the mood in the field feels so strange. The tools are moving faster than the usual rituals of mathematics. For anyone watching, the question is less about whether AI can help with hard problems. It is about how quickly the map of mathematics will keep growing."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:38:08.809Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 6,
-        "correctionCount": 0,
-        "attempts": 2
-      }
-    }
-  },
-  {
-    "slug": "2026-12-12-ai-371216",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "瑞典一学生断网八小时写完论文：AI冲击下，全球校园掀起重回纸笔的复古浪潮",
-    "category": "society",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-12",
-    "intro": "在瑞典，一位学生带着一叠打印文献和两根香蕉走进机房，在没有网络的电脑前坐了八小时，从零写完一篇论文。",
-    "paragraphs": [
-      "早上六点多钟，天还没有亮，身在瑞典的小罗已经起床，准备赶赴一场「考试」。她随身携带厚厚一叠打印出来的文献，以及两根香蕉，进入电脑机房，开始在一个 Word 文档里「奋笔疾书」。",
-      "这场考试从早上八点一直持续到下午四点，期间她不能随意外出，饿了就吃香蕉。电脑没有连通网络，这八小时中，除了自己带来的纸质文献，她不能参考任何别的东西。考试内容是，从零开始写完一篇完整的论文。",
-      "曾忙不迭将数码产品搬进课堂的教育者们，如今正努力摆脱它们的影响，重新拿起纸笔、恢复闭卷考和口试——这能解开 AI 世代的教育难题么？"
-    ],
-    "topics": [
-      "教育",
-      "数字生活"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "端传媒",
-      "region": "international",
-      "url": "https://theinitium.com/20261210-international-schools-combat-ai-with-paper-and-pen/",
-      "originalTitle": "斷網八小時「手搓論文」：AI 衝擊下，全球校園掀起重回紙筆的復古浪潮",
-      "publishedAt": "Wed, 09 Dec 2026 23:00:00 GMT",
-      "retrievedAt": "2026-12-11T21:30:23.368Z",
-      "basis": "full-text",
-      "lang": "zh",
-      "profile": "depth",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-11T21:30:14.077Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 3,
-        "correctionCount": 8,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-12/2026-12-12-ai-371216.webp",
-      "alt": "桌面上叠放的打印文献、一支笔和合上的笔记本电脑。",
-      "caption": "纸笔与断网的安静角落。",
-      "kind": "editorial"
-    }
-  },
-  {
-    "slug": "2026-12-11-let-s-learn-about-fireworks-chemistry",
-    "editorialPolicyVersion": "2026-07-22.2",
-    "title": "烟花为什么有颜色、会响？答案在化学配方里",
-    "category": "science",
-    "author": "轻听编辑部",
-    "publishedAt": "2026-12-11",
-    "intro": "一朵烟花升空、炸开、呼啸或轰鸣，背后是一连串被精确安排的化学反应。",
-    "paragraphs": [
-      "新年夜，很多人是伴着烟花声走进新一年的。烟花又大又亮，声音也大。它为什么能冲上天，为什么能炸出满天的颜色，又为什么会发出不同的声响？答案藏在它的化学配方里。它看起来只是一团光，其实每一步都由化学控制。最常见的烟花，工作原理很像一枚小火箭。",
-      "放烟花的人先点燃引线。引线烧到底部的火药，燃烧反应释放出大量能量和热气体，把这枚烟花向上推。烟花一边上升，一边烧到第二根引线。这根引线是专门设计的，要等烟花到达一定高度，才去点燃更多的火药。于是，装在烟花内部的小颗粒被向外炸开。这些小颗粒有个名字，叫“星体”。到这一步，烟花完成了第一幕：从地面升到空中；接下来是第二幕：在夜空里炸开。烟花的招牌效果，就是由这些星体产生的。",
-      "星体由不同的化学品做成。不同种类的金属，会让星体发出不同的颜色。原因是，金属被加热时，会以不同波长的光释放能量。波长不一样，我们看到的颜色就不一样。星体里装的是哪种金属，决定了炸开时天空中出现哪一种颜色。比如，含锶的星体会发出红光；含钡的星体把天空染成绿色；含铜的星体则烧出蓝色。",
-      "烟花的设计也影响它听起来是什么效果。如果烟花上留了一个小开口，点火后气体能从那里出去，它在高空中飞行时就会发出呼啸声。反过来，如果气体被困在一个小小的空间里，无处可去，它就会猛地冲出来，发出一声很大的轰鸣。",
-      "下次看烟花，除了抬头看颜色，也可以试着猜一猜：这朵红色的烟花里可能含锶，那朵绿色的可能含钡，蓝色的可能含铜。颜色和声音合在一起，才成了我们熟悉的烟花。每一朵烟花，都是一小包被安排好的化学。"
-    ],
-    "topics": [
-      "物质与数学",
-      "航天与宇宙"
-    ],
-    "ageBands": [
-      "10-12",
-      "13-16"
-    ],
-    "form": "pick",
-    "source": {
-      "name": "Science News Explores",
-      "region": "international",
-      "url": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "originalTitle": "Let’s learn about fireworks chemistry",
-      "publishedAt": "Tue, 08 Dec 2026 11:30:00 +0000",
-      "retrievedAt": "2026-12-10T21:28:11.286Z",
-      "basis": "full-text",
-      "lang": "en",
-      "profile": "analysis",
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:28:09.858Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 0,
-        "attempts": 1
-      }
-    },
-    "en": {
-      "title": "How Chemistry Makes Fireworks",
-      "intro": "Based on a Science News Explores article by Maria Temming, here is how chemistry makes fireworks flash, whistle and boom.",
-      "paragraphs": [
-        "Many New Year celebrations begin with fireworks. These shows whistle, crackle and shower the post-midnight sky with a rainbow of colors. They’re big and bright and very loud. And they’re all due to a series of carefully controlled chemical reactions.",
-        "A common firework works like a rocket. The user lights a fuse, which ignites gunpowder at the base of the firework. That combustion reaction releases a lot of energy and hot gas that shoots the firework upward.",
-        "As the firework rises, it burns through a second fuse. That fuse is designed to ignite more gunpowder when the firework reaches a certain altitude. This causes pellets packed within the firework, called stars, to explode outward. Stars made of different chemicals give rise to fireworks’ signature effects.",
-        "Different types of metals in those stars create various colors. That’s because metals release energy at different wavelengths of light when they are heated. Stars with strontium, for instance, glow red. Barium-containing stars paint the sky green. Stars that contain copper burn blue.",
-        "A firework’s design also affects how it sounds. If a firework contains a small opening for gas to exit when it ignites, it can whistle as it flies high. But if that gas is trapped in a small space with nowhere to go, it’ll burst out with a big boom."
-      ],
-      "factReview": {
-        "status": "verified",
-        "reviewedAt": "2026-12-10T21:32:52.267Z",
-        "reviewer": "qwen-plus",
-        "evidenceCount": 5,
-        "correctionCount": 5,
-        "attempts": 1
-      }
-    },
-    "image": {
-      "src": "/editorial/2026-12-11/2026-12-11-let-s-learn-about-fireworks-chemistry.webp",
-      "alt": "冷灰纸面上抽象烟花放射线条与彩色微粒示意图",
-      "caption": "烟花色彩来自配方中的化学元素",
-      "kind": "editorial"
     }
   }
 ]
